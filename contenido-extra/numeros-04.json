@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes cubrían los objetos sagrados antes de moverlos?",
+      "opciones": [
+        "Los coatitas",
+        "Todo el pueblo",
+        "Aarón y sus hijos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué no podían hacer los coatitas con los objetos más sagrados?",
+      "opciones": [
+        "Verlos de lejos",
+        "Tocarlos",
+        "Cargarlos"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tres familias levitas se mencionan?",
+      "opciones": [
+        "Rubenitas, gaditas y danitas",
+        "Coatitas, gersonitas y meraritas",
+        "Efrainitas y manasitas"
+      ],
+      "correcta": 1
+    }
+  ]
+}

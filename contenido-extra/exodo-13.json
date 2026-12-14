@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Qué debían explicar los padres a sus hijos sobre la Pascua?",
+      "opciones": [
+        "La historia de los faraones",
+        "Cómo cocinar el cordero",
+        "Lo que Jehová hizo al sacarlos de Egipto"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué Dios no los llevó por el camino de los filisteos?",
+      "opciones": [
+        "Porque era muy largo",
+        "Porque estaba cerrado",
+        "Para que no se arrepintieran al ver la guerra"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo los guiaba Jehová de noche?",
+      "opciones": [
+        "Con un ángel visible",
+        "Con una estrella",
+        "Con una columna de fuego"
+      ],
+      "correcta": 2
+    }
+  ]
+}

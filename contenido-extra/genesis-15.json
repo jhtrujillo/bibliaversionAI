@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le preocupaba a Abram cuando habló con Dios?",
+      "opciones": [
+        "No tener comida",
+        "No tener hijos",
+        "Estar lejos de Lot"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo vino la palabra de Jehová a Abram en este capítulo?",
+      "opciones": [
+        "En una visión",
+        "Por medio de un profeta",
+        "En una carta"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le anunció Dios sobre sus descendientes?",
+      "opciones": [
+        "Que serían reyes de Egipto",
+        "Que nunca saldrían de Canaán",
+        "Que serían extranjeros y oprimidos en otra tierra durante cuatrocientos años"
+      ],
+      "correcta": 2
+    }
+  ]
+}

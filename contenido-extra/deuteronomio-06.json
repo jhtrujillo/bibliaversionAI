@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿Cuál es el gran mandamiento de este capítulo?",
+      "opciones": [
+        "Amar a Jehová con todo el corazón, alma y fuerzas",
+        "Hacer sacrificios",
+        "Guardar el sábado"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuándo debían hablar de los mandamientos con los hijos?",
+      "opciones": [
+        "Nunca",
+        "En casa, en el camino, al acostarse y al levantarse",
+        "Solo los sábados"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué peligro trae la abundancia según el capítulo?",
+      "opciones": [
+        "Olvidarse de Dios",
+        "Enfermarse",
+        "Perder la tierra de inmediato"
+      ],
+      "correcta": 0
+    }
+  ]
+}

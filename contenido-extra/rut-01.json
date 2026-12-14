@@ -1,0 +1,32 @@
+{
+  "clave": 16,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué la familia de Noemí se fue de Belén a Moab?",
+      "opciones": [
+        "Por el hambre",
+        "Por una guerra",
+        "Por un rey"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué decidió Rut?",
+      "opciones": [
+        "Casarse en Moab",
+        "Volver con su familia en Moab",
+        "Quedarse con Noemí e ir a donde ella fuera"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo dijo Noemí que volvía a Belén?",
+      "opciones": [
+        "Con un nuevo esposo",
+        "Con mucha riqueza",
+        "Con las manos vacías"
+      ],
+      "correcta": 2
+    }
+  ]
+}

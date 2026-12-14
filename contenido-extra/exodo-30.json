@@ -1,0 +1,32 @@
+{
+  "clave": 15,
+  "quiz": [
+    {
+      "pregunta": "¿Qué altar se describe al comienzo del capítulo?",
+      "opciones": [
+        "El altar del holocausto",
+        "El altar de Betel",
+        "El altar del incienso"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuánto debían dar el rico y el pobre como rescate?",
+      "opciones": [
+        "El rico más",
+        "Lo mismo",
+        "El pobre nada"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué no se podía hacer con el aceite de la santa unción?",
+      "opciones": [
+        "Guardarlo",
+        "Copiar su fórmula para uso común",
+        "Usarlo en el santuario"
+      ],
+      "correcta": 1
+    }
+  ]
+}

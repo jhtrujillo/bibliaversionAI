@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos días marcharon alrededor de Jericó?",
+      "opciones": [
+        "Siete",
+        "Cuarenta",
+        "Tres"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pasó con la muralla?",
+      "opciones": [
+        "No pasó nada",
+        "Se derrumbó",
+        "Se hizo más alta"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién fue rescatada con su familia?",
+      "opciones": [
+        "Rahab",
+        "Débora",
+        "Rut"
+      ],
+      "correcta": 0
+    }
+  ]
+}

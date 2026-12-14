@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo se llamaban los hijos gemelos de Isaac y Rebeca?",
+      "opciones": [
+        "Caín y Abel",
+        "Esaú y Jacob",
+        "Isaac e Ismael"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le dijo Jehová a Rebeca sobre los niños?",
+      "opciones": [
+        "Que serían iguales",
+        "Que el mayor serviría al menor",
+        "Que no nacerían"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué vendió Esaú su primogenitura?",
+      "opciones": [
+        "Porque Isaac lo ordenó",
+        "Porque necesitaba dinero",
+        "Porque tenía hambre y pensó que se moría"
+      ],
+      "correcta": 2
+    }
+  ]
+}

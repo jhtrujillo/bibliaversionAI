@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Alrededor de qué acampaba Israel?",
+      "opciones": [
+        "El monte Sinaí",
+        "Un pozo",
+        "La Tienda de Reunión"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué tribu acampaba al este y marchaba al frente?",
+      "opciones": [
+        "Efraín",
+        "Dan",
+        "Judá"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde acampaban los levitas?",
+      "opciones": [
+        "Al norte",
+        "En el centro, junto al Tabernáculo",
+        "Fuera del campamento"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Con quién quería casarse Sansón?",
+      "opciones": [
+        "Con una filistea",
+        "Con una egipcia",
+        "Con una israelita de su tribu"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué encontró Sansón en el cuerpo del león?",
+      "opciones": [
+        "Una espada",
+        "Miel",
+        "Oro"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué propuso Sansón en el banquete de bodas?",
+      "opciones": [
+        "Una guerra",
+        "Un acertijo",
+        "Una carrera"
+      ],
+      "correcta": 1
+    }
+  ]
+}

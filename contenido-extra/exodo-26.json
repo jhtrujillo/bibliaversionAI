@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Con cuántas cortinas se hacía el tabernáculo?",
+      "opciones": [
+        "Doce",
+        "Siete",
+        "Diez"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué figuras llevaban bordadas las cortinas y el velo?",
+      "opciones": [
+        "Leones",
+        "Estrellas",
+        "Querubines"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Para qué servían los broches de oro?",
+      "opciones": [
+        "Para pagar a los obreros",
+        "Para unir las cortinas en una sola unidad",
+        "Para decorar el altar"
+      ],
+      "correcta": 1
+    }
+  ]
+}

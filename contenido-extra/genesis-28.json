@@ -1,0 +1,32 @@
+{
+  "clave": 15,
+  "quiz": [
+    {
+      "pregunta": "¿Hacia dónde envió Isaac a Jacob?",
+      "opciones": [
+        "A Egipto",
+        "A Sodoma",
+        "A Padán-aram"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde tuvo Jacob su sueño?",
+      "opciones": [
+        "En Hebrón",
+        "En Betel",
+        "En Gerar"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo Jacob después del sueño?",
+      "opciones": [
+        "Construyó una torre",
+        "Regresó a casa",
+        "Hizo un voto a Dios"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos corderos se ofrecían cada día?",
+      "opciones": [
+        "Ninguno",
+        "Siete",
+        "Dos: uno en la mañana y otro en la tarde"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué día del mes primero era la Pascua?",
+      "opciones": [
+        "El día uno",
+        "El día catorce",
+        "El día treinta"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué fiesta se menciona al final del capítulo?",
+      "opciones": [
+        "La de Purim",
+        "La de los primeros frutos",
+        "La de las luces"
+      ],
+      "correcta": 1
+    }
+  ]
+}

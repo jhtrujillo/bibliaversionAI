@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos años vivió Sara?",
+      "opciones": [
+        "Cien años",
+        "Noventa años",
+        "Ciento veintisiete años"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué compró Abraham para sepultar a Sara?",
+      "opciones": [
+        "Una casa en Hebrón",
+        "Un terreno en Egipto",
+        "La cueva de Macpela con su campo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Abraham cuando Efrón quiso regalarle el campo?",
+      "opciones": [
+        "Insistió en pagar el precio",
+        "Aceptó el regalo",
+        "Se fue a otro lugar"
+      ],
+      "correcta": 0
+    }
+  ]
+}

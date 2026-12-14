@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿Qué haría Dios con el corazón de su pueblo según el versículo 6?",
+      "opciones": [
+        "Circuncidarlo para que lo amen",
+        "Endurecerlo",
+        "Olvidarlo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Dónde está la Palabra según el capítulo?",
+      "opciones": [
+        "En el cielo, lejos",
+        "Al otro lado del mar",
+        "Muy cerca"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué llamado hace el final del capítulo?",
+      "opciones": [
+        "Esperar",
+        "Volver a Egipto",
+        "Elegir la vida"
+      ],
+      "correcta": 2
+    }
+  ]
+}

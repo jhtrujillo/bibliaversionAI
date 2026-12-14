@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Qué altar se describe al comienzo del capítulo?",
+      "opciones": [
+        "El altar del holocausto",
+        "Un altar de piedra",
+        "El altar del incienso"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿De qué material eran las cortinas del atrio?",
+      "opciones": [
+        "Piel de cabra",
+        "Seda",
+        "Lino fino torcido"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué aceite debían traer para la lámpara?",
+      "opciones": [
+        "Cualquier aceite",
+        "Aceite de palma",
+        "Aceite puro de olivas machacadas"
+      ],
+      "correcta": 2
+    }
+  ]
+}

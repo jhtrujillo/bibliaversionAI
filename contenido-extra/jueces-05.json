@@ -1,0 +1,32 @@
+{
+  "clave": 31,
+  "quiz": [
+    {
+      "pregunta": "¿Qué contiene este capítulo?",
+      "opciones": [
+        "El cántico de Débora y Barac",
+        "Una lista de reyes",
+        "Leyes de pureza"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué tribu se quedó discutiendo entre los rediles?",
+      "opciones": [
+        "Rubén",
+        "Judá",
+        "Zabulón"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo serán los que aman a Dios según el versículo 31?",
+      "opciones": [
+        "Como el polvo",
+        "Como el sol cuando sale con fuerza",
+        "Como la noche"
+      ],
+      "correcta": 1
+    }
+  ]
+}

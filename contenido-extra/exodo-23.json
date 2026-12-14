@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Qué dice la ley sobre seguir a la mayoría?",
+      "opciones": [
+        "Vota con la mayoría",
+        "No sigas a la mayoría para hacer lo malo",
+        "Sigue siempre a la mayoría"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué debías hacer si encontrabas el buey extraviado de tu enemigo?",
+      "opciones": [
+        "Devolvérselo",
+        "Quedártelo",
+        "Venderlo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quién enviaría Dios delante de Israel para cuidarlo?",
+      "opciones": [
+        "Un profeta",
+        "Un Ángel",
+        "Un rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

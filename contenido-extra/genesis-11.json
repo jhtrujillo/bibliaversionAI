@@ -1,0 +1,32 @@
+{
+  "clave": 4,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo era el idioma de toda la tierra al comienzo del capítulo?",
+      "opciones": [
+        "Había muchos idiomas",
+        "Nadie hablaba",
+        "Tenían un mismo idioma"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué querían construir en Babel?",
+      "opciones": [
+        "Un altar",
+        "Una ciudad y una torre que llegara al cielo",
+        "Un arca"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién era hijo de Taré?",
+      "opciones": [
+        "Noé",
+        "Isaac",
+        "Abram"
+      ],
+      "correcta": 2
+    }
+  ]
+}

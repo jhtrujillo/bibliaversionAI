@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué se hacía cuando aparecía un asesinado sin culpable conocido?",
+      "opciones": [
+        "Nada",
+        "Castigar a cualquiera",
+        "Un rito de expiación por la ciudad más cercana"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué protegía la ley sobre el primogénito?",
+      "opciones": [
+        "Al rey",
+        "El derecho del hijo mayor aunque su madre no fuera amada",
+        "Al hijo menor"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tema trata la ley sobre el hijo terco?",
+      "opciones": [
+        "Un hijo rebelde que no obedece a sus padres",
+        "Un hijo pródigo que vuelve",
+        "Un hijo enfermo"
+      ],
+      "correcta": 0
+    }
+  ]
+}

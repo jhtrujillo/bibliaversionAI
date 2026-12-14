@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Con quién se fue a vivir Judá?",
+      "opciones": [
+        "Con Labán",
+        "Con José en Egipto",
+        "Con un hombre de Adulam llamado Hira"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién era Tamar para Judá?",
+      "opciones": [
+        "Su hermana",
+        "Su nuera",
+        "Su esposa"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué ordenó Judá cuando supo que Tamar estaba embarazada?",
+      "opciones": [
+        "Que la enviaran a Egipto",
+        "Que la sacaran y la quemaran",
+        "Que la cuidaran"
+      ],
+      "correcta": 1
+    }
+  ]
+}

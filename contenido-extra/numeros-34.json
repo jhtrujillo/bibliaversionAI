@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata este capítulo?",
+      "opciones": [
+        "Las fiestas",
+        "Las fronteras de la Tierra Prometida",
+        "Los sacrificios"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué se designó en la segunda parte?",
+      "opciones": [
+        "Líderes para repartir la tierra",
+        "Jueces de guerra",
+        "Nuevos sacerdotes"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién le habló a Moisés en este capítulo?",
+      "opciones": [
+        "Jehová",
+        "Josué",
+        "Balaam"
+      ],
+      "correcta": 0
+    }
+  ]
+}

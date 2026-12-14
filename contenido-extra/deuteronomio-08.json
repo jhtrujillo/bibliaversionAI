@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Para qué guió Dios a Israel cuarenta años en el desierto?",
+      "opciones": [
+        "Para humillarlo y probarlo",
+        "Porque se perdió",
+        "Para castigarlo sin propósito"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿De qué vive el ser humano según el versículo 3?",
+      "opciones": [
+        "Solo de pan",
+        "No solo de pan, sino de toda palabra de Dios",
+        "Solo de maná"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿De qué advierte el versículo 11?",
+      "opciones": [
+        "De no olvidarse de Jehová",
+        "De no viajar",
+        "De no comer demasiado"
+      ],
+      "correcta": 0
+    }
+  ]
+}

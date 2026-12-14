@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué misión recibió el siervo de Abraham?",
+      "opciones": [
+        "Buscar esposa para Isaac",
+        "Construir un pozo",
+        "Comprar camellos"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué señal pidió el siervo junto al pozo?",
+      "opciones": [
+        "Que apareciera un ángel",
+        "Que la joven le diera agua a él y a sus camellos",
+        "Que lloviera"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué respondió Rebeca cuando le preguntaron si quería ir?",
+      "opciones": [
+        "«Sí, iré»",
+        "«No quiero dejar a mi familia»",
+        "«Mañana lo decido»"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 17,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pidieron las hijas de Zelofehad?",
+      "opciones": [
+        "Recibir la herencia de su padre",
+        "Volver a Egipto",
+        "Casarse con extranjeros"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué respondió Dios a su petición?",
+      "opciones": [
+        "Que tenían razón",
+        "Que esperaran",
+        "Que no tenían derecho"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién fue designado sucesor de Moisés?",
+      "opciones": [
+        "Eleazar",
+        "Caleb",
+        "Josué"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 22,
+  "quiz": [
+    {
+      "pregunta": "¿Qué no destruyó Saúl como Dios mandó?",
+      "opciones": [
+        "Las armas",
+        "Lo mejor del ganado de Amalec",
+        "Las ciudades"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué es mejor que los sacrificios según Samuel?",
+      "opciones": [
+        "Ayunar",
+        "Cantar",
+        "Obedecer"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué desobedeció Saúl según el versículo 24?",
+      "opciones": [
+        "Porque olvidó la orden",
+        "Porque tuvo miedo del pueblo",
+        "Porque estaba enfermo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

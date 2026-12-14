@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes recibieron herencia aunque no había hijos varones?",
+      "opciones": [
+        "Las hijas de Zelofehad",
+        "Los levitas",
+        "Los extranjeros"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿De qué se quejaron los descendientes de José?",
+      "opciones": [
+        "De la comida",
+        "Del clima",
+        "De recibir una sola porción siendo tantos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué les aconsejó Josué?",
+      "opciones": [
+        "Despejar la zona boscosa",
+        "Pelear entre ellos",
+        "Volver a Egipto"
+      ],
+      "correcta": 0
+    }
+  ]
+}

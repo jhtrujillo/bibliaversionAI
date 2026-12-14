@@ -1,0 +1,32 @@
+{
+  "clave": 27,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué estaba triste Ana en Silo?",
+      "opciones": [
+        "Porque estaba enferma",
+        "Porque perdió su casa",
+        "Porque no tenía hijos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué prometió Ana en su oración?",
+      "opciones": [
+        "Hacer un viaje",
+        "Dedicar su hijo a Jehová",
+        "Construir un altar"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo se llamó el hijo de Ana?",
+      "opciones": [
+        "Samuel",
+        "Saúl",
+        "David"
+      ],
+      "correcta": 0
+    }
+  ]
+}

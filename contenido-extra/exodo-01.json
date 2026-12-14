@@ -1,0 +1,32 @@
+{
+  "clave": 17,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pasaba con los israelitas mientras más los oprimían?",
+      "opciones": [
+        "Se debilitaban",
+        "Más se multiplicaban",
+        "Se iban de Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tenía de nuevo el rey que subió al trono de Egipto?",
+      "opciones": [
+        "No había conocido a José",
+        "Era hebreo",
+        "Era hijo de José"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué las parteras dejaron vivir a los niños?",
+      "opciones": [
+        "Porque no los encontraron",
+        "Porque el faraón cambió de opinión",
+        "Porque tenían respeto profundo por Dios"
+      ],
+      "correcta": 2
+    }
+  ]
+}

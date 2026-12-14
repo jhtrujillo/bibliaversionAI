@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿Qué no se podía tomar en garantía?",
+      "opciones": [
+        "Un molino, porque es la vida de la persona",
+        "Una moneda",
+        "Un animal"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué debía hacerse con la gavilla olvidada en el campo?",
+      "opciones": [
+        "Recogerla después",
+        "Dejarla para el extranjero, el huérfano y la viuda",
+        "Quemarla"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué debían recordar al practicar la justicia?",
+      "opciones": [
+        "Su riqueza",
+        "Que fueron esclavos en Egipto",
+        "Sus victorias"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le regaló Israel a José?",
+      "opciones": [
+        "Un camello",
+        "Un anillo",
+        "Una túnica especial muy llamativa"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué sus hermanos odiaban a José?",
+      "opciones": [
+        "Porque se fue a Egipto",
+        "Porque su padre lo amaba más que a ellos",
+        "Porque era perezoso"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A quiénes vendieron los hermanos a José?",
+      "opciones": [
+        "A los filisteos",
+        "A una caravana de ismaelitas",
+        "A unos egipcios del faraón"
+      ],
+      "correcta": 1
+    }
+  ]
+}

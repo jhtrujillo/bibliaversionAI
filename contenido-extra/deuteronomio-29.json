@@ -1,0 +1,32 @@
+{
+  "clave": 29,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde se renovó el pacto en este capítulo?",
+      "opciones": [
+        "En Egipto",
+        "En Horeb",
+        "En Moab"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quiénes estaban de pie delante de Dios?",
+      "opciones": [
+        "Solo los sacerdotes",
+        "Solo Moisés",
+        "Todo el pueblo, desde los jefes hasta todos los hombres"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Contra qué advierte el final del capítulo?",
+      "opciones": [
+        "Las fiestas",
+        "El trabajo",
+        "La idolatría y el autoengaño"
+      ],
+      "correcta": 2
+    }
+  ]
+}

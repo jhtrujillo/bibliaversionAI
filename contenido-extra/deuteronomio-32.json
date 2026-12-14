@@ -1,0 +1,32 @@
+{
+  "clave": 4,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo llama el cántico de Moisés a Dios?",
+      "opciones": [
+        "La Roca",
+        "El Guerrero dormido",
+        "El Rey del Nilo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hizo Jesurún cuando engordó?",
+      "opciones": [
+        "Dio gracias",
+        "Ayunó",
+        "Abandonó al Dios que lo hizo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué dice el versículo 47 sobre la palabra de Dios?",
+      "opciones": [
+        "No es palabra vacía, sino su vida",
+        "Es para los sacerdotes",
+        "Es solo un consejo"
+      ],
+      "correcta": 0
+    }
+  ]
+}

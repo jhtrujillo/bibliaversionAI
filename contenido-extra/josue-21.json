@@ -1,0 +1,32 @@
+{
+  "clave": 45,
+  "quiz": [
+    {
+      "pregunta": "¿Qué recibieron los levitas en este capítulo?",
+      "opciones": [
+        "Nada",
+        "Ciudades para vivir",
+        "Un territorio propio"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué les dio Jehová por todas partes?",
+      "opciones": [
+        "Guerras",
+        "Hambre",
+        "Descanso"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué dice el versículo 45 sobre las promesas de Dios?",
+      "opciones": [
+        "Ninguna falló; todas se cumplieron",
+        "Algunas fallaron",
+        "Aún no se cumplen"
+      ],
+      "correcta": 0
+    }
+  ]
+}

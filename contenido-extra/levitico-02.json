@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿De qué era la ofrenda de cereal?",
+      "opciones": [
+        "Trigo sin moler",
+        "Pan con levadura",
+        "Harina fina con aceite e incienso"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué ingrediente nunca debía faltar en la ofrenda de cereal?",
+      "opciones": [
+        "La sal del pacto",
+        "La levadura",
+        "La miel"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué se ofrecía al final del capítulo?",
+      "opciones": [
+        "Los primeros frutos",
+        "El diezmo del ganado",
+        "Oro"
+      ],
+      "correcta": 0
+    }
+  ]
+}

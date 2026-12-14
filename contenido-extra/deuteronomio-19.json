@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Para quiénes eran las ciudades de refugio?",
+      "opciones": [
+        "Para los ladrones",
+        "Para quien mató por accidente",
+        "Para los reyes"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasaba con el testigo que mentía?",
+      "opciones": [
+        "Los jueces investigaban y lo castigaban",
+        "Nada",
+        "Era premiado"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué no debían mover según el capítulo?",
+      "opciones": [
+        "Las piedras del altar",
+        "El arca",
+        "Los límites del vecino"
+      ],
+      "correcta": 2
+    }
+  ]
+}

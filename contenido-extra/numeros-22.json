@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Quién mandó llamar a Balaam?",
+      "opciones": [
+        "Faraón",
+        "Moisés",
+        "Balac, rey de Moab"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué le dijo Dios a Balaam sobre Israel?",
+      "opciones": [
+        "Que lo ignorara",
+        "Que lo maldijera",
+        "Que no lo maldijera porque está bendito"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién vio primero al ángel de Jehová en el camino?",
+      "opciones": [
+        "Balaam",
+        "La burra de Balaam",
+        "Los jefes de Moab"
+      ],
+      "correcta": 1
+    }
+  ]
+}

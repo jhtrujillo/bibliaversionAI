@@ -1,0 +1,32 @@
+{
+  "clave": 39,
+  "quiz": [
+    {
+      "pregunta": "¿Qué dice el capítulo sobre el extranjero ante la ley?",
+      "opciones": [
+        "Debe irse",
+        "No tiene derechos",
+        "Habrá una misma ley para él y para Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué encontraron haciendo a un hombre en el día de reposo?",
+      "opciones": [
+        "Pescando",
+        "Recogiendo leña",
+        "Comerciando"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Para qué servían los flecos o cordones en la ropa?",
+      "opciones": [
+        "Para adornar",
+        "Para recordar los mandamientos",
+        "Para el frío"
+      ],
+      "correcta": 1
+    }
+  ]
+}

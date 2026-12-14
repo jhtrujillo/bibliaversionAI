@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Qué recibían los levitas a cambio de su servicio?",
+      "opciones": [
+        "Tierras propias",
+        "Oro de Egipto",
+        "Los diezmos de Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuál era la herencia de Aarón según el versículo 20?",
+      "opciones": [
+        "Mucho ganado",
+        "Jehová mismo",
+        "Una ciudad"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué debían hacer los levitas con lo que recibían?",
+      "opciones": [
+        "Guardarlo todo",
+        "Apartar también lo mejor para Jehová",
+        "Venderlo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

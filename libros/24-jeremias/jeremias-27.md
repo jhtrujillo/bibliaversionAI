@@ -1,0 +1,32 @@
+# Jeremías 27
+
+> **Antes de leer:** Con un yugo de madera sobre su propio cuello, Jeremías actúa como una parábola viviente en medio de las intrigas políticas de Jerusalén: Dios le ha dado el poder mundial a Babilonia por un tiempo, y rebelarse contra ese yugo solo traerá ruina. Mientras los yugos humanos aplastan, este contraste prepara el corazón para escuchar a Jesús cuando dice: *«Lleven mi yugo sobre ustedes... porque mi yugo es fácil y ligera mi carga»*.
+
+## El yugo de Babilonia sobre las naciones
+¹ Al comienzo del reinado de Joacim, hijo de Josías, rey de Judá, vino esta palabra a Jeremías de parte de Jehová: ² «Así me dijo Jehová: “Hazte correas y barras de yugo y póntelas sobre tu cuello. ³ Luego envíalas al rey de Edom, al rey de Moab, al rey de los hijos de Amón, al rey de Tiro y al rey de Sidón, por medio de los embajadores que han venido a Jerusalén ante Sedequías, rey de Judá. ⁴ Dales este encargo para sus señores: ‘Así dice Jehová de los ejércitos, Dios de Israel: Así dirán a sus señores: ⁵ Yo hice la tierra, al ser humano y a los animales que están sobre la superficie de la tierra con mi gran poder y con mi brazo extendido, y se la doy a quien me parece bien. ⁶ Y ahora yo he entregado todas estas tierras en manos de mi siervo Nabucodonosor, rey de Babilonia; hasta los animales del campo le he dado para que le sirvan. ⁷ Todas las naciones le servirán a él, a su hijo y al hijo de su hijo, hasta que llegue también el tiempo de su propia tierra; entonces muchas naciones y grandes reyes lo harán su esclavo.
+
+⁸ »’Pero la nación o el reino que no sirva a Nabucodonosor, rey de Babilonia, y no ponga su cuello bajo el yugo del rey de Babilonia, a esa nación la castigaré con espada, con hambre y con peste —afirma Jehová—, hasta que yo los acabe por medio de su mano. ⁹ Así que ustedes no escuchen a sus profetas, ni a sus adivinos, ni a sus soñadores, ni a sus agoreros, ni a sus hechiceros que les hablan diciendo: “No servirán al rey de Babilonia”. ¹⁰ Porque ellos les profetizan mentira para alejarlos de su tierra, para que yo los expulse y ustedes perezcan. ¹¹ Pero a la nación que someta su cuello bajo el yugo del rey de Babilonia y le sirva, la dejaré tranquila en su propia tierra —afirma Jehová—; la cultivará y vivirá en ella’”».
+
+## Mensaje al rey Sedequías, a los sacerdotes y al pueblo
+¹² También hablé a Sedequías, rey de Judá, conforme a todas estas palabras, diciendo: «Sometan su cuello bajo el yugo del rey de Babilonia, sírvanle a él y a su pueblo, y vivirán. ¹³ ¿Por qué habrían de morir tú y tu pueblo a espada, de hambre y de peste, como Jehová ha hablado contra la nación que no sirva al rey de Babilonia? ¹⁴ No escuchen las palabras de los profetas que les hablan diciendo: “No servirán al rey de Babilonia”, porque les profetizan mentira. ¹⁵ Pues yo no los envié —afirma Jehová—; ellos profetizan mentira en mi nombre para que yo los expulse y perezcan tanto ustedes como los profetas que les profetizan».
+
+¹⁶ También hablé a los sacerdotes y a todo este pueblo, diciendo: «Así dice Jehová: No escuchen las palabras de sus profetas que les profetizan diciendo: “¡Miren! Los utensilios de la casa de Jehová serán devueltos muy pronto de Babilonia”, porque les profetizan mentira. ¹⁷ No los escuchen; sirvan al rey de Babilonia y vivirán. ¿Por qué ha de quedar convertida esta ciudad en ruinas? ¹⁸ Pero si ellos son profetas y si la palabra de Jehová está con ellos, que intercedan ahora ante Jehová de los ejércitos para que los utensilios que todavía quedan en la casa de Jehová, en el palacio del rey de Judá y en Jerusalén no vayan a parar a Babilonia.
+
+¹⁹ »Porque así dice Jehová de los ejércitos acerca de las columnas, del mar de bronce, de las basas y del resto de los utensilios que quedan en esta ciudad, ²⁰ los cuales Nabucodonosor, rey de Babilonia, no se llevó cuando desterró de Jerusalén a Babilonia a Jeconías, hijo de Joacim, rey de Judá, y a todos los nobles de Judá y de Jerusalén; ²¹ así dice Jehová de los ejércitos, Dios de Israel, acerca de los utensilios que quedan en la casa de Jehová, en el palacio del rey de Judá y en Jerusalén: ²² “A Babilonia serán llevados y allí quedarán hasta el día en que yo los visite —afirma Jehová—; entonces los haré subir y los devolveré a este lugar”».
+
+---
+
+## Para tu vida hoy (Aplicación diaria)
+* **¿Dónde vemos a Jesús aquí?** El yugo sobre el cuello simboliza sumisión y servicio. Judá tuvo que someterse al duro yugo de Babilonia por su rebeldía, pero **Jesús** nos ofrece algo radicalmente distinto: *«Vengan a mí todos los que están cansados y cargados, y yo los haré descansar. Lleven mi yugo sobre ustedes y aprendan de mí... porque mi yugo es fácil y ligera mi carga»* (Mateo 11:28–30). Rendirse al control de Jesús no te esclaviza; te da descanso y vida.
+* **Dios gobierna incluso los imperios:** Como Creador del universo (v. 5), Dios pone y quita gobernantes. Aceptar su voluntad —incluso cuando no coincide con nuestros planes políticos o personales— es el camino a la vida (v. 12).
+* **La prueba de los falsos mensajes:** Los falsos profetas prometían victorias rápidas y sin costo (v. 16), pero Jeremías los retó a orar por lo que aún quedaba (v. 18). La fe auténtica no vive de ilusiones fáciles, sino de obediencia real.
+
+**Oración breve:** Señor Jesús, reconozco que tú eres el Creador y dueño de la historia. Quita de mí la terquedad de querer controlar todo a mi manera; hoy decido poner mi cuello bajo tu yugo suave y descansar en tu voluntad. Amén.
+
+---
+
+## Notas del texto original
+* **v. 1 — «Al comienzo del reinado de Joacim»:** Así aparece en el texto hebreo masorético, aunque los versículos 3, 12 y 20 sitúan el episodio claramente en tiempos de **Sedequías** (hacia el 594 a. C.). Es probable que el versículo 1 conserve el título de una sección previa o una variante de copista antiguo respecto al capítulo 26.
+* **v. 2 — «Correas y barras de yugo» (*moserot u-motot*):** Piezas reales de madera atadas con cuero para uncir bueyes al arado; llevarlo puesto por las calles era una acción profética impactante de humillación y advertencia.
+* **v. 7 — «A él, a su hijo y al hijo de su hijo»:** Expresión hebrea para indicar tres generaciones o un periodo completo de dominio (correspondiente a los setenta años de Jeremías 25:11).
+* **v. 19 — «Las columnas, el mar de bronce, las basas»:** Objetos gigantescos de bronce del templo de Salomón (1 Reyes 7:15–39) que Nabucodonosor dejó en el primer saqueo y que finalmente destruyó y llevó a Babilonia en el año 586 a. C. (2 Reyes 25:13).

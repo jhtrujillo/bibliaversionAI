@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo se llamó el hijo que Sara le dio a Abraham?",
+      "opciones": [
+        "Ismael",
+        "Isaac",
+        "Jacob"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A quién oyó Dios llorar en el desierto?",
+      "opciones": [
+        "A Isaac",
+        "Al muchacho Ismael",
+        "A Lot"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Dónde hicieron pacto Abraham y Abimelec?",
+      "opciones": [
+        "En Beerseba",
+        "En Sodoma",
+        "En Hebrón"
+      ],
+      "correcta": 0
+    }
+  ]
+}

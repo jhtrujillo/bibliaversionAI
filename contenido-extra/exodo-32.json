@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le pidió el pueblo a Aarón mientras Moisés tardaba?",
+      "opciones": [
+        "Que subiera al monte",
+        "Que los llevara a Egipto",
+        "Que les hiciera dioses"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué excusa dio Aarón sobre el becerro?",
+      "opciones": [
+        "Que Moisés lo pidió",
+        "Que lo echó al fuego y «salió este becerro»",
+        "Que fue un milagro"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés por el pueblo después del pecado?",
+      "opciones": [
+        "Se fue del campamento",
+        "Intercedió ante Dios",
+        "Construyó otro becerro"
+      ],
+      "correcta": 1
+    }
+  ]
+}

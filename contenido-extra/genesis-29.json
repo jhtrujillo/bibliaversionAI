@@ -1,0 +1,32 @@
+{
+  "clave": 35,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde encontró Jacob a Raquel?",
+      "opciones": [
+        "Junto a un pozo",
+        "En el templo",
+        "En el mercado"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Con quién engañó Labán a Jacob en la boda?",
+      "opciones": [
+        "Con Lea",
+        "Con Agar",
+        "Con Dina"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué nombre le dio Lea a su cuarto hijo al decir «Esta vez alabaré a Jehová»?",
+      "opciones": [
+        "Leví",
+        "Rubén",
+        "Judá"
+      ],
+      "correcta": 2
+    }
+  ]
+}

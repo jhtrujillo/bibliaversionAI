@@ -1,0 +1,32 @@
+{
+  "clave": 10,
+  "quiz": [
+    {
+      "pregunta": "¿Qué ceremonia describe este capítulo?",
+      "opciones": [
+        "La coronación de un rey",
+        "La consagración de los sacerdotes",
+        "Una boda"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Dónde ponían Aarón y sus hijos las manos antes del sacrificio?",
+      "opciones": [
+        "Sobre el altar",
+        "Sobre el arca",
+        "Sobre la cabeza del novillo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde se ponía la sangre del carnero en Aarón?",
+      "opciones": [
+        "En la espalda",
+        "En la frente",
+        "En el lóbulo de la oreja derecha, entre otros lugares"
+      ],
+      "correcta": 2
+    }
+  ]
+}

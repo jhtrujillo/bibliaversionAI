@@ -1,0 +1,32 @@
+{
+  "clave": 42,
+  "quiz": [
+    {
+      "pregunta": "¿Qué señal usó Jonatán para avisar a David?",
+      "opciones": [
+        "Una lámpara",
+        "Unas flechas",
+        "Una trompeta"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo reaccionó Saúl en el banquete?",
+      "opciones": [
+        "Con indiferencia",
+        "Con furia",
+        "Con alegría"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo se despidieron David y Jonatán?",
+      "opciones": [
+        "Sin hablar",
+        "En paz, recordando su juramento ante Jehová",
+        "Peleados"
+      ],
+      "correcta": 1
+    }
+  ]
+}

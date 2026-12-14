@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿A qué monte le pidió Dios a Abraham que llevara a Isaac?",
+      "opciones": [
+        "A la tierra de Moriah",
+        "Al monte Carmelo",
+        "Al monte Sinaí"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué respondió Abraham cuando Isaac preguntó por el cordero?",
+      "opciones": [
+        "«No hay cordero»",
+        "«Lo compraremos en el camino»",
+        "«Dios mismo se proveerá del cordero»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué llevó Isaac sobre él camino al monte?",
+      "opciones": [
+        "La leña del holocausto",
+        "El cuchillo",
+        "El agua"
+      ],
+      "correcta": 0
+    }
+  ]
+}

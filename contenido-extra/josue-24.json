@@ -1,0 +1,32 @@
+{
+  "clave": 15,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde reunió Josué al pueblo?",
+      "opciones": [
+        "En Siquem",
+        "En Egipto",
+        "En Jericó"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué decidió Josué para él y su casa?",
+      "opciones": [
+        "Servir a Jehová",
+        "Servir a otros dioses",
+        "Volver a Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué recordó Dios sobre la tierra que les dio?",
+      "opciones": [
+        "Que la compraron",
+        "Que no la trabajaron ni la construyeron",
+        "Que fue fácil"
+      ],
+      "correcta": 1
+    }
+  ]
+}

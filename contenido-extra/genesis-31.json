@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le ordenó Dios a Jacob en este capítulo?",
+      "opciones": [
+        "Regresar a la tierra de Canaán",
+        "Quedarse con Labán",
+        "Ir a Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién persiguió a Jacob cuando huyó?",
+      "opciones": [
+        "Esaú",
+        "Labán",
+        "El faraón"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo terminó el encuentro entre Jacob y Labán?",
+      "opciones": [
+        "Con la muerte de Labán",
+        "Con una guerra",
+        "Con un pacto de paz"
+      ],
+      "correcta": 2
+    }
+  ]
+}

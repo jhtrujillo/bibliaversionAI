@@ -1,0 +1,32 @@
+{
+  "clave": 26,
+  "quiz": [
+    {
+      "pregunta": "¿Qué culto prohíbe el inicio del capítulo?",
+      "opciones": [
+        "El culto en el tabernáculo",
+        "El culto a Moloc y el ocultismo",
+        "La oración"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pecado contra los padres menciona el versículo 9?",
+      "opciones": [
+        "Maldecir al padre o a la madre",
+        "Vivir con ellos",
+        "Pedirles consejo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué es Israel según el final del capítulo?",
+      "opciones": [
+        "Un pueblo como los demás",
+        "Un pueblo apartado para Jehová",
+        "Un pueblo sin ley"
+      ],
+      "correcta": 1
+    }
+  ]
+}

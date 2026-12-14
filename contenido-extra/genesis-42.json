@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué viajaron los hermanos de José a Egipto?",
+      "opciones": [
+        "Para comprar trigo",
+        "Para hacer guerra",
+        "Para visitar a José"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A cuál de los hermanos retuvo José en Egipto?",
+      "opciones": [
+        "A Judá",
+        "A Simeón",
+        "A Benjamín"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué ordenó José poner en los costales de sus hermanos?",
+      "opciones": [
+        "El dinero de cada uno",
+        "Una copa de plata",
+        "Piedras"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 15,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes juzgaron a Israel al inicio del capítulo?",
+      "opciones": [
+        "Débora y Barac",
+        "Sansón y Jefté",
+        "Tola y Jaír"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos años fue oprimido Israel?",
+      "opciones": [
+        "Dieciocho",
+        "Cuarenta",
+        "Siete"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué confesó Israel?",
+      "opciones": [
+        "Que tenía razón",
+        "«Hemos pecado contra ti»",
+        "Nada"
+      ],
+      "correcta": 1
+    }
+  ]
+}

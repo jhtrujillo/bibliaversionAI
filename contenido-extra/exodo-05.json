@@ -1,0 +1,32 @@
+{
+  "clave": 22,
+  "quiz": [
+    {
+      "pregunta": "¿Qué respondió el faraón a Moisés y Aarón?",
+      "opciones": [
+        "Que dejaría ir al pueblo",
+        "«¿Quién es Jehová para que yo escuche su voz?»",
+        "Que lo pensaría"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo el faraón después del encuentro?",
+      "opciones": [
+        "Se fue de viaje",
+        "Aumentó la opresión",
+        "Liberó a Israel"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés cuando los líderes se quejaron?",
+      "opciones": [
+        "Se volvió a Jehová en oración",
+        "Los castigó",
+        "Se fue de Egipto"
+      ],
+      "correcta": 0
+    }
+  ]
+}

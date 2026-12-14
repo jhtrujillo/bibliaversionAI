@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué contiene este capítulo?",
+      "opciones": [
+        "Un cántico",
+        "Las leyes del sábado",
+        "Una lista de reyes derrotados"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Bajo quién fueron derrotados los reyes al este del Jordán?",
+      "opciones": [
+        "Josué",
+        "Moisés",
+        "Caleb"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Bajo quién fueron derrotados los reyes al oeste del Jordán?",
+      "opciones": [
+        "Aarón",
+        "Josué",
+        "Moisés"
+      ],
+      "correcta": 1
+    }
+  ]
+}

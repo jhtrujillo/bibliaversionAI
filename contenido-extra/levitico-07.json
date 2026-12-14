@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Con qué se presentaba el sacrificio de acción de gracias?",
+      "opciones": [
+        "Con vino",
+        "Con tortas sin levadura",
+        "Con miel"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cuándo debía comerse la carne del sacrificio de acción de gracias?",
+      "opciones": [
+        "Al tercer día",
+        "El mismo día",
+        "En una semana"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué estaba prohibido comer en este capítulo?",
+      "opciones": [
+        "Fruta",
+        "Pan",
+        "Grasa y sangre"
+      ],
+      "correcta": 2
+    }
+  ]
+}

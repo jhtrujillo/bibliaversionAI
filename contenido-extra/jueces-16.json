@@ -1,0 +1,32 @@
+{
+  "clave": 28,
+  "quiz": [
+    {
+      "pregunta": "¿Quién descubrió el secreto de Sansón?",
+      "opciones": [
+        "Dalila",
+        "Su madre",
+        "Jael"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le hicieron los filisteos a Sansón?",
+      "opciones": [
+        "Le sacaron los ojos y lo pusieron a moler grano",
+        "Lo hicieron rey",
+        "Lo dejaron libre"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué empezó a crecer de nuevo en la prisión?",
+      "opciones": [
+        "Su ejército",
+        "Su riqueza",
+        "Su cabello"
+      ],
+      "correcta": 2
+    }
+  ]
+}

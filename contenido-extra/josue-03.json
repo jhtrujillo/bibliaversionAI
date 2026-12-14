@@ -1,0 +1,32 @@
+{
+  "clave": 17,
+  "quiz": [
+    {
+      "pregunta": "¿Qué iba delante del pueblo al cruzar el Jordán?",
+      "opciones": [
+        "Un ejército",
+        "El arca del pacto",
+        "Una nube de fuego"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo estaba el Jordán en ese tiempo?",
+      "opciones": [
+        "Congelado",
+        "Desbordado por la cosecha",
+        "Seco"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasó cuando los pies de los sacerdotes tocaron el agua?",
+      "opciones": [
+        "El río se detuvo",
+        "Llovió",
+        "Se hundieron"
+      ],
+      "correcta": 0
+    }
+  ]
+}

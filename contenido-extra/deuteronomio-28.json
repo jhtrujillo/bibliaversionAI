@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Qué condición abre las bendiciones del versículo 1?",
+      "opciones": [
+        "Ser rico",
+        "Escuchar y obedecer la voz de Jehová",
+        "Tener un rey"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué vendría si abandonaban a Dios?",
+      "opciones": [
+        "Nada",
+        "Más riquezas",
+        "Maldiciones y exilio"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo describe el versículo 65 la vida en el exilio?",
+      "opciones": [
+        "Sin descanso y con un corazón tembloroso",
+        "Feliz",
+        "Tranquila"
+      ],
+      "correcta": 0
+    }
+  ]
+}

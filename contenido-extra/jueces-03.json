@@ -1,0 +1,32 @@
+{
+  "clave": 9,
+  "quiz": [
+    {
+      "pregunta": "¿Quién fue el primer juez?",
+      "opciones": [
+        "Sansón",
+        "Gedeón",
+        "Otoniel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué característica tenía Aod?",
+      "opciones": [
+        "Era gigante",
+        "Era zurdo",
+        "Era ciego"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué rey de Moab enfrentó Aod?",
+      "opciones": [
+        "Balac",
+        "Eglón",
+        "Sísara"
+      ],
+      "correcta": 1
+    }
+  ]
+}

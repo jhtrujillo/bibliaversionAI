@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pasaba en el séptimo año según este capítulo?",
+      "opciones": [
+        "Se iba a la guerra",
+        "Se cobraba el doble",
+        "Se perdonaban las deudas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué actitud prohíbe el versículo 9?",
+      "opciones": [
+        "Ser generoso",
+        "Prestar",
+        "Ser mezquino con el pobre"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué debían recordar al liberar a un siervo?",
+      "opciones": [
+        "Que el siervo era malo",
+        "Que ellos fueron esclavos en Egipto",
+        "Nada"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Quién era jueza y profetisa en este capítulo?",
+      "opciones": [
+        "Débora",
+        "Jael",
+        "Rut"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué condición puso Barac para ir a la batalla?",
+      "opciones": [
+        "Tener mil carros",
+        "Que Dios le hablara",
+        "Que Débora fuera con él"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién venció finalmente a Sísara?",
+      "opciones": [
+        "Jael",
+        "Débora",
+        "Barac"
+      ],
+      "correcta": 0
+    }
+  ]
+}

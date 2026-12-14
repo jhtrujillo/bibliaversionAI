@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pidió Samuel al pueblo en Mizpa?",
+      "opciones": [
+        "Hacer un rey",
+        "Pelear sin orar",
+        "Regresar a Jehová y quitar los dioses extranjeros"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué nombre le dio Samuel a la piedra?",
+      "opciones": [
+        "Betel",
+        "Eben-ezer",
+        "Peniel"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué significa la frase de Eben-ezer?",
+      "opciones": [
+        "«Hasta aquí nos ayudó Jehová»",
+        "«Aquí vive Dios»",
+        "«La guerra terminó»"
+      ],
+      "correcta": 0
+    }
+  ]
+}

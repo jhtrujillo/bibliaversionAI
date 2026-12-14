@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué debían hacer si un profeta invitaba a seguir otros dioses?",
+      "opciones": [
+        "Seguirlo si hacía milagros",
+        "No escucharlo, aunque hiciera señales",
+        "Votar"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué enseña el capítulo sobre familiares o amigos que inciten a la idolatría?",
+      "opciones": [
+        "No importa",
+        "La lealtad a Dios va primero",
+        "Hay que seguirlos"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿De qué trata la última parte del capítulo?",
+      "opciones": [
+        "Un censo",
+        "Una ciudad entera que se desvía",
+        "Una fiesta"
+      ],
+      "correcta": 1
+    }
+  ]
+}

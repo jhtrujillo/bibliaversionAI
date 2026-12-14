@@ -1,0 +1,32 @@
+{
+  "clave": 38,
+  "quiz": [
+    {
+      "pregunta": "¿Qué recuerda Moisés al inicio de Deuteronomio?",
+      "opciones": [
+        "El viaje desde Horeb",
+        "La creación",
+        "La torre de Babel"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dijo el pueblo cuando volvieron los espías?",
+      "opciones": [
+        "Que el pueblo de Canaán era más grande y alto",
+        "Que no había nadie",
+        "Que la tierra era mala"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién sí entraría a la tierra según el versículo 38?",
+      "opciones": [
+        "Aarón",
+        "Coré",
+        "Josué, hijo de Nun"
+      ],
+      "correcta": 2
+    }
+  ]
+}

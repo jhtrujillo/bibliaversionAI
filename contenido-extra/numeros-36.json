@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué preocupaba a los jefes del clan de Galaad?",
+      "opciones": [
+        "Una plaga",
+        "Que la herencia pasara a otra tribu",
+        "Una guerra"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con quién podían casarse las hijas de Zelofehad?",
+      "opciones": [
+        "Con nadie",
+        "Con alguien de un clan de la tribu de su padre",
+        "Con cualquier extranjero"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo responden las hijas al final del libro?",
+      "opciones": [
+        "Se negaron",
+        "Hicieron exactamente lo que Jehová ordenó",
+        "Se fueron a Egipto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

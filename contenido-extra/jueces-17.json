@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Micaías con la plata?",
+      "opciones": [
+        "La devolvió a Dios",
+        "La enterró",
+        "Hizo ídolos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quién contrató Micaías como sacerdote personal?",
+      "opciones": [
+        "A su hijo mayor",
+        "A un levita",
+        "A un filisteo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pensó Micaías al tener un levita?",
+      "opciones": [
+        "Que debía arrepentirse",
+        "Que estaba en peligro",
+        "Que Jehová le haría bien"
+      ],
+      "correcta": 2
+    }
+  ]
+}

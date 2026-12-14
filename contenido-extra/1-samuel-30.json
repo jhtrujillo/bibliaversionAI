@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué encontró David al volver a Siclag?",
+      "opciones": [
+        "La ciudad destruida y sus familias llevadas",
+        "A Saúl esperándolo",
+        "Una fiesta"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién ayudó a David a encontrar a los amalecitas?",
+      "opciones": [
+        "Un filisteo",
+        "Jonatán",
+        "Un egipcio abandonado"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué recuperó David al final?",
+      "opciones": [
+        "Nada",
+        "Solo una parte",
+        "Todo: nadie ni nada faltó"
+      ],
+      "correcta": 2
+    }
+  ]
+}

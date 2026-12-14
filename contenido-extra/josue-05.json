@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué dejó de caer después de comer del fruto de la tierra?",
+      "opciones": [
+        "El maná",
+        "La lluvia",
+        "Las codornices"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quién vio Josué cerca de Jericó?",
+      "opciones": [
+        "Al rey de Jericó",
+        "Al Comandante del ejército de Jehová",
+        "A Rahab"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tenía en la mano el hombre que vio Josué?",
+      "opciones": [
+        "Una vara",
+        "Un libro",
+        "Una espada desenvainada"
+      ],
+      "correcta": 2
+    }
+  ]
+}

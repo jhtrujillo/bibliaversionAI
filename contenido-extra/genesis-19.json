@@ -1,0 +1,32 @@
+{
+  "clave": 16,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde estaba Lot cuando llegaron los ángeles a Sodoma?",
+      "opciones": [
+        "En el templo",
+        "En el campo",
+        "Sentado junto a la puerta de la ciudad"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hicieron los ángeles porque Lot dudaba?",
+      "opciones": [
+        "Lo tomaron de la mano y lo sacaron de la ciudad",
+        "Lo dejaron dormido",
+        "Se fueron sin él"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le pasó a la esposa de Lot cuando miró hacia atrás?",
+      "opciones": [
+        "Quedó convertida en una estatua de sal",
+        "Quedó ciega",
+        "Regresó a la ciudad"
+      ],
+      "correcta": 0
+    }
+  ]
+}

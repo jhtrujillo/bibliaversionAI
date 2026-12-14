@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde pusieron los filisteos el arca?",
+      "opciones": [
+        "En el mar",
+        "En el templo de Dagón",
+        "En una cueva"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le pasó a la estatua de Dagón?",
+      "opciones": [
+        "Se hizo más grande",
+        "Desapareció",
+        "Cayó rostro en tierra ante el arca"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué vino sobre las ciudades filisteas que tenían el arca?",
+      "opciones": [
+        "Plagas",
+        "Lluvia",
+        "Riquezas"
+      ],
+      "correcta": 0
+    }
+  ]
+}

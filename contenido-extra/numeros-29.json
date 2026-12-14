@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿En qué mes eran las fiestas de este capítulo?",
+      "opciones": [
+        "El décimo mes",
+        "El primer mes",
+        "El séptimo mes"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué día era el Día de la Expiación?",
+      "opciones": [
+        "El día uno",
+        "El día quince",
+        "El día diez del séptimo mes"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos días duraba la Fiesta de los Tabernáculos?",
+      "opciones": [
+        "Siete días",
+        "Un día",
+        "Cuarenta días"
+      ],
+      "correcta": 0
+    }
+  ]
+}

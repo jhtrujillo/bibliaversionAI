@@ -1,0 +1,32 @@
+{
+  "clave": 16,
+  "quiz": [
+    {
+      "pregunta": "¿Cuál fue la quinta plaga?",
+      "opciones": [
+        "Las ranas",
+        "La muerte del ganado",
+        "Las langostas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué cayó en la séptima plaga?",
+      "opciones": [
+        "Agua de sangre",
+        "Granizo y fuego",
+        "Ceniza"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo el faraón cuando cesó el granizo?",
+      "opciones": [
+        "Volvió a pecar y endureció su corazón",
+        "Adoró a Jehová",
+        "Dejó ir a Israel"
+      ],
+      "correcta": 0
+    }
+  ]
+}

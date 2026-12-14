@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Para qué servían las ciudades de refugio?",
+      "opciones": [
+        "Para proteger a quien mató sin intención",
+        "Para los reyes",
+        "Para guardar el oro"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuánto tiempo vivía allí el refugiado?",
+      "opciones": [
+        "Siete días",
+        "Toda la vida sin excepción",
+        "Hasta la muerte del sumo sacerdote"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos testigos se necesitaban para condenar a un homicida?",
+      "opciones": [
+        "Varios; uno solo no bastaba",
+        "Uno solo",
+        "Ninguno"
+      ],
+      "correcta": 0
+    }
+  ]
+}

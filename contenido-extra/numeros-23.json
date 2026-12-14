@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pasó cada vez que Balaam intentó maldecir a Israel?",
+      "opciones": [
+        "Balac se alegró",
+        "Israel huyó",
+        "Terminó bendiciéndolo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué dice el versículo 19 sobre Dios?",
+      "opciones": [
+        "Está lejos",
+        "Cambia de opinión",
+        "No miente ni se arrepiente como un hombre"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién insistía en que Balaam maldijera a Israel?",
+      "opciones": [
+        "Moisés",
+        "Balac",
+        "Aarón"
+      ],
+      "correcta": 1
+    }
+  ]
+}

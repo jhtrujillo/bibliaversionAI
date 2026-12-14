@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué Abram salió a la guerra?",
+      "opciones": [
+        "Para conquistar Egipto",
+        "Para rescatar a su pariente Lot",
+        "Para vengarse de Sodoma"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién era Melquisedec?",
+      "opciones": [
+        "Siervo de Abram",
+        "Rey de Salem y sacerdote del Dios Altísimo",
+        "Rey de Sodoma"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué sacó Melquisedec para Abram?",
+      "opciones": [
+        "Pan y vino",
+        "Armas",
+        "Oro y plata"
+      ],
+      "correcta": 0
+    }
+  ]
+}

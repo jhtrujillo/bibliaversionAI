@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo llama el versículo 1 a Israel?",
+      "opciones": [
+        "Siervos de Egipto",
+        "Hijos de Jehová su Dios",
+        "Extranjeros"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tema aparece en la parte central del capítulo?",
+      "opciones": [
+        "Reyes",
+        "Alimentos puros e impuros",
+        "Guerras"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Para qué servía el diezmo según el capítulo?",
+      "opciones": [
+        "Para comprar armas",
+        "Para los reyes",
+        "Para celebrar y compartir"
+      ],
+      "correcta": 2
+    }
+  ]
+}

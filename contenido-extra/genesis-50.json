@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Qué temieron los hermanos de José después de la muerte de Jacob?",
+      "opciones": [
+        "Que no hubiera comida",
+        "Que José les guardara rencor",
+        "Que el faraón los echara"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué les respondió José sobre el mal que le hicieron?",
+      "opciones": [
+        "Que lo olvidaría si pagaban",
+        "Que se vengaría",
+        "Que Dios lo encaminó para bien"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos años vivió José?",
+      "opciones": [
+        "Ciento diez años",
+        "Ciento veinte años",
+        "Cien años"
+      ],
+      "correcta": 0
+    }
+  ]
+}

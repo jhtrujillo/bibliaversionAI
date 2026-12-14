@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Quién era Jetro?",
+      "opciones": [
+        "El suegro de Moisés",
+        "El hermano de Moisés",
+        "Un general egipcio"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué consejo le dio Jetro a Moisés?",
+      "opciones": [
+        "Que regresara a Madián",
+        "Que trabajara solo",
+        "Que delegara el liderazgo en hombres capaces"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés con el consejo de Jetro?",
+      "opciones": [
+        "Hizo todo lo que le dijo",
+        "Lo ignoró",
+        "Lo consultó con el faraón"
+      ],
+      "correcta": 0
+    }
+  ]
+}

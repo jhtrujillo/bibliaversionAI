@@ -1,0 +1,32 @@
+{
+  "clave": 22,
+  "quiz": [
+    {
+      "pregunta": "¿Qué describe este capítulo?",
+      "opciones": [
+        "Los reyes de Edom",
+        "Las fiestas de Jehová",
+        "Las guerras de Israel"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué fiesta también se conoce como Pentecostés?",
+      "opciones": [
+        "La fiesta de las Trompetas",
+        "La Pascua",
+        "La fiesta de las Semanas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué debían dejar en el campo al cosechar?",
+      "opciones": [
+        "Nada",
+        "Las espigas caídas para el pobre y el extranjero",
+        "El mejor trigo para los sacerdotes"
+      ],
+      "correcta": 1
+    }
+  ]
+}

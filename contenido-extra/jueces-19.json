@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿En qué ciudad pasó la noche el levita?",
+      "opciones": [
+        "Silo",
+        "Belén",
+        "Gabaa"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo los recibieron en Gabaa al principio?",
+      "opciones": [
+        "Nadie los recibió en su casa",
+        "Con soldados",
+        "Con una gran fiesta"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué muestra este capítulo sobre la época?",
+      "opciones": [
+        "Un tiempo de paz",
+        "La gran decadencia moral de Israel",
+        "Un gran rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

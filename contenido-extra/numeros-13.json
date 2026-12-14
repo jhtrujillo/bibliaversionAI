@@ -1,0 +1,32 @@
+{
+  "clave": 30,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos espías fueron enviados a Canaán?",
+      "opciones": [
+        "Doce",
+        "Dos",
+        "Setenta"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos días duró la exploración?",
+      "opciones": [
+        "Cuarenta días",
+        "Un año",
+        "Siete días"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién animó al pueblo a subir y conquistar la tierra?",
+      "opciones": [
+        "Aarón",
+        "Coré",
+        "Caleb"
+      ],
+      "correcta": 2
+    }
+  ]
+}

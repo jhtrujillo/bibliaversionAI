@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Qué ofrecía el israelita al entrar a la tierra?",
+      "opciones": [
+        "Oro",
+        "Un cordero cada día",
+        "Las primicias de la cosecha"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo empieza su confesión de fe?",
+      "opciones": [
+        "«Un arameo errante fue mi antepasado»",
+        "«Yo soy rey»",
+        "«Escucha, Israel»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quiénes se entregaba el diezmo del tercer año?",
+      "opciones": [
+        "Al levita, al extranjero, al huérfano y a la viuda",
+        "A los soldados",
+        "Al rey"
+      ],
+      "correcta": 0
+    }
+  ]
+}

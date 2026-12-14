@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Quién pecó tomando lo consagrado a destrucción?",
+      "opciones": [
+        "Finees",
+        "Caleb",
+        "Acán"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué pasó en la primera batalla contra Hai?",
+      "opciones": [
+        "No hubo batalla",
+        "Israel fue derrotado",
+        "Israel ganó fácilmente"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué confesó Acán?",
+      "opciones": [
+        "Que otro lo hizo",
+        "Que era inocente",
+        "«Es verdad, he pecado contra Jehová»"
+      ],
+      "correcta": 2
+    }
+  ]
+}

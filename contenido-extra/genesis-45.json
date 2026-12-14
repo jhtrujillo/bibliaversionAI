@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo José cuando ya no pudo contenerse?",
+      "opciones": [
+        "Se dio a conocer a sus hermanos",
+        "Los mandó a la cárcel",
+        "Se fue de Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "Según José, ¿quién lo envió a Egipto?",
+      "opciones": [
+        "El faraón",
+        "Dios",
+        "Sus hermanos"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo reaccionó el faraón al saber que llegaron los hermanos de José?",
+      "opciones": [
+        "No le importó",
+        "Se enojó",
+        "Le dio mucho gusto"
+      ],
+      "correcta": 2
+    }
+  ]
+}

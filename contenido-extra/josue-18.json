@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde se levantó la tienda de reunión?",
+      "opciones": [
+        "En Hebrón",
+        "En Jericó",
+        "En Silo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué les preguntó Josué a los israelitas?",
+      "opciones": [
+        "«¿Quieren volver a Egipto?»",
+        "«¿Quién es el rey?»",
+        "«¿Hasta cuándo van a quedarse sin hacer nada?»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo se repartió la tierra?",
+      "opciones": [
+        "Echando suertes delante de Jehová",
+        "Por votación",
+        "Por guerra entre tribus"
+      ],
+      "correcta": 0
+    }
+  ]
+}

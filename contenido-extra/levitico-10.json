@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes pecaron en este capítulo?",
+      "opciones": [
+        "Nadab y Abiú",
+        "Eleazar e Itamar",
+        "Moisés y Aarón"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué debían distinguir los sacerdotes?",
+      "opciones": [
+        "Entre ricos y pobres",
+        "Entre las tribus",
+        "Entre lo santo y lo común, lo impuro y lo limpio"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Con quién se enojó Moisés por la ofrenda quemada?",
+      "opciones": [
+        "Con el pueblo",
+        "Con Jetro",
+        "Con Eleazar"
+      ],
+      "correcta": 2
+    }
+  ]
+}

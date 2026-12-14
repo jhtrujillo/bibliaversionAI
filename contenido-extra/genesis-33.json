@@ -1,0 +1,32 @@
+{
+  "clave": 4,
+  "quiz": [
+    {
+      "pregunta": "¿Con cuántos hombres venía Esaú al encuentro de Jacob?",
+      "opciones": [
+        "Cuatrocientos",
+        "Cien",
+        "Doce"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo fue el reencuentro entre Jacob y Esaú?",
+      "opciones": [
+        "Se reconciliaron",
+        "Pelearon",
+        "No se hablaron"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué levantó Jacob al llegar a Siquem?",
+      "opciones": [
+        "Un pozo",
+        "Una torre",
+        "Un altar"
+      ],
+      "correcta": 2
+    }
+  ]
+}

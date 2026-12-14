@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿A qué pueblos no debían imitar los israelitas?",
+      "opciones": [
+        "Egipto y Canaán",
+        "Asiria y Babilonia",
+        "Madián y Moab"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué prohíbe la segunda parte del capítulo?",
+      "opciones": [
+        "Trabajar el sábado",
+        "Relaciones sexuales entre parientes cercanos",
+        "Comer cerdo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con qué frase recuerda Dios su autoridad en este capítulo?",
+      "opciones": [
+        "«Yo soy el rey»",
+        "«Yo soy Jehová»",
+        "«Yo soy el juez»"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 29,
+  "quiz": [
+    {
+      "pregunta": "¿Qué extrañaba el pueblo de Egipto?",
+      "opciones": [
+        "El pescado, los pepinos, los melones y las cebollas",
+        "El oro",
+        "Las pirámides"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos ancianos escogió Moisés para ayudarle?",
+      "opciones": [
+        "Doce",
+        "Cien",
+        "Setenta"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué deseó Moisés según el versículo 29?",
+      "opciones": [
+        "Que todo el pueblo fuera profeta",
+        "Ser rey",
+        "Volver a Egipto"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Jonatán con David?",
+      "opciones": [
+        "Una guerra",
+        "Un pacto de amistad",
+        "Un negocio"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué cantaban las mujeres que provocó los celos de Saúl?",
+      "opciones": [
+        "«Saúl hirió a sus miles, y David a sus diez miles»",
+        "«Viva el rey Saúl»",
+        "«David es pastor»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Con qué hija de Saúl se casó David?",
+      "opciones": [
+        "Ana",
+        "Mical",
+        "Abigail"
+      ],
+      "correcta": 1
+    }
+  ]
+}

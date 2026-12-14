@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pidió el pueblo a Samuel?",
+      "opciones": [
+        "Un rey como las demás naciones",
+        "Más sacerdotes",
+        "Volver a Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quién estaba rechazando el pueblo según Dios?",
+      "opciones": [
+        "A Dios mismo",
+        "A los filisteos",
+        "Solo a Samuel"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué advirtió Samuel sobre los reyes humanos?",
+      "opciones": [
+        "Que no cobrarían nada",
+        "Que tomarían a sus hijos y sus bienes",
+        "Que serían perfectos"
+      ],
+      "correcta": 1
+    }
+  ]
+}

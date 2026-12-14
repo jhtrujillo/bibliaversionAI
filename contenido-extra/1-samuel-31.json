@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Dónde fue la última batalla de Saúl?",
+      "opciones": [
+        "En el monte Gilboa",
+        "En Belén",
+        "En Jericó"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pasó con los hijos de Saúl en la batalla?",
+      "opciones": [
+        "Huyeron a Egipto",
+        "Murieron, incluido Jonatán",
+        "Fueron reyes"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quiénes rescataron los cuerpos de Saúl y sus hijos?",
+      "opciones": [
+        "Los hombres de Jabes de Galaad",
+        "Los filisteos",
+        "Los egipcios"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde confrontó el ángel de Jehová a Israel?",
+      "opciones": [
+        "En el Sinaí",
+        "En Boquim",
+        "En Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo era la generación que surgió después de Josué?",
+      "opciones": [
+        "No conocía a Jehová ni lo que él había hecho",
+        "Igual a la anterior",
+        "Muy fiel"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué ciclo describe el capítulo?",
+      "opciones": [
+        "Guerra sin fin",
+        "Paz sin fin",
+        "Rebelión, opresión, clamor y rescate"
+      ],
+      "correcta": 2
+    }
+  ]
+}

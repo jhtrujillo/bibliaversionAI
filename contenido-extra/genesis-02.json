@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Dios el séptimo día?",
+      "opciones": [
+        "Plantó el huerto",
+        "Descansó de toda su obra",
+        "Creó al ser humano"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Para qué puso Dios al hombre en el huerto de Edén?",
+      "opciones": [
+        "Para que pusiera nombre a las estrellas",
+        "Para que lo cultivara y lo cuidara",
+        "Para que construyera una ciudad"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué dijo Dios sobre el hombre antes de crear a la mujer?",
+      "opciones": [
+        "Que debía trabajar más",
+        "Que debía salir del huerto",
+        "No es bueno que el hombre esté solo"
+      ],
+      "correcta": 2
+    }
+  ]
+}

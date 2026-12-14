@@ -1,0 +1,32 @@
+{
+  "clave": 4,
+  "quiz": [
+    {
+      "pregunta": "¿A qué lugar llegó Israel en el tercer mes?",
+      "opciones": [
+        "Al desierto del Sinaí",
+        "A Egipto",
+        "A Canaán"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué serían los israelitas para Dios?",
+      "opciones": [
+        "Un reino de sacerdotes y una nación santa",
+        "Un ejército fuerte",
+        "Esclavos de otro pueblo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué no podía hacer el pueblo con el monte?",
+      "opciones": [
+        "Subir ni tocar su borde",
+        "Mirarlo",
+        "Rodearlo"
+      ],
+      "correcta": 0
+    }
+  ]
+}

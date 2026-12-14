@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿Con qué se hizo la fuente de bronce?",
+      "opciones": [
+        "Con monedas",
+        "Con armas",
+        "Con los espejos de las mujeres que servían"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué parte del Tabernáculo se describe con cortinas de lino?",
+      "opciones": [
+        "El atrio",
+        "El arca",
+        "El techo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué registra el final del capítulo?",
+      "opciones": [
+        "La lista de los sacerdotes",
+        "El inventario de los metales",
+        "Las leyes del sábado"
+      ],
+      "correcta": 1
+    }
+  ]
+}

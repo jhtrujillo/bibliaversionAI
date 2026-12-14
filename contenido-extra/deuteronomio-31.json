@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le dijo Moisés a Josué?",
+      "opciones": [
+        "«¡Sé fuerte y valiente!»",
+        "«Vuelve a casa»",
+        "«Ten miedo»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué promete el versículo 6 sobre Dios?",
+      "opciones": [
+        "Se irá al cielo",
+        "No los dejará ni los abandonará",
+        "Los dejará solos"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Dónde se puso el libro de la ley?",
+      "opciones": [
+        "Junto al arca",
+        "En el palacio",
+        "En una cueva"
+      ],
+      "correcta": 0
+    }
+  ]
+}

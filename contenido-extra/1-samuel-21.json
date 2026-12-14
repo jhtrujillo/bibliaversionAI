@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué recibió David en Nob?",
+      "opciones": [
+        "Un caballo",
+        "Una corona",
+        "El pan sagrado"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué sacerdote atendió a David en Nob?",
+      "opciones": [
+        "Ahimelec",
+        "Elí",
+        "Abiatar"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué fingió David en Gat?",
+      "opciones": [
+        "Ser filisteo",
+        "Locura",
+        "Estar muerto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

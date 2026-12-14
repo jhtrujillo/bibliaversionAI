@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes hablaron contra Moisés?",
+      "opciones": [
+        "Josué y Caleb",
+        "Coré y Datán",
+        "María y Aarón"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo describe el texto a Moisés?",
+      "opciones": [
+        "Temeroso",
+        "Orgulloso",
+        "Muy humilde, más que cualquier otro"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés cuando María enfermó?",
+      "opciones": [
+        "Intercedió por ella",
+        "La expulsó para siempre",
+        "No dijo nada"
+      ],
+      "correcta": 0
+    }
+  ]
+}

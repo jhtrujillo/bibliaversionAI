@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde resolvió Booz el asunto de la redención?",
+      "opciones": [
+        "En la puerta de la ciudad",
+        "En el campo",
+        "En el templo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo se llamó el hijo de Booz y Rut?",
+      "opciones": [
+        "David",
+        "Isaí",
+        "Obed"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿De qué rey fue antepasado Obed?",
+      "opciones": [
+        "Saúl",
+        "David",
+        "Salomón"
+      ],
+      "correcta": 1
+    }
+  ]
+}

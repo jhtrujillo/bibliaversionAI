@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿Qué voto especial describe el capítulo?",
+      "opciones": [
+        "El voto de pobreza",
+        "El voto de nazareo",
+        "El voto de silencio"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con qué palabras comienza la bendición sacerdotal?",
+      "opciones": [
+        "«Escucha, Israel»",
+        "«Jehová es mi pastor»",
+        "«Jehová te bendiga y te guarde»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quiénes pronunciaban la bendición sobre el pueblo?",
+      "opciones": [
+        "Los ancianos",
+        "Los reyes",
+        "Aarón y sus hijos"
+      ],
+      "correcta": 2
+    }
+  ]
+}

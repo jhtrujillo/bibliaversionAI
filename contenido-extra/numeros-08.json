@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Cuántas lámparas tenía el candelabro?",
+      "opciones": [
+        "Siete",
+        "Doce",
+        "Tres"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés con los levitas?",
+      "opciones": [
+        "Los separó y purificó para servir",
+        "Los nombró reyes",
+        "Los envió a la guerra"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Desde qué edad empezaban a servir los levitas?",
+      "opciones": [
+        "Desde los cincuenta",
+        "Desde los diez",
+        "Desde los veinticinco años"
+      ],
+      "correcta": 2
+    }
+  ]
+}

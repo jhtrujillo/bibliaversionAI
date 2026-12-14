@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>BibliaversionAI · Génesis 1</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=Literata:opsz,wght@7..72,400;7..72,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F7A4D}a:hover{color:#145336}
+sup{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;color:#1F7A4D;margin-right:3px}
+</style>
+</helmet>
+<div style="width:390px;min-height:2420px;box-sizing:border-box;background:#FBF8F2;font-family:'DM Sans',sans-serif;color:#1C1A17;display:flex;flex-direction:column">
+
+  <header style="background:#1F7A4D;color:#FFFFFF;padding:16px 20px 30px;border-radius:0 0 40px 40px;position:relative;overflow:hidden">
+    <div style="position:absolute;right:-60px;top:40px;width:220px;height:220px;border-radius:50%;background:#2E9A63"></div>
+    <div style="position:absolute;right:40px;top:150px;width:64px;height:64px;border-radius:50%;background:#F2C14E"></div>
+    <div style="position:relative;display:flex;align-items:center;justify-content:space-between">
+      <a href="Main.dc.html" aria-label="Volver al inicio" style="width:44px;height:44px;border-radius:22px;background:#145336;display:flex;align-items:center;justify-content:center">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>
+      </a>
+      <div role="group" aria-label="Modo" style="display:flex;background:#145336;border-radius:999px;padding:4px">
+        <button onClick="{{setLectura}}" style="border:0;cursor:pointer;min-height:36px;padding:0 16px;border-radius:999px;font:700 14px 'DM Sans',sans-serif;background:{{lecturaBg}};color:{{lecturaFg}}">Lectura</button>
+        <button onClick="{{setEstudio}}" style="border:0;cursor:pointer;min-height:36px;padding:0 16px;border-radius:999px;font:700 14px 'DM Sans',sans-serif;background:{{estudioBg}};color:{{estudioFg}}">Estudio</button>
+      </div>
+    </div>
+    <div style="position:relative;margin-top:34px;display:flex;flex-direction:column;gap:8px">
+      <span style="align-self:flex-start;background:#FFFFFF;color:#1F7A4D;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px">Etapa 1 · Orígenes</span>
+      <h1 style="margin:6px 0 0;font-family:'Fraunces',serif;font-weight:800;font-size:64px;line-height:0.95;letter-spacing:-2px">Génesis 1</h1>
+      <p style="margin:0;font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:22px;color:#E3F4EA">El comienzo de todo</p>
+    </div>
+    <div aria-label="Etapas de la gran historia" style="position:relative;display:flex;gap:6px;margin-top:24px">
+      <span style="flex:3;height:8px;border-radius:4px;background:#F2C14E"></span>
+      <span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span><span style="flex:1;height:8px;border-radius:4px;background:#145336"></span>
+    </div>
+    <p style="position:relative;margin:8px 0 0;font-size:12px;color:#E3F4EA">Orígenes → Victoria final</p>
+  </header>
+
+  <section style="margin:-10px 20px 0;position:relative;background:#F2C14E;border-radius:28px 28px 28px 8px;padding:20px">
+    <p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase">Antes de leer</p>
+    <p style="margin:0;font-size:16px;line-height:1.5">Estás a punto de leer el inicio de todo. En este capítulo verás cómo Dios crea el universo entero con el poder de su palabra y coloca a la humanidad como la corona de su creación. Desde la primera frase, el Espíritu de Dios y la Palabra creadora ya apuntan a Jesús, por medio de quien todo fue hecho.</p>
+  </section>
+
+  <sc-if value="{{estudio}}" hint-placeholder-val="{{ false }}">
+    <p style="margin:18px 20px 0;padding:12px 16px;border-radius:16px;background:#E3F4EA;color:#145336;font-size:14px;font-weight:500">Modo Estudio: toca una palabra marcada para ver su original.</p>
+  </sc-if>
+
+  <article style="margin:24px 20px 0;background:#FFFFFF;border-radius:28px;padding:26px 22px;font-family:'Literata',serif;font-size:18px;line-height:1.75;color:#24211C">
+    <h2 style="margin:0 0 10px;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:#1F7A4D">El comienzo de todo</h2>
+    <p style="margin:0 0 22px"><sup>1</sup>En el principio, <a href="Estudio.dc.html" style="color:{{markColor}};text-decoration:none;border-bottom:{{markLine}}">Dios</a> creó los cielos y la tierra. <sup>2</sup>La tierra estaba desordenada y vacía, la oscuridad cubría el abismo profundo, y el <span style="color:{{markColor}};border-bottom:{{markLine}}">Espíritu</span> de Dios se movía sobre la superficie de las aguas.</p>
+
+    <h2 style="margin:0 0 10px;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:#1F7A4D">Día 1: La luz</h2>
+    <p style="margin:0 0 22px"><sup>3</sup>Entonces Dios dijo: «¡Que exista la luz!». Y la luz existió. <sup>4</sup>Dios vio que la luz era buena, y separó la luz de la oscuridad. <sup>5</sup>A la luz la llamó «Día» y a la oscuridad la llamó «Noche». Pasó la tarde y llegó la mañana: ese fue el primer día.</p>
+
+    <h2 style="margin:0 0 10px;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:#1F7A4D">Día 2: El cielo</h2>
+    <p style="margin:0 0 22px"><sup>6</sup>Luego Dios dijo: «¡Que haya un espacio firme en medio de las aguas para separar las aguas de arriba de las de abajo!». <sup>7</sup>Así lo hizo Dios: formó ese espacio y separó el agua que quedó debajo de él del agua que quedó por encima. Y así sucedió. <sup>8</sup>A ese espacio Dios lo llamó «Cielo». Pasó la tarde y llegó la mañana: ese fue el segundo día.</p>
+
+    <h2 style="margin:0 0 10px;font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:#1F7A4D">Día 3: Tierra firme, mares y plantas</h2>
+    <p style="margin:0"><sup>9</sup>Después Dios dijo: «¡Que las aguas que están debajo del cielo se reúnan en un solo lugar, y que aparezca la tierra seca!». Y así sucedió. <sup>10</sup>A la parte seca Dios la llamó «Tierra», y al conjunto de las aguas lo llamó «Mares». Y vio Dios que esto era bueno.</p>
+    <p style="margin:22px 0 0;font-family:'DM Sans',sans-serif;font-size:13px;color:#6B6458">… el capítulo continúa hasta el versículo 31.</p>
+  </article>
+
+  <section style="padding:30px 20px 0;display:flex;flex-direction:column;gap:12px">
+    <h2 style="margin:0 0 4px;font-family:'Fraunces',serif;font-weight:800;font-size:32px;letter-spacing:-0.8px;line-height:1.05">Para tu vida <span style="color:#1F7A4D;font-style:italic">hoy</span></h2>
+    <div style="background:#1F7A4D;color:#FFFFFF;border-radius:28px 8px 28px 28px;padding:20px">
+      <p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#E3F4EA">¿Dónde vemos a Jesús aquí?</p>
+      <p style="margin:0;font-size:16px;line-height:1.5">Juan 1:1–3 y Colosenses 1:16 conectan la creación con Jesús: la Palabra eterna por medio de la cual todo llegó a existir.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:12px">
+      <div style="background:#FFFFFF;border:1.5px solid #E4DED2;border-radius:28px 28px 8px 28px;padding:18px">
+        <p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#6B6458">Reto del día</p>
+        <p style="margin:0;font-size:15px;line-height:1.4">Observa algo de la creación y escribe tres cosas por las que das gracias.</p>
+      </div>
+      <div style="background:#1C1A17;color:#FBF8F2;border-radius:8px 28px 28px 28px;padding:18px">
+        <p style="margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#CFC8BA">Oración breve</p>
+        <p style="margin:0;font-size:15px;line-height:1.4">Gracias, Dios, porque nada de lo que existe es un accidente.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:28px 20px 40px;display:flex;flex-direction:column;gap:12px">
+    <sc-if value="{{notRead}}" hint-placeholder-val="{{ true }}">
+      <button onClick="{{markRead}}" style="width:100%;min-height:64px;border:0;cursor:pointer;border-radius:999px;background:#1C1A17;color:#FFFFFF;font:700 18px 'DM Sans',sans-serif;display:flex;align-items:center;justify-content:center;gap:10px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 12l3 3 5-6"></path></svg>
+        Marcar como leído
+      </button>
+    </sc-if>
+    <sc-if value="{{read}}" hint-placeholder-val="{{ false }}">
+      <div style="border-radius:28px;background:#F2C14E;padding:22px;display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center">
+        <span style="font-family:'Fraunces',serif;font-weight:800;font-size:30px">¡Día 1 completo!</span>
+        <span style="font-size:15px">Llevas 4 de 5 días esta semana. Mañana: Génesis 2.</span>
+        <button onClick="{{undo}}" style="margin-top:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #1C1A17;background:transparent;font:700 14px 'DM Sans',sans-serif;cursor:pointer">Deshacer</button>
+      </div>
+    </sc-if>
+    <a href="#" style="display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#1C1A17;background:#FFFFFF;border:1.5px solid #E4DED2;border-radius:28px;padding:18px 22px">
+      <span style="display:flex;flex-direction:column"><span style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#6B6458">Siguiente</span><span style="font-family:'Fraunces',serif;font-weight:700;font-size:22px">Génesis 2</span></span>
+      <span style="width:48px;height:48px;border-radius:24px;background:#1F7A4D;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+    </a>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2420}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { mode: 'lectura', read: false }; }
+  renderVals() {
+    const estudio = this.state.mode === 'estudio';
+    return {
+      estudio,
+      setLectura: () => this.setState({ mode: 'lectura' }),
+      setEstudio: () => this.setState({ mode: 'estudio' }),
+      lecturaBg: estudio ? 'transparent' : '#FFFFFF', lecturaFg: estudio ? '#FFFFFF' : '#145336',
+      estudioBg: estudio ? '#FFFFFF' : 'transparent', estudioFg: estudio ? '#145336' : '#FFFFFF',
+      markColor: estudio ? '#1F7A4D' : 'inherit',
+      markLine: estudio ? '2px dotted #1F7A4D' : '0',
+      read: this.state.read, notRead: !this.state.read,
+      markRead: () => this.setState({ read: true }),
+      undo: () => this.setState({ read: false })
+    };
+  }
+}
+</script>
+</body>
+</html>

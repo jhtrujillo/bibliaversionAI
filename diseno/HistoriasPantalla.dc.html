@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>BibliaversionAI · Historias en tableta y computador</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,500&family=Literata:opsz,wght@7..72,400;7..72,700&family=DM+Sans:wght@400;500;700&family=Noto+Serif+Hebrew:wght@600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F7A4D}a:hover{color:#145336}
+.pv-word{border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;border-bottom:2px dotted #1F7A4D}
+@media (max-width:900px){.pv-nav{display:none !important}}
+</style>
+</helmet>
+<div style="min-height:1100px;box-sizing:border-box;background:#FBF8F2;font-family:'DM Sans',sans-serif;color:#1C1A17;display:flex;flex-direction:column;position:relative">
+
+  <header style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:18px clamp(16px, 3vw, 40px);border-bottom:1.5px solid #E4DED2">
+    <div style="display:flex;align-items:center;gap:12px">
+      <a href="Main.dc.html" aria-label="Volver al inicio" style="width:44px;height:44px;border-radius:14px 14px 14px 4px;background:#1F7A4D;display:flex;align-items:center;justify-content:center">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5z"></path><path d="M12 6v13"></path></svg>
+      </a>
+      <div style="display:flex;flex-direction:column">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#6B6458">Etapa 1 · Orígenes</span>
+        <span style="font-family:'Fraunces',serif;font-weight:800;font-size:24px">Génesis 1 · El comienzo de todo</span>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <span style="font-size:14px;font-weight:700;color:#4A443B">{{counter}}</span>
+      <button onClick="{{openAa}}" aria-label="Ajustes de lectura" style="width:44px;height:44px;border-radius:22px;border:1.5px solid #E4DED2;background:#FFFFFF;cursor:pointer;font:700 15px 'Fraunces',serif">Aa</button>
+      <a href="Capitulo.dc.html" style="min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #E4DED2;background:#FFFFFF;color:#1C1A17;text-decoration:none;font-size:14px;font-weight:700;display:flex;align-items:center">Leer de corrido</a>
+    </div>
+  </header>
+
+  <div aria-label="Progreso del capítulo" style="display:flex;gap:4px;padding:14px clamp(16px, 3vw, 40px) 0">
+    <sc-for list="{{bars}}" as="b" hint-placeholder-count="18"><span style="flex:1;height:6px;border-radius:3px;background:{{b.bg}}"></span></sc-for>
+  </div>
+
+  <main style="flex:1;display:flex;flex-wrap:wrap;gap:24px;padding:24px clamp(16px, 3vw, 40px) 32px;align-items:flex-start">
+    <nav class="pv-nav" aria-label="Tarjetas del capítulo" style="flex:1 1 240px;max-width:290px;display:flex;flex-direction:column;gap:4px">
+      <span style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#6B6458;margin-bottom:4px">En este capítulo</span>
+      <sc-for list="{{navs}}" as="c" hint-placeholder-count="18">
+        <button onClick="{{c.pick}}" style="text-align:left;min-height:44px;padding:6px 12px;border-radius:14px;border:0;cursor:pointer;font:500 14px 'DM Sans',sans-serif;display:flex;align-items:center;gap:10px;background:{{c.navBg}};color:{{c.navFg}}">
+          <span style="width:12px;height:12px;border-radius:6px;flex:0 0 12px;background:{{c.dot}};border:1.5px solid #CFC8BA;box-sizing:border-box"></span>{{c.nav}}
+        </button>
+      </sc-for>
+    </nav>
+
+    <section tabIndex="0" onKeyDown="{{keys}}" aria-label="Tarjeta actual. Usa las flechas del teclado para avanzar" style="flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px;outline:none">
+      <div style="display:flex;gap:20px;align-items:stretch;min-height:640px">
+        <article style="flex:1 1 0;min-width:0;max-width:760px;border:1.5px solid #E4DED2;border-radius:40px 40px 40px 12px;background:{{cur.bg}};color:{{cur.fg}};box-sizing:border-box;display:flex;flex-direction:column;position:relative;overflow:hidden">
+          <sc-if value="{{cur.hasIllus}}" hint-placeholder-val="{{ true }}">
+            <div style="height:{{cur.illusH}};overflow:hidden;flex:0 0 auto">
+              <dc-import name="Ilustracion" kind="{{cur.illus}}" w="100%" h="{{cur.illusH}}" hint-size="100%,240px"></dc-import>
+            </div>
+          </sc-if>
+          <div style="padding:clamp(24px, 3.5vw, 48px);display:flex;flex-direction:column;gap:14px;flex:1;justify-content:{{cur.justify}};background:{{cur.innerBg}};color:{{cur.innerFg}}">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px">
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <span style="font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;opacity:0.75">{{cur.label}}</span>
+                <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:800;font-size:{{cur.titleSize}};line-height:1;letter-spacing:-1px;color:{{cur.titleColor}}">{{cur.title}}</h2>
+              </div>
+              <sc-if value="{{cur.canShare}}" hint-placeholder-val="{{ false }}">
+                <button onClick="{{doShare}}" style="flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #E4DED2;background:#FFFFFF;color:#1C1A17;cursor:pointer;font:700 14px 'DM Sans',sans-serif">Compartir</button>
+              </sc-if>
+            </div>
+            <sc-if value="{{cur.hasVerses}}" hint-placeholder-val="{{ false }}">
+              <p style="margin:0;font-family:'Literata',serif;font-size:{{rd.size}};line-height:1.75;max-width:62ch">
+                <sc-for list="{{cur.verses}}" as="v" hint-placeholder-count="3"><sup style="font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;margin-right:3px;color:#1F7A4D">{{v.n}}</sup><sc-for list="{{v.parts}}" as="p" hint-placeholder-count="1"><sc-if value="{{p.isPlain}}" hint-placeholder-val="{{ true }}"><span>{{p.text}}</span></sc-if><sc-if value="{{p.isWord}}" hint-placeholder-val="{{ false }}"><button class="pv-word" onClick="{{p.pick}}" style="font-weight:{{p.weight}}">{{p.text}}</button></sc-if></sc-for> </sc-for>
+              </p>
+            </sc-if>
+            <sc-if value="{{cur.text}}" hint-placeholder-val="{{ false }}">
+              <p style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:{{cur.textSize}};line-height:1.35;max-width:40ch">{{cur.text}}</p>
+            </sc-if>
+            <sc-if value="{{cur.isQuiz}}" hint-placeholder-val="{{ false }}">
+              <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:12px">
+                <sc-for list="{{quiz}}" as="q" hint-placeholder-count="3">
+                  <div style="background:#FFFFFF;border:1.5px solid #E4DED2;border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:8px">
+                    <p style="margin:0;font-weight:700;font-size:15px">{{q.q}}</p>
+                    <sc-for list="{{q.opts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" style="min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid {{o.bd}};background:{{o.bg}};color:{{o.fg}};font:700 14px 'DM Sans',sans-serif;cursor:pointer;text-align:left">{{o.text}}</button></sc-for>
+                    <sc-if value="{{q.feedback}}" hint-placeholder-val="{{ false }}"><p style="margin:0;font-size:13px;color:#4A443B">{{q.feedback}}</p></sc-if>
+                  </div>
+                </sc-for>
+              </div>
+              <p style="margin:0;font-weight:700;color:#1F7A4D">{{quizScore}}</p>
+            </sc-if>
+            <sc-if value="{{cur.isReto}}" hint-placeholder-val="{{ false }}">
+              <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:10px">
+                <sc-for list="{{gracias}}" as="g" hint-placeholder-count="3">
+                  <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;color:#CFC8BA">Gracias {{g.n}}
+                    <input value="{{g.v}}" onChange="{{g.set}}" placeholder="Hoy agradezco por…" style="min-height:46px;border-radius:16px;border:1.5px solid #4A443B;background:#2A2722;color:#FBF8F2;padding:0 14px;font:500 15px 'DM Sans',sans-serif">
+                  </label>
+                </sc-for>
+              </div>
+              <p style="margin:0;font-size:13px;color:#CFC8BA">{{graciasDone}}</p>
+            </sc-if>
+            <sc-if value="{{cur.isNotes}}" hint-placeholder-val="{{ false }}">
+              <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:10px">
+                <sc-for list="{{notesList}}" as="nt" hint-placeholder-count="4">
+                  <div style="background:#FFFFFF;border:1.5px solid #E4DED2;border-radius:20px;padding:14px 16px">
+                    <div style="display:flex;justify-content:space-between;gap:8px"><span style="font-size:12px;font-weight:700;color:#6B6458">{{nt.ref}}</span><span lang="he" dir="rtl" style="font-family:'Noto Serif Hebrew',serif;font-size:20px;color:#1F7A4D">{{nt.heb}}</span></div>
+                    <p style="margin:2px 0 6px;font-family:'Fraunces',serif;font-weight:700;font-size:19px">{{nt.term}} <span style="font-style:italic;font-weight:500;color:#1F7A4D">{{nt.orig}}</span></p>
+                    <p style="margin:0;font-size:14px;line-height:1.45;color:#4A443B">{{nt.text}}</p>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+            <sc-if value="{{cur.isEnd}}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-wrap:wrap;gap:12px">
+                <sc-if value="{{notRead}}" hint-placeholder-val="{{ true }}"><button onClick="{{markRead}}" style="min-height:56px;padding:0 26px;border:0;border-radius:999px;background:#1C1A17;color:#FFFFFF;font:700 16px 'DM Sans',sans-serif;cursor:pointer">Marcar como leído</button></sc-if>
+                <a href="#" style="min-height:56px;padding:0 26px;border-radius:999px;border:2px solid #1C1A17;color:#1C1A17;text-decoration:none;font-weight:700;font-size:16px;display:flex;align-items:center">Seguir con Génesis 2</a>
+              </div>
+            </sc-if>
+          </div>
+        </article>
+        <sc-if value="{{hasNext}}" hint-placeholder-val="{{ true }}">
+          <button onClick="{{next}}" aria-label="Ver la siguiente tarjeta" style="flex:0 0 clamp(90px, 13vw, 190px);border:0;cursor:pointer;border-radius:40px 12px 40px 40px;background:{{nxt.bg}};color:{{nxt.fg}};padding:24px 18px;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;opacity:0.9">
+            <span style="font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase">Sigue</span>
+            <span style="font-family:'Fraunces',serif;font-weight:700;font-size:20px;line-height:1.1">{{nxt.nav}}</span>
+          </button>
+        </sc-if>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center">
+        <div style="display:flex;gap:10px">
+          <button onClick="{{prev}}" aria-label="Tarjeta anterior" style="width:56px;height:56px;border-radius:28px;border:1.5px solid #E4DED2;background:#FFFFFF;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1C1A17" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+          <button onClick="{{next}}" aria-label="Tarjeta siguiente" style="width:56px;height:56px;border-radius:28px;border:0;background:#1F7A4D;cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+        </div>
+        <span style="font-size:14px;color:#4A443B">Flechas del teclado, clic o deslizar en pantallas táctiles</span>
+      </div>
+    </section>
+  </main>
+
+  <sc-if value="{{noteOpen}}" hint-placeholder-val="{{ false }}">
+    <button onClick="{{closeNote}}" aria-label="Cerrar nota" style="position:absolute;inset:0;border:0;background:rgba(28,26,23,0.45);cursor:pointer"></button>
+    <section role="dialog" aria-label="Nota del original" style="position:absolute;right:clamp(16px, 3vw, 40px);top:120px;width:min(420px, calc(100% - 32px));background:#FBF8F2;border-radius:32px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px">
+      <div style="background:#1F7A4D;color:#FFFFFF;border-radius:24px 24px 24px 8px;padding:18px;text-align:center">
+        <p lang="he" dir="rtl" style="margin:0;font-family:'Noto Serif Hebrew',serif;font-size:52px;line-height:1.15">{{note.heb}}</p>
+        <p style="margin:4px 0 0;font-family:'Fraunces',serif;font-weight:800;font-size:24px">{{note.orig}}</p>
+      </div>
+      <p style="margin:4px 0 0;font-size:12px;font-weight:700;color:#6B6458">{{note.ref}} · {{note.term}}</p>
+      <p style="margin:0;font-size:16px;line-height:1.5">{{note.text}}</p>
+      <button onClick="{{closeNote}}" style="min-height:52px;border:0;border-radius:999px;background:#1C1A17;color:#FFFFFF;font:700 16px 'DM Sans',sans-serif;cursor:pointer">Seguir leyendo</button>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{aaOpen}}" hint-placeholder-val="{{ false }}">
+    <button onClick="{{closeAa}}" aria-label="Cerrar ajustes" style="position:absolute;inset:0;border:0;background:rgba(28,26,23,0.45);cursor:pointer"></button>
+    <section role="dialog" aria-label="Ajustes de lectura" style="position:absolute;right:clamp(16px, 3vw, 40px);top:84px;width:min(400px, calc(100% - 32px));background:#FBF8F2;border-radius:32px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px">
+      <h2 style="margin:0;font-family:'Fraunces',serif;font-weight:800;font-size:26px">Ajustes de lectura</h2>
+      <p style="margin:0;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#6B6458">Tamaño de letra</p>
+      <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:8px">
+        <sc-for list="{{sizes}}" as="s" hint-placeholder-count="4"><button onClick="{{s.pick}}" style="min-height:48px;border-radius:16px;border:1.5px solid #E4DED2;background:{{s.bg}};color:{{s.fg}};font:700 15px 'DM Sans',sans-serif;cursor:pointer">{{s.label}} px</button></sc-for>
+      </div>
+      <p style="margin:0;font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#6B6458">Tema</p>
+      <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:8px">
+        <sc-for list="{{themeOpts}}" as="t" hint-placeholder-count="3"><button onClick="{{t.pick}}" style="min-height:48px;border-radius:16px;border:1.5px solid #E4DED2;background:{{t.bg}};color:{{t.fg}};font:700 15px 'DM Sans',sans-serif;cursor:pointer">{{t.label}}</button></sc-for>
+      </div>
+      <button onClick="{{toggleMotion}}" style="min-height:52px;border-radius:16px;border:1.5px solid #E4DED2;background:#FFFFFF;font:700 15px 'DM Sans',sans-serif;cursor:pointer">{{motionLabel}}</button>
+      <button onClick="{{closeAa}}" style="min-height:52px;border:0;border-radius:999px;background:#1C1A17;color:#FFFFFF;font:700 16px 'DM Sans',sans-serif;cursor:pointer">Listo</button>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{shareOpen}}" hint-placeholder-val="{{ false }}">
+    <button onClick="{{closeShare}}" aria-label="Cerrar compartir" style="position:absolute;inset:0;border:0;background:rgba(28,26,23,0.55);cursor:pointer"></button>
+    <section role="dialog" aria-label="Compartir versículo" style="position:absolute;left:50%;top:110px;transform:translateX(-50%);width:min(380px, calc(100% - 32px));background:#FBF8F2;border-radius:32px;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;align-items:center">
+      <div style="width:300px;height:300px;box-sizing:border-box;border-radius:28px;background:{{share.bg}};color:{{share.fg}};padding:26px;display:flex;flex-direction:column;justify-content:space-between">
+        <span style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase">BibliaversionAI</span>
+        <p style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:21px;line-height:1.25">«{{share.text}}»</p>
+        <span style="font-family:'Fraunces',serif;font-style:italic;font-size:16px">{{share.ref}}</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:8px;width:100%">
+        <button style="min-height:48px;border-radius:16px;border:0;background:#1F7A4D;color:#FFFFFF;font:700 14px 'DM Sans',sans-serif;cursor:pointer">WhatsApp</button>
+        <button style="min-height:48px;border-radius:16px;border:0;background:#5B21B6;color:#FFFFFF;font:700 14px 'DM Sans',sans-serif;cursor:pointer">Instagram</button>
+        <button style="min-height:48px;border-radius:16px;border:1.5px solid #E4DED2;background:#FFFFFF;font:700 14px 'DM Sans',sans-serif;cursor:pointer">Descargar</button>
+      </div>
+      <button onClick="{{closeShare}}" style="width:100%;min-height:48px;border:0;border-radius:999px;background:#1C1A17;color:#FFFFFF;font:700 15px 'DM Sans',sans-serif;cursor:pointer">Cerrar</button>
+    </section>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1100}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = this.initState(); }
+  data() {
+    const G = '#1F7A4D', Y = '#F2C14E', D = '#1C1A17', W = '#FFFFFF', C = '#FBF8F2';
+    const S = (label, title, illus, color, share, verses) => ({ kind: 'reading', bg: C, fg: D, label, title, illus, color, share, verses, aria: title });
+    return [
+      { kind: 'cover', bg: G, fg: W, illus: 'cover', aria: 'Portada' },
+      { kind: 'text', bg: Y, fg: D, label: 'Antes de leer', size: '22px', aria: 'Antes de leer',
+        text: 'Estás a punto de leer el inicio de todo. En este capítulo verás cómo Dios crea el universo entero con el poder de su palabra y coloca a la humanidad como la corona de su creación. Desde la primera frase, el Espíritu de Dios y la Palabra creadora ya apuntan a Jesús, por medio de quien todo fue hecho.' },
+      S('Escena 1 de 8', 'El comienzo de todo', 'abismo', '#24324A', 1, [
+        { n: '1', t: 'En el principio, {elohim:Dios} creó los cielos y la tierra.' },
+        { n: '2', t: 'La tierra estaba {tohu:desordenada y vacía}, la oscuridad cubría el abismo profundo, y el Espíritu de Dios {merajefet:se movía} sobre la superficie de las aguas.' }]),
+      S('Escena 2 de 8', 'Día 1: La luz', 'luz', '#B45309', 3, [
+        { n: '3', t: 'Entonces Dios dijo: «¡Que exista la luz!». Y la luz existió.' },
+        { n: '4', t: 'Dios vio que la luz era buena, y separó la luz de la oscuridad.' },
+        { n: '5', t: 'A la luz la llamó «Día» y a la oscuridad la llamó «Noche». Pasó la tarde y llegó la mañana: ese fue el primer día.' }]),
+      S('Escena 3 de 8', 'Día 2: El cielo', 'cielo', '#1D4ED8', 6, [
+        { n: '6', t: 'Luego Dios dijo: «¡Que haya un espacio firme en medio de las aguas para separar las aguas de arriba de las de abajo!».' },
+        { n: '7', t: 'Así lo hizo Dios: formó ese espacio y separó el agua que quedó debajo de él del agua que quedó por encima. Y así sucedió.' },
+        { n: '8', t: 'A ese espacio Dios lo llamó «Cielo». Pasó la tarde y llegó la mañana: ese fue el segundo día.' }]),
+      S('Escena 4 de 8', 'Día 3: Tierra firme, mares y plantas', 'tierra', '#15803D', 11, [
+        { n: '9', t: 'Después Dios dijo: «¡Que las aguas que están debajo del cielo se reúnan en un solo lugar, y que aparezca la tierra seca!». Y así sucedió.' },
+        { n: '10', t: 'A la parte seca Dios la llamó «Tierra», y al conjunto de las aguas lo llamó «Mares». Y vio Dios que esto era bueno.' },
+        { n: '11', t: 'Entonces Dios dijo: «¡Que la tierra produzca vegetación: hierbas que den semilla y árboles frutales que den fruto con su semilla según su especie sobre la tierra!». Y así sucedió.' },
+        { n: '12', t: 'La tierra brotó hierbas con semilla según su especie y árboles que daban fruto con su semilla, cada uno según su especie. Y vio Dios que esto era bueno.' },
+        { n: '13', t: 'Pasó la tarde y llegó la mañana: ese fue el tercer día.' }]),
+      S('Escena 5 de 8', 'Día 4: El sol, la luna y las estrellas', 'astros', '#3730A3', 16, [
+        { n: '14', t: 'Luego Dios dijo: «¡Que haya luces en el cielo para separar el día de la noche, que sirvan como señales para marcar las estaciones, los días y los años,' },
+        { n: '15', t: 'y que alumbren desde el cielo sobre la tierra!». Y así sucedió.' },
+        { n: '16', t: 'Dios hizo las dos grandes lumbreras: la lumbrera mayor para gobernar el día y la lumbrera menor para gobernar la noche; también hizo las estrellas.' },
+        { n: '17', t: 'Dios las colocó en el cielo para alumbrar la tierra,' },
+        { n: '18', t: 'para gobernar el día y la noche, y para separar la luz de la oscuridad. Y vio Dios que esto era bueno.' },
+        { n: '19', t: 'Pasó la tarde y llegó la mañana: ese fue el cuarto día.' }]),
+      S('Escena 6 de 8', 'Día 5: Peces y aves', 'mar', '#0E7490', 20, [
+        { n: '20', t: 'Después Dios dijo: «¡Que las aguas se llenen de seres vivos, y que las aves vuelen sobre la tierra por el cielo abierto!».' },
+        { n: '21', t: 'Así creó Dios los grandes animales del mar, todo ser vivo que se mueve y llena las aguas según su especie, y toda ave con alas según su especie. Y vio Dios que esto era bueno.' },
+        { n: '22', t: 'Dios los bendijo diciendo: «¡Reprodúzcanse, multiplíquense y llenen las aguas de los mares; y que las aves se multipliquen sobre la tierra!».' },
+        { n: '23', t: 'Pasó la tarde y llegó la mañana: ese fue el quinto día.' }]),
+      S('Escena 7 de 8', 'Día 6: Animales terrestres y la humanidad', 'humanidad', '#C2410C', 27, [
+        { n: '24', t: 'Luego Dios dijo: «¡Que la tierra produzca seres vivos según su especie: ganado, animales que se arrastran y animales salvajes según su especie!». Y así sucedió.' },
+        { n: '25', t: 'Dios hizo los animales salvajes de la tierra según su especie, el ganado según su especie y todo animal que se arrastra sobre el suelo según su especie. Y vio Dios que esto era bueno.' },
+        { n: '26', t: 'Entonces Dios dijo: «Hagamos al ser humano a nuestra {tselem:imagen, conforme a nuestra semejanza}. Que gobiernen sobre los peces del mar, las aves del cielo, el ganado, toda la tierra y todo animal que se arrastra sobre la tierra».' },
+        { n: '27', t: 'Así que Dios creó al ser humano a su propia imagen; a imagen de Dios lo creó; hombre y mujer los creó.' },
+        { n: '28', t: 'Dios los bendijo y les dijo: «Sean fecundos y multiplíquense; llenen la tierra y gobiérnenla; tengan autoridad sobre los peces del mar, las aves del cielo y todo ser vivo que se mueve sobre la tierra».' }]),
+      S('Escena 8 de 8', 'Día 6 (continúa)', 'bueno', '#9A3412', 31, [
+        { n: '29', t: 'Y añadió Dios: «Miren, les doy toda planta que da semilla sobre toda la tierra y todo árbol que tiene fruto con semilla: eso les servirá de alimento.' },
+        { n: '30', t: 'Y a todo animal salvaje de la tierra, a toda ave del cielo y a todo lo que se arrastra sobre la tierra que tiene vida, les doy toda hierba verde como alimento». Y así sucedió.' },
+        { n: '31', t: 'Dios miró todo lo que había hecho, y vio que era {tov:muy bueno}. Pasó la tarde y llegó la mañana: ese fue el sexto día.' }]),
+      { kind: 'text', bg: G, fg: W, label: '¿Dónde vemos a Jesús aquí?', size: '21px', aria: 'Dónde vemos a Jesús',
+        text: 'Juan 1:1–3 revela que Jesús es la Palabra eterna por medio de quien Dios creó todas las cosas. Cuando lees «Dios dijo…», estás viendo en acción al Hijo de Dios, quien además es la «imagen del Dios invisible» (Colosenses 1:15) y el único que puede restaurar en nosotros la imagen de Dios dañada por el pecado.' },
+      { kind: 'text', bg: '#C2410C', fg: W, label: 'Para tu vida hoy', title: 'No eres un accidente', size: '22px', aria: 'No eres un accidente',
+        text: 'Fuiste diseñado a imagen de Dios (v. 27). Tu valor no depende de tu físico, tu dinero ni la opinión de tus amigos, sino de quien te creó.' },
+      { kind: 'text', bg: '#5B21B6', fg: W, label: 'Para tu vida hoy', title: 'Tu vida tiene propósito', size: '22px', aria: 'Tu vida tiene propósito',
+        text: 'Dios confió el cuidado de su creación a la humanidad (v. 28). Estudiar, trabajar, crear y cuidar lo que te rodea también es parte de honrar a Dios.' },
+      { kind: 'clave', bg: Y, fg: D, aria: 'Versículo clave', ref: 'Génesis 1:27',
+        text: 'Así que Dios creó al ser humano a su propia imagen; a imagen de Dios lo creó; hombre y mujer los creó.' },
+      { kind: 'quiz', bg: C, fg: D, aria: 'Mini quiz' },
+      { kind: 'reto', bg: D, fg: C, aria: 'Reto del día',
+        text: 'Al mirar el cielo, la naturaleza o simplemente respirar hoy, agradece a Jesús —tu Creador y Salvador— por darte vida e identidad a su imagen.' },
+      { kind: 'notes', bg: C, fg: D, aria: 'Notas del texto original' },
+      { kind: 'end', bg: Y, fg: D, aria: 'Final del capítulo' }
+    ];
+  }
+  notesData() {
+    return {
+      elohim: { ref: 'v. 1', term: 'Dios', orig: 'Elohim', heb: 'אֱלֹהִים', text: 'Palabra hebrea en plural usada con verbos en singular cuando se refiere al único Dios verdadero, expresando su majestad y plenitud infinita.' },
+      tohu: { ref: 'v. 2', term: 'Desordenada y vacía', orig: 'tohu wa-bohu', heb: 'תֹהוּ וָבֹהוּ', text: 'Rima hebrea que describe una tierra aún sin forma ni habitantes, lista para ser moldeada por Dios.' },
+      merajefet: { ref: 'v. 2', term: 'Se movía', orig: 'merajéfet', heb: 'מְרַחֶפֶת', text: 'En hebreo evoca el movimiento protector de un ave que aletea sobre su nido, mostrando el cuidado del Espíritu desde el inicio.' },
+      tselem: { ref: 'v. 26', term: 'Imagen y semejanza', orig: 'tsélem u-demut', heb: 'צֶלֶם וּדְמוּת', text: 'Significa que los seres humanos fuimos hechos para reflejar el carácter, la creatividad y la autoridad de Dios en la tierra.' },
+      tov: { ref: 'v. 31', term: 'Muy bueno', orig: 'tov me’ód', heb: 'טוֹב מְאֹד', text: 'Al terminar la creación humana, Dios no solo dice «bueno» como en los días anteriores, sino «bueno en gran manera».' }
+    };
+  }
+  quizData() {
+    return [
+      { q: '¿Qué creó Dios el primer día?', opts: ['La luz', 'Los peces', 'El sol'], ok: 0 },
+      { q: '¿Qué día creó Dios el sol, la luna y las estrellas?', opts: ['El día 2', 'El día 4', 'El día 6'], ok: 1 },
+      { q: '¿A imagen de quién fue creado el ser humano?', opts: ['De los ángeles', 'De Dios', 'De los animales'], ok: 1 }
+    ];
+  }
+  parts(t) {
+    const out = []; const re = /\{(\w+):([^}]+)\}/g; let last = 0, m;
+    while ((m = re.exec(t))) {
+      if (m.index > last) out.push({ text: t.slice(last, m.index), isWord: false, isPlain: true, pick: null, weight: '400' });
+      const key = m[1];
+      out.push({ text: m[2], isWord: true, isPlain: false, weight: key === 'tov' ? '700' : '400', pick: () => this.setState({ note: key }) });
+      last = re.lastIndex;
+    }
+    if (last < t.length) out.push({ text: t.slice(last), isWord: false, isPlain: true, pick: null, weight: '400' });
+    return out;
+  }
+  plain(t) { return t.replace(/\{\w+:([^}]+)\}/g, '$1'); }
+  shared() {
+    const st = this.state;
+    const themes = { claro: { bg: '#FFFFFF', fg: '#24211C' }, sepia: { bg: '#F4ECD8', fg: '#3B2F1E' }, oscuro: { bg: '#22201C', fg: '#EDE6DA' } };
+    const th = themes[st.theme] || themes.claro;
+    const notes = this.notesData();
+    const quiz = this.quizData().map((q, qi) => {
+      const ans = st.answers[qi];
+      return { q: q.q, feedback: ans === undefined ? '' : (ans === q.ok ? '¡Correcto!' : 'Casi. La respuesta es: ' + q.opts[q.ok]),
+        opts: q.opts.map((o, oi) => {
+          const chosen = ans === oi, right = ans !== undefined && oi === q.ok;
+          return { text: o, pick: () => this.setState({ answers: { ...this.state.answers, [qi]: oi } }),
+            bg: right ? '#1F7A4D' : (chosen ? '#9F1239' : '#FFFFFF'), fg: (right || chosen) ? '#FFFFFF' : '#1C1A17', bd: (right || chosen) ? 'transparent' : '#E4DED2' };
+        }) };
+    });
+    const score = this.quizData().filter((q, qi) => st.answers[qi] === q.ok).length;
+    const answered = Object.keys(st.answers).length;
+    const note = st.note ? notes[st.note] : null;
+    return {
+      rd: { bg: th.bg, fg: th.fg, size: st.size + 'px', title: st.theme === 'oscuro' ? '#86EFAC' : '#1F7A4D' },
+      quiz, quizScore: answered === 3 ? 'Acertaste ' + score + ' de 3' : 'Responde las 3 preguntas',
+      gracias: [0, 1, 2].map(k => ({ n: k + 1, v: st.gracias[k] || '', set: (e) => { const g = [...this.state.gracias]; g[k] = e.target.value; this.setState({ gracias: g }); } })),
+      graciasDone: st.gracias.filter(x => x && x.trim()).length + ' de 3 escritas · se guardan solo en tu teléfono',
+      notesList: Object.keys(notes).map(k => notes[k]),
+      noteOpen: !!note, note: note || { ref: '', term: '', orig: '', heb: '', text: '' },
+      closeNote: () => this.setState({ note: null }),
+      aaOpen: st.aa, openAa: () => this.setState({ aa: true }), closeAa: () => this.setState({ aa: false }),
+      sizes: [16, 18, 20, 22].map(s => ({ label: s + '', pick: () => this.setState({ size: s }), bg: st.size === s ? '#1F7A4D' : '#FFFFFF', fg: st.size === s ? '#FFFFFF' : '#1C1A17' })),
+      themeOpts: [['claro', 'Claro'], ['sepia', 'Sepia'], ['oscuro', 'Oscuro']].map(([k, l]) => ({ label: l, pick: () => this.setState({ theme: k }), bg: st.theme === k ? '#1F7A4D' : themes[k].bg, fg: st.theme === k ? '#FFFFFF' : themes[k].fg })),
+      motionLabel: st.motion ? 'Animaciones: activadas' : 'Animaciones: reducidas',
+      toggleMotion: () => this.setState({ motion: !this.state.motion }),
+      shareOpen: !!st.share, share: st.share || { text: '', ref: '', bg: '#1F7A4D' },
+      closeShare: () => this.setState({ share: null }),
+      notRead: !st.read, markRead: () => this.setState({ read: true }),
+      endTitle: st.read ? '¡Día 1 completo!' : '¡Terminaste Génesis 1!',
+      endText: st.read ? 'Llevas 4 de 5 días esta semana. Mañana: Génesis 2.' : 'Marca el capítulo como leído para sumar el día a tu semana.'
+    };
+  }
+  initState() { return { i: 0, read: false, note: null, aa: false, size: 18, theme: 'claro', motion: true, share: null, answers: {}, gracias: ['', '', ''] }; }
+  shareFor(c) {
+    if (c.kind === 'clave') return { text: c.text, ref: c.ref, bg: '#F2C14E', fg: '#1C1A17' };
+    const v = (c.verses || []).find(x => x.n === String(c.share)) || (c.verses || [])[0];
+    return v ? { text: this.plain(v.t), ref: 'Génesis 1:' + v.n, bg: c.color, fg: '#FFFFFF' } : null;
+  }
+
+  go(d, n) { this.setState({ i: Math.max(0, Math.min(n - 1, this.state.i + d)) }); }
+  renderVals() {
+    const G = '#1F7A4D', W = '#FFFFFF';
+    const sh = this.shared();
+    const raw = this.data();
+    const n = raw.length;
+    const i = this.state.i;
+    const navName = (c) => ({ cover: 'Portada', clave: 'Versículo clave', quiz: 'Mini quiz', reto: 'Reto del día', notes: 'Notas del original', end: 'Final del capítulo' })[c.kind] || c.title || c.label;
+    const navs = raw.map((c, k) => ({ nav: navName(c), dot: c.color || c.bg, pick: () => this.setState({ i: k }),
+      navBg: k === i ? '#E3F4EA' : 'transparent', navFg: k === i ? '#145336' : '#4A443B' }));
+    const c = raw[i];
+    const k = c.kind;
+    const reading = k === 'reading';
+    const labels = { cover: 'Etapa 1 · Orígenes', clave: 'Versículo para memorizar', quiz: 'Mini quiz', reto: 'Reto del día', notes: 'Para profundizar', end: 'Génesis 1' };
+    const titles = { cover: 'Génesis 1', clave: c.ref || '', quiz: '¿Qué recuerdas?', reto: 'Tres gracias', notes: 'Notas del texto original', end: this.state.read ? '¡Día 1 completo!' : '¡Terminaste el capítulo!' };
+    const texts = { cover: 'El comienzo de todo · ' + n + ' tarjetas · 31 versículos', clave: c.text ? '«' + c.text + '»' : '', end: sh.endText };
+    const text = k in texts ? texts[k] : (reading ? '' : (c.text || ''));
+    const cur = {
+      bg: reading ? sh.rd.bg : c.bg, fg: reading ? sh.rd.fg : c.fg,
+      innerBg: reading ? sh.rd.bg : 'transparent', innerFg: reading ? sh.rd.fg : c.fg,
+      label: labels[k] || c.label || '', title: k in titles ? titles[k] : (c.title || ''),
+      titleColor: reading ? sh.rd.title : 'inherit',
+      text, hasVerses: reading,
+      verses: (c.verses || []).map(v => ({ n: v.n, parts: this.parts(v.t) })),
+      hasIllus: reading || k === 'cover', illus: c.illus || 'cover', illusH: k === 'cover' ? '330px' : '240px',
+      justify: reading ? 'flex-start' : 'center',
+      isQuiz: k === 'quiz', isReto: k === 'reto', isNotes: k === 'notes', isEnd: k === 'end',
+      canShare: reading || k === 'clave',
+      titleSize: k === 'cover' ? 'clamp(56px, 7vw, 96px)' : (reading ? 'clamp(30px, 3vw, 42px)' : 'clamp(32px, 3.4vw, 48px)'),
+      textSize: k === 'clave' ? 'clamp(26px, 2.8vw, 38px)' : (text.length > 220 ? 'clamp(19px, 1.7vw, 23px)' : 'clamp(22px, 2.2vw, 30px)')
+    };
+    const nx = raw[Math.min(n - 1, i + 1)];
+    return {
+      ...sh,
+      navs, cur,
+      nxt: { bg: nx.color || nx.bg, fg: nx.kind === 'reading' ? W : nx.fg, nav: navName(nx) }, hasNext: i < n - 1,
+      doShare: () => { const s = this.shareFor(c); if (s) this.setState({ share: s }); },
+      counter: (i + 1) + ' de ' + n,
+      bars: raw.map((_, j) => ({ bg: j <= i ? G : '#E4DED2' })),
+      prev: () => this.go(-1, n), next: () => this.go(1, n),
+      keys: (e) => { if (e.key === 'ArrowRight') this.go(1, n); if (e.key === 'ArrowLeft') this.go(-1, n); }
+    };
+  }
+}
+</script>
+</body>
+</html>

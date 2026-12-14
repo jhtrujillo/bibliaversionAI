@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántas veces le perdonó David la vida a Saúl en total?",
+      "opciones": [
+        "Una vez",
+        "Ninguna",
+        "Dos veces"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién quería matar a Saúl mientras dormía?",
+      "opciones": [
+        "Abner",
+        "Jonatán",
+        "Abisai"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quién confrontó David desde lejos?",
+      "opciones": [
+        "A Abner y a Saúl",
+        "A Goliat",
+        "A Samuel"
+      ],
+      "correcta": 0
+    }
+  ]
+}

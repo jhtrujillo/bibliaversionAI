@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De qué color era la vaca usada para la purificación?",
+      "opciones": [
+        "Negra",
+        "Rojiza",
+        "Blanca"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A qué sacerdote se le entregaba?",
+      "opciones": [
+        "A Eleazar",
+        "A Finees",
+        "A Aarón"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos días quedaba impuro quien tocaba un cadáver?",
+      "opciones": [
+        "Treinta días",
+        "Un día",
+        "Siete días"
+      ],
+      "correcta": 2
+    }
+  ]
+}

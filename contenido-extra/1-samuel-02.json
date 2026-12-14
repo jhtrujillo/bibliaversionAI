@@ -1,0 +1,32 @@
+{
+  "clave": 26,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Ana después de dedicar a Samuel?",
+      "opciones": [
+        "Se fue de Silo para siempre",
+        "Lloró de tristeza",
+        "Cantó un cántico a Dios"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo eran los hijos de Elí?",
+      "opciones": [
+        "Grandes profetas",
+        "Perversos y sin respeto por Jehová",
+        "Fieles y humildes"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo crecía Samuel según el versículo 26?",
+      "opciones": [
+        "En riqueza",
+        "Solo en fuerza",
+        "En estatura y en el favor de Dios y de la gente"
+      ],
+      "correcta": 2
+    }
+  ]
+}

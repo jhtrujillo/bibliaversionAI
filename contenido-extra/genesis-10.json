@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿De quiénes habla el registro de este capítulo?",
+      "opciones": [
+        "De los doce hijos de Jacob",
+        "De los descendientes de los hijos de Noé",
+        "De los reyes de Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cuál de estos nombres aparece como hijo de Cam?",
+      "opciones": [
+        "Abram",
+        "Isaac",
+        "Canaán"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde comenzó el reino que se menciona en el versículo 10?",
+      "opciones": [
+        "En Jerusalén",
+        "En Babel",
+        "En Egipto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

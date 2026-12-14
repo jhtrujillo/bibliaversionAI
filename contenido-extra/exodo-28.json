@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Para quiénes se hicieron las vestiduras sagradas?",
+      "opciones": [
+        "Para Aarón y sus hijos, los sacerdotes",
+        "Para los reyes",
+        "Para Moisés"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué representaban las doce piedras del pectoral?",
+      "opciones": [
+        "Los doce meses",
+        "Doce ángeles",
+        "Las doce tribus de Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo se llama la prenda sacerdotal hecha de oro y telas de colores?",
+      "opciones": [
+        "El efod",
+        "El manto real",
+        "La túnica de José"
+      ],
+      "correcta": 0
+    }
+  ]
+}

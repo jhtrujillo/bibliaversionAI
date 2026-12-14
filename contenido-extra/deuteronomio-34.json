@@ -1,0 +1,32 @@
+{
+  "clave": 10,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde murió Moisés?",
+      "opciones": [
+        "En Egipto",
+        "En la tierra de Moab",
+        "En Canaán"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué estaba Josué lleno de sabiduría?",
+      "opciones": [
+        "Porque estudió en Egipto",
+        "Porque Moisés había puesto sus manos sobre él",
+        "Porque era rey"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué dice el versículo 10 sobre Moisés?",
+      "opciones": [
+        "Nació en Canaán",
+        "Nunca hubo otro profeta como él",
+        "Fue el último rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

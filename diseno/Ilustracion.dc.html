@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ilustraciones de escena · Génesis 1</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width:{{w}};height:{{h}};display:flex;overflow:hidden;background:{{bg}}">
+  <svg viewBox="0 0 390 260" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" aria-hidden="true" style="display:block">
+    <sc-if value="{{is.cover}}" hint-placeholder-val="{{ false }}">
+      <circle cx="300" cy="90" r="130" fill="#2E9A63"></circle><circle cx="250" cy="170" r="44" fill="#F2C14E"></circle>
+      <circle cx="60" cy="50" r="3" fill="#E3F4EA"></circle><circle cx="120" cy="30" r="2" fill="#E3F4EA"></circle><circle cx="90" cy="110" r="2.5" fill="#E3F4EA"></circle>
+    </sc-if>
+    <sc-if value="{{is.abismo}}" hint-placeholder-val="{{ false }}">
+      <path d="M0 170 Q 50 150 100 170 T 200 170 T 300 170 T 400 170 V260 H0Z" fill="#2F4466"></path>
+      <path d="M0 200 Q 50 182 100 200 T 200 200 T 300 200 T 400 200 V260 H0Z" fill="#3A5480"></path>
+      <path d="M40 110 C 120 60, 200 140, 280 90 S 360 70, 380 100" fill="none" stroke="#9DB4D8" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"></path>
+      <path d="M60 135 C 140 95, 210 160, 300 120" fill="none" stroke="#C9D8EE" stroke-width="2" stroke-linecap="round" stroke-dasharray="1 9"></path>
+    </sc-if>
+    <sc-if value="{{is.luz}}" hint-placeholder-val="{{ false }}">
+      <rect x="0" y="170" width="390" height="90" fill="#7C2D12"></rect>
+      <g stroke="#FCD34D" stroke-width="5" stroke-linecap="round"><path d="M195 20 V0"></path><path d="M120 50 L104 34"></path><path d="M270 50 L286 34"></path><path d="M90 120 H62"></path><path d="M300 120 H328"></path></g>
+      <circle cx="195" cy="125" r="70" fill="#F2C14E"></circle><circle cx="195" cy="125" r="44" fill="#FDE68A"></circle>
+    </sc-if>
+    <sc-if value="{{is.cielo}}" hint-placeholder-val="{{ false }}">
+      <g fill="#FFFFFF"><ellipse cx="110" cy="80" rx="60" ry="24"></ellipse><ellipse cx="150" cy="66" rx="40" ry="26"></ellipse><ellipse cx="290" cy="110" rx="52" ry="20"></ellipse><ellipse cx="315" cy="98" rx="30" ry="20"></ellipse></g>
+      <path d="M0 190 Q 50 170 100 190 T 200 190 T 300 190 T 400 190 V260 H0Z" fill="#3B82F6"></path>
+      <path d="M0 220 Q 50 204 100 220 T 200 220 T 300 220 T 400 220 V260 H0Z" fill="#1E3A8A"></path>
+    </sc-if>
+    <sc-if value="{{is.tierra}}" hint-placeholder-val="{{ false }}">
+      <path d="M0 200 Q 60 190 120 205 V260 H0Z" fill="#0E7490"></path>
+      <path d="M90 260 Q 180 120 300 170 T 390 150 V260Z" fill="#166534"></path>
+      <path d="M200 260 Q 290 190 390 210 V260Z" fill="#4D7C0F"></path>
+      <rect x="262" y="105" width="10" height="60" rx="4" fill="#78350F"></rect><circle cx="267" cy="92" r="34" fill="#84CC16"></circle>
+      <circle cx="255" cy="85" r="6" fill="#F2C14E"></circle><circle cx="280" cy="100" r="6" fill="#F2C14E"></circle>
+      <path d="M160 190 q 6 -22 0 -34 M160 172 q 12 -8 16 -20 M160 178 q -12 -6 -14 -18" stroke="#BEF264" stroke-width="4" fill="none" stroke-linecap="round"></path>
+    </sc-if>
+    <sc-if value="{{is.astros}}" hint-placeholder-val="{{ false }}">
+      <circle cx="110" cy="120" r="56" fill="#F2C14E"></circle><circle cx="110" cy="120" r="36" fill="#FDE68A"></circle>
+      <circle cx="285" cy="100" r="40" fill="#E0E7FF"></circle><circle cx="305" cy="88" r="36" fill="#3730A3"></circle>
+      <g fill="#E0E7FF"><circle cx="200" cy="40" r="3"></circle><circle cx="240" cy="180" r="2.5"></circle><circle cx="350" cy="190" r="3"></circle><circle cx="30" cy="40" r="2"></circle><circle cx="190" cy="210" r="2"></circle><circle cx="360" cy="40" r="2.5"></circle></g>
+    </sc-if>
+    <sc-if value="{{is.mar}}" hint-placeholder-val="{{ false }}">
+      <path d="M0 150 Q 50 132 100 150 T 200 150 T 300 150 T 400 150 V260 H0Z" fill="#155E75"></path>
+      <g fill="#67E8F9"><ellipse cx="110" cy="200" rx="26" ry="12"></ellipse><path d="M84 200 l-16 -12 v24z"></path><ellipse cx="260" cy="225" rx="20" ry="9"></ellipse><path d="M240 225 l-12 -9 v18z"></path></g>
+      <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M150 60 q 12 -14 24 0 q 12 -14 24 0"></path><path d="M250 90 q 9 -10 18 0 q 9 -10 18 0"></path><path d="M70 100 q 8 -9 16 0 q 8 -9 16 0"></path></g>
+    </sc-if>
+    <sc-if value="{{is.humanidad}}" hint-placeholder-val="{{ false }}">
+      <circle cx="320" cy="60" r="30" fill="#F2C14E"></circle>
+      <path d="M0 220 Q 195 150 390 220 V260 H0Z" fill="#7C2D12"></path>
+      <circle cx="165" cy="105" r="20" fill="#FED7AA"></circle><path d="M138 200 q 0 -66 27 -70 q 27 4 27 70z" fill="#FED7AA"></path>
+      <circle cx="228" cy="112" r="18" fill="#FDBA74"></circle><path d="M204 200 q 0 -60 24 -64 q 24 4 24 64z" fill="#FDBA74"></path>
+      <path d="M188 160 q 10 8 20 0" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round"></path>
+    </sc-if>
+    <sc-if value="{{is.bueno}}" hint-placeholder-val="{{ false }}">
+      <path d="M0 210 Q 195 170 390 210 V260 H0Z" fill="#7C2D12"></path>
+      <rect x="188" y="110" width="14" height="90" rx="5" fill="#451A03"></rect>
+      <circle cx="195" cy="95" r="62" fill="#4D7C0F"></circle><circle cx="160" cy="110" r="34" fill="#65A30D"></circle><circle cx="232" cy="108" r="34" fill="#65A30D"></circle>
+      <g fill="#F2C14E"><circle cx="170" cy="80" r="8"></circle><circle cx="215" cy="70" r="8"></circle><circle cx="240" cy="115" r="8"></circle><circle cx="150" cy="120" r="8"></circle><circle cx="195" cy="120" r="8"></circle></g>
+      <g stroke="#FDE68A" stroke-width="4" stroke-linecap="round"><path d="M60 70 v20 M50 80 h20"></path><path d="M330 60 v16 M322 68 h16"></path></g>
+    </sc-if>
+  </svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"kind":{"editor":"enum","options":["cover","abismo","luz","cielo","tierra","astros","mar","humanidad","bueno"],"default":"luz"},"w":{"editor":null,"default":"390px"},"h":{"editor":null,"default":"260px"},"$preview":{"width":390,"height":260}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const kind = this.props.kind ?? 'luz';
+    const bgs = { cover: '#1F7A4D', abismo: '#24324A', luz: '#B45309', cielo: '#1D4ED8', tierra: '#15803D', astros: '#3730A3', mar: '#0E7490', humanidad: '#C2410C', bueno: '#9A3412' };
+    const is = {};
+    Object.keys(bgs).forEach(k => { is[k] = k === kind; });
+    return { is, bg: bgs[kind] || '#1F7A4D', w: this.props.w ?? '390px', h: this.props.h ?? '260px' };
+  }
+}
+</script>
+</body>
+</html>

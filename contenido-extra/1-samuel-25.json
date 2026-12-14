@@ -1,0 +1,32 @@
+{
+  "clave": 32,
+  "quiz": [
+    {
+      "pregunta": "¿Quién murió al inicio del capítulo?",
+      "opciones": [
+        "Saúl",
+        "Jonatán",
+        "Samuel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién rechazó con desprecio a David?",
+      "opciones": [
+        "Aquis",
+        "Abner",
+        "Nabal"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién intercedió y calmó la ira de David?",
+      "opciones": [
+        "Abigail",
+        "Ana",
+        "Mical"
+      ],
+      "correcta": 0
+    }
+  ]
+}

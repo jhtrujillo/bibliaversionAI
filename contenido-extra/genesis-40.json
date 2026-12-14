@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes compartieron la cárcel con José en este capítulo?",
+      "opciones": [
+        "Sus hermanos",
+        "Dos soldados",
+        "El copero y el panadero del rey"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué notó José cuando fue a verlos una mañana?",
+      "opciones": [
+        "Que habían escapado",
+        "Que estaban dormidos",
+        "Que estaban muy tristes"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué le pidió José al copero?",
+      "opciones": [
+        "Que se acordara de él ante el faraón",
+        "Dinero",
+        "Que le diera vino"
+      ],
+      "correcta": 0
+    }
+  ]
+}

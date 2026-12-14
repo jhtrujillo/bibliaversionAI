@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué conflicto describe el inicio del capítulo?",
+      "opciones": [
+        "Entre Israel y Egipto",
+        "Entre Efraín y Galaad",
+        "Entre Judá y Dan"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cuántos jueces se mencionan después de Jefté?",
+      "opciones": [
+        "Tres: Ibzán, Elón y Abdón",
+        "Uno",
+        "Doce"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién lideraba a Galaad en el conflicto?",
+      "opciones": [
+        "Jefté",
+        "Débora",
+        "Gedeón"
+      ],
+      "correcta": 0
+    }
+  ]
+}

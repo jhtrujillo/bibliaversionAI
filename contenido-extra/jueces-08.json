@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo calmó Gedeón a Efraín?",
+      "opciones": [
+        "Peleando con ellos",
+        "Elogiando lo que ellos hicieron",
+        "Dándoles oro"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué respondió Gedeón cuando quisieron hacerlo rey?",
+      "opciones": [
+        "Que su hijo sería rey",
+        "Que sí aceptaba",
+        "Que Jehová gobernaría sobre ellos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Gedeón con el oro que se convirtió en trampa?",
+      "opciones": [
+        "Un efod",
+        "Una corona",
+        "Un altar"
+      ],
+      "correcta": 0
+    }
+  ]
+}

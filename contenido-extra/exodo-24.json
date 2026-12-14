@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Qué respondió el pueblo a las palabras de Jehová?",
+      "opciones": [
+        "«Son muy difíciles»",
+        "«¡Haremos todas las palabras que Jehová ha dicho!»",
+        "«Lo pensaremos»"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con qué selló Moisés el pacto?",
+      "opciones": [
+        "Con aceite",
+        "Con sangre",
+        "Con fuego"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cuántos días cubrió la nube el monte antes de que Dios llamara a Moisés?",
+      "opciones": [
+        "Tres días",
+        "Cuarenta días",
+        "Seis días"
+      ],
+      "correcta": 2
+    }
+  ]
+}

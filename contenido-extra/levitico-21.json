@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿A quiénes se dirigen las normas de este capítulo?",
+      "opciones": [
+        "A los reyes",
+        "A los extranjeros",
+        "A los sacerdotes"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué no debían hacer los sacerdotes con el nombre de Dios?",
+      "opciones": [
+        "Profanarlo",
+        "Escribirlo",
+        "Pronunciarlo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién tenía requisitos aún mayores?",
+      "opciones": [
+        "El sumo sacerdote",
+        "El profeta",
+        "El levita"
+      ],
+      "correcta": 0
+    }
+  ]
+}

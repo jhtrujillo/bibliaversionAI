@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos años servía un siervo hebreo antes de salir libre?",
+      "opciones": [
+        "Diez años",
+        "Seis años",
+        "Tres años"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué expresión resume la justicia proporcional en este capítulo?",
+      "opciones": [
+        "Ojo por ojo, diente por diente",
+        "Perdona setenta veces siete",
+        "Ama a tu enemigo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién era responsable si un buey peligroso mataba a alguien?",
+      "opciones": [
+        "El vecino",
+        "Nadie",
+        "Su dueño, si había sido advertido"
+      ],
+      "correcta": 2
+    }
+  ]
+}

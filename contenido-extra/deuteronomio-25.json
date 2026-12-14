@@ -1,0 +1,32 @@
+{
+  "clave": 15,
+  "quiz": [
+    {
+      "pregunta": "¿Cuál era el límite de azotes en un castigo?",
+      "opciones": [
+        "No había límite",
+        "Cuarenta",
+        "Cien"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué prohíbe el versículo 13?",
+      "opciones": [
+        "Tener dos pesas distintas",
+        "Tener balanza",
+        "Comerciar"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pueblo debían recordar al final del capítulo?",
+      "opciones": [
+        "Moab",
+        "Egipto",
+        "Amalec"
+      ],
+      "correcta": 2
+    }
+  ]
+}

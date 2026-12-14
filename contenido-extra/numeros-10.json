@@ -1,0 +1,32 @@
+{
+  "clave": 33,
+  "quiz": [
+    {
+      "pregunta": "¿De qué material eran las dos trompetas?",
+      "opciones": [
+        "De oro",
+        "De plata",
+        "De bronce"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A quién invitó Moisés a ir con ellos?",
+      "opciones": [
+        "A Hobab, su pariente madianita",
+        "A Faraón",
+        "A Balaam"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué iba delante del pueblo buscando lugar de descanso?",
+      "opciones": [
+        "Los espías",
+        "Un ángel",
+        "El arca del pacto"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes eran los dos primeros hijos de Adán y Eva?",
+      "opciones": [
+        "Sem y Jafet",
+        "Esaú y Jacob",
+        "Caín y Abel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué respondió Caín cuando Dios le preguntó por Abel?",
+      "opciones": [
+        "«¿Acaso soy yo el guardián de mi hermano?»",
+        "«Se fue de viaje»",
+        "«Está en el campo»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hijo tuvieron Adán y Eva después de la muerte de Abel?",
+      "opciones": [
+        "Set",
+        "Enoc",
+        "Lamec"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Qué año de descanso tenía la tierra?",
+      "opciones": [
+        "El séptimo año",
+        "Nunca",
+        "Cada diez años"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué año devolvía las tierras a sus familias?",
+      "opciones": [
+        "El año nuevo",
+        "El año de la Pascua",
+        "El año del Jubileo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué la tierra no podía venderse para siempre?",
+      "opciones": [
+        "Porque no valía nada",
+        "Porque la tierra es de Dios",
+        "Porque era de los sacerdotes"
+      ],
+      "correcta": 1
+    }
+  ]
+}

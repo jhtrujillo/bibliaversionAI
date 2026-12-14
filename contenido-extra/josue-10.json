@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿A qué ciudad fue Josué a rescatar?",
+      "opciones": [
+        "Jericó",
+        "Gabaón",
+        "Hai"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pidió Josué en la batalla?",
+      "opciones": [
+        "Que el sol se detuviera",
+        "Que llegara la noche",
+        "Que lloviera"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos reyes formaban la coalición?",
+      "opciones": [
+        "Dos",
+        "Doce",
+        "Cinco"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Jacob antes de morir?",
+      "opciones": [
+        "Viajó a Canaán",
+        "Habló proféticamente sobre sus hijos",
+        "Construyó un altar"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién era el primogénito de Jacob?",
+      "opciones": [
+        "Rubén",
+        "Judá",
+        "José"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántas tribus de Israel menciona este capítulo?",
+      "opciones": [
+        "Doce",
+        "Siete",
+        "Diez"
+      ],
+      "correcta": 0
+    }
+  ]
+}

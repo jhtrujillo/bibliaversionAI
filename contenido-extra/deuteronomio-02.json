@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos años anduvo Israel alrededor de Seír?",
+      "opciones": [
+        "Diez",
+        "Treinta y ocho",
+        "Cien"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué no debían pelear contra Edom, Moab y Amón?",
+      "opciones": [
+        "Porque Dios les había dado su tierra a ellos",
+        "Porque eran muy fuertes",
+        "Porque eran aliados de Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué rey de Hesbón fue derrotado?",
+      "opciones": [
+        "Balac",
+        "Og",
+        "Sehón"
+      ],
+      "correcta": 2
+    }
+  ]
+}

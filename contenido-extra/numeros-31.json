@@ -1,0 +1,32 @@
+{
+  "clave": 49,
+  "quiz": [
+    {
+      "pregunta": "¿Contra qué pueblo fue el juicio de este capítulo?",
+      "opciones": [
+        "Egipto",
+        "Madián",
+        "Edom"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué consejo había llevado a Israel a pecar en Peor?",
+      "opciones": [
+        "El consejo de Balaam",
+        "El consejo de Aarón",
+        "El consejo de Jetro"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué descubrieron los oficiales al contar a sus soldados?",
+      "opciones": [
+        "Que habían huido",
+        "Que no faltaba ni uno",
+        "Que faltaban muchos"
+      ],
+      "correcta": 1
+    }
+  ]
+}

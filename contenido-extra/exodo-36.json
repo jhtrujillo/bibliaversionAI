@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿Qué problema hubo con las ofrendas del pueblo?",
+      "opciones": [
+        "Se perdieron",
+        "Sobraban",
+        "Faltaban"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quiénes dirigieron la obra del santuario?",
+      "opciones": [
+        "Aarón y Hur",
+        "Bezalel y Aholiab",
+        "Josué y Caleb"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con qué estaba bordado el velo?",
+      "opciones": [
+        "Con flores",
+        "Con estrellas",
+        "Con querubines"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Qué día recordó Moisés al pueblo al comienzo del capítulo?",
+      "opciones": [
+        "El día del juicio",
+        "La Pascua",
+        "El sábado"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo respondió el pueblo a la invitación de dar ofrendas?",
+      "opciones": [
+        "Con generosidad, de corazón",
+        "Dio por obligación",
+        "No dio nada"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Con qué llenó Dios a Bezalel?",
+      "opciones": [
+        "Con miedo",
+        "Con riquezas",
+        "Con su Espíritu, sabiduría e inteligencia"
+      ],
+      "correcta": 2
+    }
+  ]
+}

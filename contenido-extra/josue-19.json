@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De dónde se tomó la herencia de Simeón?",
+      "opciones": [
+        "De Egipto",
+        "De Benjamín",
+        "De la porción de Judá"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién recibió herencia al final del reparto?",
+      "opciones": [
+        "Moisés",
+        "Aarón",
+        "Josué"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué tema domina este capítulo?",
+      "opciones": [
+        "Una fiesta",
+        "La herencia de varias tribus",
+        "Una batalla"
+      ],
+      "correcta": 1
+    }
+  ]
+}

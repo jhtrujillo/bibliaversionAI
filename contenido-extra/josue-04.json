@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántas piedras sacaron del Jordán?",
+      "opciones": [
+        "Doce",
+        "Siete",
+        "Cuarenta"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Dónde acamparon después de cruzar?",
+      "opciones": [
+        "En Silo",
+        "En Gilgal",
+        "En Jericó"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Para qué servían las piedras?",
+      "opciones": [
+        "Para recordar y explicar a los hijos lo que Dios hizo",
+        "Para construir una muralla",
+        "Para hacer un altar a Baal"
+      ],
+      "correcta": 0
+    }
+  ]
+}

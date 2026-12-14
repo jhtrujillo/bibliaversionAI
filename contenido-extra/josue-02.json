@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿En casa de quién se escondieron los espías?",
+      "opciones": [
+        "Caleb",
+        "Acán",
+        "Rahab"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué señal debía poner Rahab en su ventana?",
+      "opciones": [
+        "Una lámpara",
+        "Un cordón rojo",
+        "Una bandera blanca"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué confesó Rahab sobre Jehová?",
+      "opciones": [
+        "Que era un dios menor",
+        "Que no lo conocía",
+        "Que es Dios arriba en el cielo y abajo en la tierra"
+      ],
+      "correcta": 2
+    }
+  ]
+}

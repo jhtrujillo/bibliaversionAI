@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde pecó Israel en este capítulo?",
+      "opciones": [
+        "En Egipto",
+        "En el Sinaí",
+        "En Baal-peor"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién detuvo la plaga con su celo por Dios?",
+      "opciones": [
+        "Caleb",
+        "Josué",
+        "Finees"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué pacto recibió Finees?",
+      "opciones": [
+        "Un reino",
+        "Un pacto de paz y de sacerdocio perpetuo",
+        "Tierras extra"
+      ],
+      "correcta": 1
+    }
+  ]
+}

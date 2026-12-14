@@ -1,0 +1,32 @@
+{
+  "clave": 30,
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata este capítulo?",
+      "opciones": [
+        "La muerte de Moisés",
+        "Las guerras de Canaán",
+        "Votos y consagraciones a Jehová"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué no se podía consagrar al primogénito de los animales?",
+      "opciones": [
+        "Porque ya le pertenecía a Jehová",
+        "Porque era del rey",
+        "Porque era muy pequeño"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué se menciona al final del capítulo?",
+      "opciones": [
+        "Los salarios",
+        "Los diezmos",
+        "Los impuestos de Egipto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

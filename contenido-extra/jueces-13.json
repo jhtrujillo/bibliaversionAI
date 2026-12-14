@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿Qué se anuncia en este capítulo?",
+      "opciones": [
+        "El nacimiento de Sansón",
+        "La muerte de Josué",
+        "La caída de Jericó"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué no debía pasar nunca por la cabeza del niño?",
+      "opciones": [
+        "Agua",
+        "Navaja",
+        "Aceite"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién era el padre de Sansón?",
+      "opciones": [
+        "Gedeón",
+        "Jotam",
+        "Manoa"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué tipo de ofrenda describe este capítulo?",
+      "opciones": [
+        "Ofrenda de cereal",
+        "Ofrenda de paz",
+        "Ofrenda por el pecado"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué debía ofrecer el sacerdote ungido si pecaba?",
+      "opciones": [
+        "Dos tórtolas",
+        "Harina fina",
+        "Un becerro sin defecto"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde se quemaba el resto del becerro?",
+      "opciones": [
+        "En el río",
+        "Dentro del tabernáculo",
+        "Fuera del campamento, en un lugar limpio"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿Quién defendió a David ante Saúl al inicio del capítulo?",
+      "opciones": [
+        "Abner",
+        "Jonatán",
+        "Samuel"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién ayudó a David a escapar de su casa?",
+      "opciones": [
+        "Mical",
+        "Elí",
+        "Jonatán"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién protegió a David al final del capítulo?",
+      "opciones": [
+        "El Espíritu de Dios",
+        "Los filisteos",
+        "Goliat"
+      ],
+      "correcta": 0
+    }
+  ]
+}

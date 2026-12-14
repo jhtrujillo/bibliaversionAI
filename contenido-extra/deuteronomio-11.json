@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo se riega la tierra prometida, a diferencia de Egipto?",
+      "opciones": [
+        "Con el pie, como un huerto",
+        "Con el Nilo",
+        "Con la lluvia del cielo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué dice el versículo 12 sobre esa tierra?",
+      "opciones": [
+        "Es de los cananeos",
+        "Los ojos de Dios están siempre sobre ella",
+        "Es una tierra seca"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pone Moisés delante del pueblo al final?",
+      "opciones": [
+        "La bendición y la maldición",
+        "Un mapa",
+        "Un tesoro"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata este capítulo?",
+      "opciones": [
+        "La validez de los votos y juramentos",
+        "Las guerras",
+        "La comida"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pasaba con el voto de una viuda?",
+      "opciones": [
+        "Quedaba firme sobre ella",
+        "Era inválido",
+        "Lo decidía su hermano"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quiénes habló Moisés en este capítulo?",
+      "opciones": [
+        "A los niños",
+        "A los jefes de las tribus",
+        "A los egipcios"
+      ],
+      "correcta": 1
+    }
+  ]
+}

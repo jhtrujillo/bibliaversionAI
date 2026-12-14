@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Qué existía ya en el principio según Juan 1?",
+      "opciones": [
+        "La Palabra",
+        "El templo",
+        "La ley"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dijo Juan el Bautista al ver a Jesús?",
+      "opciones": [
+        "Que era un profeta más",
+        "Que era el rey de Roma",
+        "Que era el Cordero de Dios"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué preguntó Natanael con escepticismo?",
+      "opciones": [
+        "«¿Quién es Juan?»",
+        "«¿Puede salir algo bueno de Nazaret?»",
+        "«¿Dónde está el templo?»"
+      ],
+      "correcta": 1
+    }
+  ]
+}

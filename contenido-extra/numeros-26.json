@@ -1,0 +1,32 @@
+{
+  "clave": 65,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde se hizo el segundo censo?",
+      "opciones": [
+        "En Egipto",
+        "En el Sinaí",
+        "En las llanuras de Moab"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo se repartiría la tierra?",
+      "opciones": [
+        "Solo a los levitas",
+        "Según el número de registrados",
+        "Por sorteo sin reglas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quiénes de la generación antigua sobrevivieron?",
+      "opciones": [
+        "Caleb y Josué",
+        "Coré y Datán",
+        "Aarón y María"
+      ],
+      "correcta": 0
+    }
+  ]
+}

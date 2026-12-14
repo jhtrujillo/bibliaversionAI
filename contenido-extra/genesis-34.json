@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quién era Dina?",
+      "opciones": [
+        "La sierva de Raquel",
+        "La esposa de Esaú",
+        "La hija de Jacob y Lea"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hicieron los hijos de Jacob con Siquem y su padre?",
+      "opciones": [
+        "Respondieron con engaño",
+        "Los perdonaron de inmediato",
+        "Se fueron de la ciudad"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dos hermanos atacaron la ciudad?",
+      "opciones": [
+        "Rubén y Judá",
+        "José y Benjamín",
+        "Simeón y Leví"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Jacob cuando José lo presentó ante el faraón?",
+      "opciones": [
+        "Bendijo al faraón",
+        "Le pidió tierras",
+        "Se inclinó en silencio"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿En qué región de Egipto se estableció Israel?",
+      "opciones": [
+        "El Nilo",
+        "Menfis",
+        "Gosén"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué le dijeron los egipcios a José durante el hambre?",
+      "opciones": [
+        "«Queremos irnos de Egipto»",
+        "«No te creemos»",
+        "«¡Tú nos has salvado la vida!»"
+      ],
+      "correcta": 2
+    }
+  ]
+}

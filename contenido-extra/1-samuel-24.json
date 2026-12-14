@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde le perdonó David la vida a Saúl?",
+      "opciones": [
+        "En el río",
+        "En una cueva",
+        "En el palacio"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué cortó David del manto de Saúl?",
+      "opciones": [
+        "La manga entera",
+        "El borde",
+        "Nada"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué reconoció Saúl al final?",
+      "opciones": [
+        "Que no le importaba",
+        "Que David era más justo que él",
+        "Que David era su enemigo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

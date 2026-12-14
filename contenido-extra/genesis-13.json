@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué Abram y Lot se separaron?",
+      "opciones": [
+        "Por pleitos entre sus pastores",
+        "Porque Dios lo ordenó",
+        "Porque Lot se enfermó"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué tierra eligió Lot?",
+      "opciones": [
+        "La llanura del Jordán, bien regada",
+        "El desierto del Néguev",
+        "Las montañas de Canaán"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le dijo Dios a Abram después de que Lot se fue?",
+      "opciones": [
+        "Que regresara a Egipto",
+        "Que construyera una torre",
+        "Que mirara hacia todos lados porque esa tierra se la daría"
+      ],
+      "correcta": 2
+    }
+  ]
+}

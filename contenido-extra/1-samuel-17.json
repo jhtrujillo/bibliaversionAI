@@ -1,0 +1,32 @@
+{
+  "clave": 45,
+  "quiz": [
+    {
+      "pregunta": "¿Quién desafiaba al ejército de Israel?",
+      "opciones": [
+        "Goliat",
+        "Abner",
+        "Aquis"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué recordó David ante Saúl para mostrar su confianza?",
+      "opciones": [
+        "Que Dios lo libró del león y del oso",
+        "Que era muy alto",
+        "Que tenía buena armadura"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿En nombre de quién fue David contra Goliat?",
+      "opciones": [
+        "De Saúl",
+        "De Jehová de los ejércitos",
+        "De su padre"
+      ],
+      "correcta": 1
+    }
+  ]
+}

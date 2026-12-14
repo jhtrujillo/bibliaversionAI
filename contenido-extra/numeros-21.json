@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Moisés cuando las serpientes mordían al pueblo?",
+      "opciones": [
+        "Huyó del campamento",
+        "Hizo una serpiente de bronce",
+        "Mató a todas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿De qué se quejaba el pueblo?",
+      "opciones": [
+        "De sus vecinos",
+        "De que hacía frío",
+        "De que no había pan ni agua"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué reyes fueron derrotados en este capítulo?",
+      "opciones": [
+        "Balac y Faraón",
+        "Saúl y David",
+        "Sehón y Og"
+      ],
+      "correcta": 2
+    }
+  ]
+}

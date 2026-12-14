@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Quién habló con la mujer para tentarla?",
+      "opciones": [
+        "La serpiente",
+        "Caín",
+        "Un ángel"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hicieron el hombre y su mujer al oír la voz de Dios en el huerto?",
+      "opciones": [
+        "Corrieron a saludarlo",
+        "Se quedaron dormidos",
+        "Se escondieron"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué nombre le dio el hombre a su mujer?",
+      "opciones": [
+        "Sara",
+        "Rebeca",
+        "Eva"
+      ],
+      "correcta": 2
+    }
+  ]
+}

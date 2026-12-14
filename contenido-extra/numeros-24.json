@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué entendió Balaam al inicio del capítulo?",
+      "opciones": [
+        "Que debía huir",
+        "Que a Jehová le agradaba bendecir a Israel",
+        "Que Balac tenía razón"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo reaccionó Balac?",
+      "opciones": [
+        "Se enfureció y lo despidió",
+        "Lo hizo rey",
+        "Le dio un premio"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué figura anuncia el cuarto oráculo?",
+      "opciones": [
+        "Una torre",
+        "Una estrella que sale de Jacob",
+        "Un gran río"
+      ],
+      "correcta": 1
+    }
+  ]
+}

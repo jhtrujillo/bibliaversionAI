@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde debían llevar los israelitas sus sacrificios?",
+      "opciones": [
+        "A cualquier altar",
+        "A campo abierto",
+        "A la entrada del tabernáculo, ante el sacerdote"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué estaba prohibido comer en este capítulo?",
+      "opciones": [
+        "Pan",
+        "Pescado",
+        "Sangre"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué debía hacer un cazador con la sangre del animal?",
+      "opciones": [
+        "Beberla",
+        "Derramarla y cubrirla",
+        "Guardarla"
+      ],
+      "correcta": 1
+    }
+  ]
+}

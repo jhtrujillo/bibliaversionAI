@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Qué entregó Dios en este capítulo?",
+      "opciones": [
+        "Instrucciones del arca",
+        "La ley del sábado solamente",
+        "Los Diez Mandamientos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué prohíbe el décimo mandamiento?",
+      "opciones": [
+        "Mentir",
+        "Codiciar lo del prójimo",
+        "Robar"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le pidió el pueblo a Moisés por miedo?",
+      "opciones": [
+        "Que se fueran del monte",
+        "Que construyera un altar",
+        "Que hablara él con ellos y no Dios"
+      ],
+      "correcta": 2
+    }
+  ]
+}

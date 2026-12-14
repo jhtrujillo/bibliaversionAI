@@ -1,0 +1,32 @@
+{
+  "clave": 26,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde se reunió Israel?",
+      "opciones": [
+        "En Jericó",
+        "En Egipto",
+        "En Mizpa"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Contra qué tribu estalló la guerra?",
+      "opciones": [
+        "Judá",
+        "Benjamín",
+        "Dan"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo el pueblo en Betel después de dos derrotas?",
+      "opciones": [
+        "Se rindió",
+        "Lloró, ayunó y buscó a Jehová",
+        "Huyó a Egipto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

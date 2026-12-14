@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué Dios redujo el ejército de Gedeón?",
+      "opciones": [
+        "Porque no había comida",
+        "Para que Israel no se gloriara de su propia fuerza",
+        "Porque eran cobardes todos"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con cuántos hombres ganó Gedeón?",
+      "opciones": [
+        "Trescientos",
+        "Diez mil",
+        "Mil"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué soñó un madianita?",
+      "opciones": [
+        "Siete vacas",
+        "Un león",
+        "Un pan de cebada que derribaba una tienda"
+      ],
+      "correcta": 2
+    }
+  ]
+}

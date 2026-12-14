@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué preparaban los filisteos?",
+      "opciones": [
+        "Una fiesta",
+        "Un tratado de paz",
+        "La guerra contra Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quién consultó Saúl desesperado?",
+      "opciones": [
+        "A David",
+        "A una médium de Endor",
+        "Al sumo sacerdote"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué muestra este capítulo sobre Saúl?",
+      "opciones": [
+        "Que se alejó de Dios y buscó respuestas prohibidas",
+        "Que ganó la guerra",
+        "Que se arrepintió por completo"
+      ],
+      "correcta": 0
+    }
+  ]
+}

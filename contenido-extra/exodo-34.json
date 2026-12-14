@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le mandó Dios hacer a Moisés al comienzo del capítulo?",
+      "opciones": [
+        "Volver a Egipto",
+        "Construir un altar",
+        "Labrar dos tablas de piedra nuevas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo se describió Jehová al pasar delante de Moisés?",
+      "opciones": [
+        "Compasivo, clemente y lento para la ira",
+        "Lejano y silencioso",
+        "Severo e implacable"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le pasó al rostro de Moisés?",
+      "opciones": [
+        "Resplandecía",
+        "Se cubrió de polvo",
+        "Se arrugó"
+      ],
+      "correcta": 0
+    }
+  ]
+}

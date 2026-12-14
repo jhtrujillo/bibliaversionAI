@@ -1,0 +1,32 @@
+{
+  "clave": 10,
+  "quiz": [
+    {
+      "pregunta": "¿Cuándo llamó Dios a Samuel?",
+      "opciones": [
+        "Al mediodía",
+        "En una batalla",
+        "De noche"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quién creyó Samuel que lo llamaba al principio?",
+      "opciones": [
+        "A Elí",
+        "A su madre",
+        "A un ángel"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dice el versículo 19 sobre las palabras de Samuel?",
+      "opciones": [
+        "Eran secretas",
+        "Ninguna quedó sin cumplirse",
+        "Nadie las creía"
+      ],
+      "correcta": 1
+    }
+  ]
+}

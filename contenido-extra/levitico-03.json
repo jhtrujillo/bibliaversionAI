@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo se llama el sacrificio que describe este capítulo?",
+      "opciones": [
+        "Holocausto de aves",
+        "Ofrenda de paz",
+        "Ofrenda por la culpa"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Dónde ponía la persona su mano antes del sacrificio?",
+      "opciones": [
+        "Sobre la cabeza de la ofrenda",
+        "Sobre el sacerdote",
+        "Sobre el altar"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quién pertenece toda la grasa, según el capítulo?",
+      "opciones": [
+        "Al que ofrece",
+        "Al sacerdote",
+        "A Jehová"
+      ],
+      "correcta": 2
+    }
+  ]
+}

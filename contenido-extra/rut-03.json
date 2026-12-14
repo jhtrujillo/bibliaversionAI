@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Quién le dio consejo a Rut en este capítulo?",
+      "opciones": [
+        "Booz",
+        "Noemí",
+        "Orfa"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo llamó Rut a Booz?",
+      "opciones": [
+        "Juez",
+        "Rey",
+        "Pariente redentor"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué dijo Noemí al final del capítulo?",
+      "opciones": [
+        "Que Booz no ayudaría",
+        "Que Booz no descansaría hasta resolver el asunto",
+        "Que debían huir"
+      ],
+      "correcta": 1
+    }
+  ]
+}

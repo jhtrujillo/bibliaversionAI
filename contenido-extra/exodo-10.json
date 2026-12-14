@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Cuál fue la octava plaga?",
+      "opciones": [
+        "Las úlceras",
+        "Los mosquitos",
+        "Las langostas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos días duró la oscuridad sobre Egipto?",
+      "opciones": [
+        "Siete días",
+        "Tres días",
+        "Un día"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué quería el faraón que Israel dejara en Egipto?",
+      "opciones": [
+        "Sus ovejas y sus vacas",
+        "A sus hijos",
+        "A Moisés"
+      ],
+      "correcta": 0
+    }
+  ]
+}

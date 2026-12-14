@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes engañaron a Israel en este capítulo?",
+      "opciones": [
+        "Los filisteos",
+        "Los gabaonitas",
+        "Los egipcios"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué error cometió Israel?",
+      "opciones": [
+        "Huyó",
+        "Atacó de noche",
+        "Hizo un pacto sin consultar a Jehová"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué tarea recibieron los gabaonitas?",
+      "opciones": [
+        "Leñadores y aguadores para el santuario",
+        "Reyes",
+        "Soldados"
+      ],
+      "correcta": 0
+    }
+  ]
+}

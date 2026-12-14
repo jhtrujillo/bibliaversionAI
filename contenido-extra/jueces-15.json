@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes entregaron a Sansón a los filisteos?",
+      "opciones": [
+        "Su familia",
+        "Tres mil hombres de Judá",
+        "Los danitas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Dónde fue la victoria de Sansón en este capítulo?",
+      "opciones": [
+        "En Lehi",
+        "En Silo",
+        "En Gaza"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo respondió Dios al clamor de Sansón?",
+      "opciones": [
+        "No respondió",
+        "Le dio agua",
+        "Le dio un ejército"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo hablaba Jehová con Moisés?",
+      "opciones": [
+        "Solo en sueños",
+        "Cara a cara, como con un amigo",
+        "Por medio de Aarón"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pidió Moisés si la presencia de Dios no iba con ellos?",
+      "opciones": [
+        "Que no los hiciera salir de allí",
+        "Que enviara un ejército",
+        "Que les diera oro"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le pidió Moisés a Dios ver?",
+      "opciones": [
+        "Un ángel",
+        "El futuro",
+        "Su gloria"
+      ],
+      "correcta": 2
+    }
+  ]
+}

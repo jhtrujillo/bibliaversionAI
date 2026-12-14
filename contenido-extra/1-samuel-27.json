@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿A dónde huyó David para escapar de Saúl?",
+      "opciones": [
+        "A Egipto",
+        "A la tierra de los filisteos",
+        "A Moab"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con qué rey filisteo vivió David?",
+      "opciones": [
+        "Aquis",
+        "Agag",
+        "Nahas"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué huyó David allí?",
+      "opciones": [
+        "Pensó que algún día moriría a manos de Saúl",
+        "Lo envió Samuel",
+        "Quería ser filisteo"
+      ],
+      "correcta": 0
+    }
+  ]
+}

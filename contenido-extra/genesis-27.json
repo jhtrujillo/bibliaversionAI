@@ -1,0 +1,32 @@
+{
+  "clave": 38,
+  "quiz": [
+    {
+      "pregunta": "¿A cuál de sus hijos quería bendecir Isaac?",
+      "opciones": [
+        "A José",
+        "A Esaú",
+        "A Jacob"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién planeó que Jacob recibiera la bendición?",
+      "opciones": [
+        "Lea",
+        "Rebeca",
+        "Labán"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué sintió Esaú contra Jacob después de perder la bendición?",
+      "opciones": [
+        "Alegría",
+        "Indiferencia",
+        "Rencor"
+      ],
+      "correcta": 2
+    }
+  ]
+}

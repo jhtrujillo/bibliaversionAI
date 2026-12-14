@@ -1,0 +1,8 @@
+{
+  "clave": 27,
+  "quiz": [
+    { "pregunta": "¿Qué creó Dios el primer día?", "opciones": ["La luz", "Los peces", "El sol"], "correcta": 0 },
+    { "pregunta": "¿Qué día creó Dios el sol, la luna y las estrellas?", "opciones": ["El día 2", "El día 4", "El día 6"], "correcta": 1 },
+    { "pregunta": "¿A imagen de quién fue creado el ser humano?", "opciones": ["De los ángeles", "De Dios", "De los animales"], "correcta": 1 }
+  ]
+}

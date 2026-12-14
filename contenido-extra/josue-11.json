@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Qué ciudad importante del norte fue tomada?",
+      "opciones": [
+        "Hazor",
+        "Jerusalén",
+        "Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le dijo Dios a Josué antes de la batalla?",
+      "opciones": [
+        "«No tengas miedo delante de ellos»",
+        "«Haz un pacto con ellos»",
+        "«Huye»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hizo Josué con la tierra conquistada?",
+      "opciones": [
+        "La vendió",
+        "La dejó vacía",
+        "La dio en herencia a las tribus"
+      ],
+      "correcta": 2
+    }
+  ]
+}

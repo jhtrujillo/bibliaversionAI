@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Samuel con el frasco de aceite?",
+      "opciones": [
+        "Ungió a Saúl",
+        "Lo dio a Elí",
+        "Lo guardó en el templo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué prometió el versículo 6 sobre Saúl?",
+      "opciones": [
+        "Que sería rico",
+        "Que nunca pelearía",
+        "Que el Espíritu de Jehová vendría sobre él y sería transformado"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde fue proclamado rey Saúl?",
+      "opciones": [
+        "En Mizpa",
+        "En Belén",
+        "En Silo"
+      ],
+      "correcta": 0
+    }
+  ]
+}

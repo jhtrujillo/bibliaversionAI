@@ -1,0 +1,32 @@
+{
+  "clave": 22,
+  "quiz": [
+    {
+      "pregunta": "¿Quién caminó fielmente con Dios en este capítulo?",
+      "opciones": [
+        "Caín",
+        "Enoc",
+        "Lamec"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo se llamaba el hijo de Enoc?",
+      "opciones": [
+        "Matusalén",
+        "Set",
+        "Noé"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué significaba la esperanza que Lamec puso en el nombre de Noé?",
+      "opciones": [
+        "Que construiría una torre",
+        "Que traería consuelo",
+        "Que sería rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

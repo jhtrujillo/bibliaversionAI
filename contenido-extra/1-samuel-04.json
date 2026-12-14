@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Qué capturaron los filisteos en este capítulo?",
+      "opciones": [
+        "A Samuel",
+        "La ciudad de Silo",
+        "El arca de Dios"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué les pasó a Ofni y Finees?",
+      "opciones": [
+        "Murieron en la batalla",
+        "Fueron reyes",
+        "Huyeron a Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué significa el nombre Icabod según el capítulo?",
+      "opciones": [
+        "La gloria ha sido desterrada de Israel",
+        "Dios es fuerte",
+        "Hijo de la alegría"
+      ],
+      "correcta": 0
+    }
+  ]
+}

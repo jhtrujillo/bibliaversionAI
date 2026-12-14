@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes podían volver a casa antes de la batalla?",
+      "opciones": [
+        "Solo los heridos",
+        "El que estrenaba casa y el que tenía miedo",
+        "Nadie"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué se mandaba a casa al que tenía miedo?",
+      "opciones": [
+        "Para castigarlo",
+        "Para cuidar el ganado",
+        "Para que no desanimara a los demás"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué no debían destruir al sitiar una ciudad?",
+      "opciones": [
+        "Las murallas",
+        "Las armas",
+        "Los árboles frutales"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Qué excusa puso Moisés para no ir?",
+      "opciones": [
+        "Que era muy joven",
+        "Que no sabía hablar bien",
+        "Que estaba enfermo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién fue enviado a ayudar a Moisés?",
+      "opciones": [
+        "Aarón",
+        "Josué",
+        "Jetro"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le mandó Dios decir al faraón sobre Israel?",
+      "opciones": [
+        "«Israel es mi hijo, mi primogénito»",
+        "«Israel es tu siervo»",
+        "«Israel se quedará en Egipto»"
+      ],
+      "correcta": 0
+    }
+  ]
+}

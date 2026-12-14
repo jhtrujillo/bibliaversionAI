@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué edad tenía Abram cuando Jehová se le apareció en este capítulo?",
+      "opciones": [
+        "Setenta y cinco años",
+        "Cien años",
+        "Noventa y nueve años"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué nuevo nombre recibió Abram?",
+      "opciones": [
+        "Israel",
+        "Isaac",
+        "Abraham"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuál fue la señal del pacto en este capítulo?",
+      "opciones": [
+        "El arcoíris",
+        "Un altar de piedra",
+        "La circuncisión"
+      ],
+      "correcta": 2
+    }
+  ]
+}

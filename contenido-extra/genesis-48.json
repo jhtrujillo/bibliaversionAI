@@ -1,0 +1,32 @@
+{
+  "clave": 15,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo se llamaban los dos hijos de José?",
+      "opciones": [
+        "Rubén y Simeón",
+        "Manasés y Efraín",
+        "Isaac e Ismael"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo bendijo Jacob a los hijos de José?",
+      "opciones": [
+        "Con agua del Jordán",
+        "Con aceite",
+        "Con los brazos cruzados"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo describió Jacob a Dios en su bendición?",
+      "opciones": [
+        "Como un juez severo",
+        "Como su pastor toda su vida",
+        "Como un rey lejano"
+      ],
+      "correcta": 1
+    }
+  ]
+}

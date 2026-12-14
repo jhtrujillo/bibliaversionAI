@@ -1,0 +1,32 @@
+{
+  "clave": 16,
+  "quiz": [
+    {
+      "pregunta": "¿Qué soñó el faraón junto al río Nilo?",
+      "opciones": [
+        "Con estrellas",
+        "Con vacas y espigas",
+        "Con un árbol"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué dijo José sobre la interpretación de los sueños?",
+      "opciones": [
+        "Que no sabía nada",
+        "Que él era muy sabio",
+        "Que Dios daría la respuesta"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué edad tenía José cuando se presentó ante el faraón?",
+      "opciones": [
+        "Cuarenta años",
+        "Diecisiete años",
+        "Treinta años"
+      ],
+      "correcta": 2
+    }
+  ]
+}

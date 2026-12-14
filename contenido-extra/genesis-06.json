@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿Qué vio Jehová en el corazón del ser humano?",
+      "opciones": [
+        "Que su intención tendía continuamente al mal",
+        "Que quería construir ciudades",
+        "Mucha alegría"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién halló gracia ante los ojos de Jehová?",
+      "opciones": [
+        "Abraham",
+        "Noé",
+        "Adán"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le pidió Dios a Noé que construyera?",
+      "opciones": [
+        "Una torre",
+        "Un templo",
+        "Un arca"
+      ],
+      "correcta": 2
+    }
+  ]
+}

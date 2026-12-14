@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué construyeron las tribus orientales junto al Jordán?",
+      "opciones": [
+        "Una ciudad",
+        "Un puente",
+        "Un altar"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quién enviaron los israelitas para hablar con ellos?",
+      "opciones": [
+        "A Acán",
+        "A Finees",
+        "A Caleb"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué construyeron el altar?",
+      "opciones": [
+        "Para separarse de Israel",
+        "Para adorar a Baal",
+        "Para que sus hijos no fueran apartados de Jehová"
+      ],
+      "correcta": 2
+    }
+  ]
+}

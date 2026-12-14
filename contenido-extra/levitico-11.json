@@ -1,0 +1,32 @@
+{
+  "clave": 44,
+  "quiz": [
+    {
+      "pregunta": "¿Qué clasifica este capítulo?",
+      "opciones": [
+        "Los días de fiesta",
+        "Las tribus de Israel",
+        "Animales limpios e impuros"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué pasaba con un objeto sobre el que caía un animal impuro muerto?",
+      "opciones": [
+        "Quedaba impuro",
+        "Se volvía santo",
+        "Se rompía"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué debían ser santos, según el versículo 44?",
+      "opciones": [
+        "Porque Jehová es santo",
+        "Para ganar guerras",
+        "Para ser ricos"
+      ],
+      "correcta": 0
+    }
+  ]
+}

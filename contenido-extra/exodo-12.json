@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Qué fiesta instituyó Dios en este capítulo?",
+      "opciones": [
+        "Los Tabernáculos",
+        "La Pascua",
+        "Pentecostés"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué sería la señal en las casas de los israelitas?",
+      "opciones": [
+        "Una vela encendida",
+        "Una cruz de madera",
+        "La sangre del cordero"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué pan debían comer durante siete días?",
+      "opciones": [
+        "Pan sin levadura",
+        "Maná",
+        "Pan de trigo con miel"
+      ],
+      "correcta": 0
+    }
+  ]
+}

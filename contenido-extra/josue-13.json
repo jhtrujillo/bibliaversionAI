@@ -1,0 +1,32 @@
+{
+  "clave": 33,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le dijo Dios a Josué cuando era anciano?",
+      "opciones": [
+        "Que todavía quedaba mucha tierra por conquistar",
+        "Que ya había terminado todo",
+        "Que debía volver a Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué Leví no recibió herencia territorial?",
+      "opciones": [
+        "Porque fue castigada",
+        "Porque Jehová es su herencia",
+        "Porque no la pidió"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tribus recibieron tierra al oriente del Jordán?",
+      "opciones": [
+        "Rubén, Gad y media tribu de Manasés",
+        "Dan y Neftalí",
+        "Judá y Benjamín"
+      ],
+      "correcta": 0
+    }
+  ]
+}

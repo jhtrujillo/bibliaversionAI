@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿Qué debía hacerse antes de juzgar un caso grave?",
+      "opciones": [
+        "Decidir de inmediato",
+        "Investigarlo con todo cuidado",
+        "Preguntar al rey"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué debía hacer el futuro rey con la ley?",
+      "opciones": [
+        "Guardarla sin leer",
+        "Leerla todos los días de su vida",
+        "Cambiarla"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿De qué trata la última parte del capítulo?",
+      "opciones": [
+        "Requisitos para el rey",
+        "El censo",
+        "La Pascua"
+      ],
+      "correcta": 0
+    }
+  ]
+}

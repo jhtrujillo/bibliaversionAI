@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes debían salir del campamento para mantenerlo puro?",
+      "opciones": [
+        "Los extranjeros",
+        "Los enfermos de la piel y los impuros",
+        "Los niños"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué debía hacer quien había causado un daño?",
+      "opciones": [
+        "Confesar y devolver el valor con una quinta parte extra",
+        "Pagar la mitad",
+        "Solo ofrecer un sacrificio"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué ley aparece al final del capítulo?",
+      "opciones": [
+        "La ley del Jubileo",
+        "La ley sobre los celos",
+        "La ley de la Pascua"
+      ],
+      "correcta": 1
+    }
+  ]
+}

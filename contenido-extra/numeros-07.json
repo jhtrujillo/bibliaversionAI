@@ -1,0 +1,32 @@
+{
+  "clave": 89,
+  "quiz": [
+    {
+      "pregunta": "¿Qué ofrecieron los jefes para el Tabernáculo?",
+      "opciones": [
+        "Caballos",
+        "Armas",
+        "Carretas y bueyes para transportarlo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos días duró la dedicación del altar?",
+      "opciones": [
+        "Doce días",
+        "Cuarenta días",
+        "Tres días"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿De dónde oía Moisés la voz de Dios?",
+      "opciones": [
+        "Desde una nube en el monte",
+        "Desde el río",
+        "De encima del propiciatorio, entre los querubines"
+      ],
+      "correcta": 2
+    }
+  ]
+}

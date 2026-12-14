@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo se apareció Dios a Moisés?",
+      "opciones": [
+        "En una zarza que ardía sin consumirse",
+        "En un sueño",
+        "En una columna de nube"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué Moisés debía quitarse las sandalias?",
+      "opciones": [
+        "Porque estaban sucias",
+        "Porque estaba en tierra santa",
+        "Porque iba a correr"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Con qué nombre se presentó Dios?",
+      "opciones": [
+        "El Fuerte",
+        "YO SOY",
+        "El Altísimo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

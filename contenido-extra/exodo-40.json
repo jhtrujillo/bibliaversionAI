@@ -1,0 +1,32 @@
+{
+  "clave": 34,
+  "quiz": [
+    {
+      "pregunta": "¿Cuándo fue levantado el Tabernáculo?",
+      "opciones": [
+        "Cuarenta años después",
+        "En la Pascua del primer año",
+        "El primer día del primer mes del segundo año"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué llenó el Tabernáculo al terminarlo?",
+      "opciones": [
+        "La gloria de Jehová",
+        "Humo de incienso",
+        "Agua"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuándo partían los israelitas en sus jornadas?",
+      "opciones": [
+        "Cada sábado",
+        "Cuando la nube se levantaba del Tabernáculo",
+        "Cuando Moisés lo decidía"
+      ],
+      "correcta": 1
+    }
+  ]
+}

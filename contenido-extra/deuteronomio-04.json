@@ -1,0 +1,32 @@
+{
+  "clave": 29,
+  "quiz": [
+    {
+      "pregunta": "¿Qué nación tiene a Dios tan cerca según el versículo 7?",
+      "opciones": [
+        "Babilonia",
+        "Israel",
+        "Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué no debían hacer imágenes de Dios?",
+      "opciones": [
+        "Porque Moisés no sabía tallar",
+        "Porque eran caras",
+        "Porque en Horeb no vieron ninguna figura"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué promete el versículo 29 a quien busca a Dios de corazón?",
+      "opciones": [
+        "Que lo encontrará",
+        "Que será rico",
+        "Que nunca sufrirá"
+      ],
+      "correcta": 0
+    }
+  ]
+}

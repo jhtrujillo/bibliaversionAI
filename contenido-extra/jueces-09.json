@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quién se proclamó rey y mató a sus hermanos?",
+      "opciones": [
+        "Jotam",
+        "Gedeón",
+        "Abimelec"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién contó una fábula contra Abimelec?",
+      "opciones": [
+        "Jotam",
+        "Débora",
+        "Sansón"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos años gobernó Abimelec?",
+      "opciones": [
+        "Cuarenta",
+        "Uno",
+        "Tres"
+      ],
+      "correcta": 2
+    }
+  ]
+}

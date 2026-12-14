@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde estaba sentado Abraham cuando Jehová se le apareció?",
+      "opciones": [
+        "A la entrada de su tienda",
+        "Junto al río Jordán",
+        "En el templo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hizo Sara al escuchar que tendría un hijo?",
+      "opciones": [
+        "Lloró",
+        "Salió corriendo",
+        "Se rió por dentro"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué ciudad intercedió Abraham ante Dios?",
+      "opciones": [
+        "Por Babel",
+        "Por Jerusalén",
+        "Por Sodoma"
+      ],
+      "correcta": 2
+    }
+  ]
+}

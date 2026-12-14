@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿De quién se acordó Dios al comenzar este capítulo?",
+      "opciones": [
+        "De Abraham",
+        "De Adán",
+        "De Noé y de los animales del arca"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué aves soltó Noé para saber si las aguas habían bajado?",
+      "opciones": [
+        "Un águila y un gorrión",
+        "Un cuervo y una paloma",
+        "Dos palomas blancas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo Noé al salir del arca?",
+      "opciones": [
+        "Construyó un altar a Jehová",
+        "Construyó una ciudad",
+        "Volvió a entrar al arca"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 43,
+  "quiz": [
+    {
+      "pregunta": "¿Qué se hizo en este capítulo?",
+      "opciones": [
+        "El becerro de oro",
+        "Las murallas de la ciudad",
+        "Las vestiduras sagradas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué tenía el borde del manto del efod?",
+      "opciones": [
+        "Piedras preciosas",
+        "Campanillas de oro y granadas",
+        "Plumas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés al ver toda la obra terminada?",
+      "opciones": [
+        "Bendijo al pueblo",
+        "Se enojó",
+        "Pidió más ofrendas"
+      ],
+      "correcta": 0
+    }
+  ]
+}

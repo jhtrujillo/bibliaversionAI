@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Qué prácticas prohíbe el capítulo?",
+      "opciones": [
+        "Los sacrificios",
+        "Adivinación, astrología, hechicería y brujería",
+        "La oración"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué prometió Dios levantar?",
+      "opciones": [
+        "Un ejército",
+        "Un profeta como Moisés",
+        "Un gran templo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasaría con el profeta que hablara sin ser enviado?",
+      "opciones": [
+        "Nada",
+        "Moriría",
+        "Sería rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

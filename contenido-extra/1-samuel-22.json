@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde se refugió David?",
+      "opciones": [
+        "En la cueva de Adulam",
+        "En Egipto",
+        "En el palacio"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quiénes se unieron a David?",
+      "opciones": [
+        "Los que estaban en apuros, con deudas o amargados",
+        "Los filisteos",
+        "Solo los soldados de Saúl"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién escapó y se refugió con David?",
+      "opciones": [
+        "Doeg",
+        "Abner",
+        "Abiatar"
+      ],
+      "correcta": 2
+    }
+  ]
+}

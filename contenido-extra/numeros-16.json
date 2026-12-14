@@ -1,0 +1,32 @@
+{
+  "clave": 48,
+  "quiz": [
+    {
+      "pregunta": "¿Quién encabezó la rebelión contra Moisés y Aarón?",
+      "opciones": [
+        "Josué",
+        "Caleb",
+        "Coré"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué querían Coré y los suyos además de su servicio?",
+      "opciones": [
+        "Más tierras",
+        "Volver a Egipto",
+        "El sacerdocio"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde se puso Aarón para detener la plaga?",
+      "opciones": [
+        "En el monte",
+        "Dentro del arca",
+        "Entre los muertos y los vivos"
+      ],
+      "correcta": 2
+    }
+  ]
+}

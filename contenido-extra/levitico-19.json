@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Qué manda el versículo 18?",
+      "opciones": [
+        "Guardar rencor",
+        "Amar al prójimo como a uno mismo",
+        "Vengarse del enemigo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué no se debía hacer con el ciego?",
+      "opciones": [
+        "Ponerle tropiezo",
+        "Ayudarlo",
+        "Hablarle"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dice el capítulo sobre los chismes?",
+      "opciones": [
+        "Son permitidos entre familia",
+        "Son buenos para informarse",
+        "No andarás esparciendo chismes"
+      ],
+      "correcta": 2
+    }
+  ]
+}

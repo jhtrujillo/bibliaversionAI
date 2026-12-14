@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Dios con la maldición de Balaam?",
+      "opciones": [
+        "La cambió en bendición",
+        "La cumplió",
+        "La olvidó"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué debía ser santo el campamento según el versículo 14?",
+      "opciones": [
+        "Por las fiestas",
+        "Porque Dios camina en medio de él",
+        "Por los extranjeros"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué enseña el versículo 21 sobre las promesas a Dios?",
+      "opciones": [
+        "Que no importan",
+        "No tardar en cumplirlas",
+        "Que se pueden olvidar"
+      ],
+      "correcta": 1
+    }
+  ]
+}

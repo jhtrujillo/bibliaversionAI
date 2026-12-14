@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos días duró el diluvio sobre la tierra según este capítulo?",
+      "opciones": [
+        "Cien días",
+        "Cuarenta días",
+        "Siete días"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasó cuando comenzó el diluvio?",
+      "opciones": [
+        "Se rompieron las fuentes del gran abismo y se abrieron las compuertas del cielo",
+        "Bajó fuego del cielo",
+        "Hubo un terremoto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hicieron las aguas con el arca?",
+      "opciones": [
+        "La hundieron",
+        "La llevaron a Egipto",
+        "La levantaron por encima de la tierra"
+      ],
+      "correcta": 2
+    }
+  ]
+}

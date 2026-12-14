@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes fueron consagrados en este capítulo?",
+      "opciones": [
+        "Los doce jefes de tribu",
+        "Aarón y sus hijos",
+        "Moisés y Josué"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo primero Moisés con Aarón y sus hijos?",
+      "opciones": [
+        "Los envió al desierto",
+        "Los lavó con agua",
+        "Los coronó"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cuántos días debían quedarse en la entrada de la tienda de reunión?",
+      "opciones": [
+        "Tres días",
+        "Cuarenta días",
+        "Siete días"
+      ],
+      "correcta": 2
+    }
+  ]
+}

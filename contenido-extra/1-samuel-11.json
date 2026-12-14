@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Qué ciudad estaba amenazada en este capítulo?",
+      "opciones": [
+        "Jabes de Galaad",
+        "Gaza",
+        "Jericó"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dijo Saúl después de la victoria?",
+      "opciones": [
+        "«Castiguen a mis enemigos»",
+        "«Soy invencible»",
+        "«Hoy no morirá nadie»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde se confirmó el reino de Saúl?",
+      "opciones": [
+        "En Siquem",
+        "En Gilgal",
+        "En Egipto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Quién fue llamado por nombre y lleno del Espíritu para la obra?",
+      "opciones": [
+        "Josué",
+        "Bezalel",
+        "Aarón"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿De qué tribu era Bezalel?",
+      "opciones": [
+        "De Judá",
+        "De Dan",
+        "De Leví"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué es el sábado según este capítulo?",
+      "opciones": [
+        "Un día de guerra",
+        "Un día de mercado",
+        "Una señal entre Dios y su pueblo"
+      ],
+      "correcta": 2
+    }
+  ]
+}

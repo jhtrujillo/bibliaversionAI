@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿En qué lugar vivió Abraham como extranjero en este capítulo?",
+      "opciones": [
+        "En Ur",
+        "En Gerar",
+        "En Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Quién era Abimelec?",
+      "opciones": [
+        "El rey de Gerar",
+        "Un ángel",
+        "El hijo de Abraham"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué Abraham dijo que Sara era su hermana?",
+      "opciones": [
+        "Porque Sara se lo pidió",
+        "Porque era costumbre",
+        "Porque pensó que allí no había temor de Dios y que lo matarían"
+      ],
+      "correcta": 2
+    }
+  ]
+}

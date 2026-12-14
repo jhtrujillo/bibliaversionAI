@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pecado se menciona sobre un testigo?",
+      "opciones": [
+        "Mentir en el mercado",
+        "Robar ganado",
+        "No declarar lo que vio o supo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué podía traer quien no tenía para un cordero?",
+      "opciones": [
+        "Dos tórtolas o dos pichones",
+        "Una moneda de oro",
+        "Nada"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué ofrenda se describe al final del capítulo?",
+      "opciones": [
+        "La ofrenda por la culpa en cosas sagradas",
+        "El diezmo",
+        "La Pascua"
+      ],
+      "correcta": 0
+    }
+  ]
+}

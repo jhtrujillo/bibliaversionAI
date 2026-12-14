@@ -1,0 +1,32 @@
+{
+  "clave": 28,
+  "quiz": [
+    {
+      "pregunta": "¿Con quién luchó Jacob en Peniel?",
+      "opciones": [
+        "Con Esaú",
+        "Con Dios",
+        "Con Labán"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué nuevo nombre recibió Jacob?",
+      "opciones": [
+        "Abraham",
+        "Judá",
+        "Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué dijo Jacob en su oración antes de encontrarse con Esaú?",
+      "opciones": [
+        "Que no era digno de la misericordia de Dios",
+        "Que no tenía miedo",
+        "Que merecía todo lo que tenía"
+      ],
+      "correcta": 0
+    }
+  ]
+}

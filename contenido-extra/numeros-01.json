@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué le ordenó Dios a Moisés al inicio de Números?",
+      "opciones": [
+        "Construir un templo",
+        "Hacer un censo del pueblo",
+        "Volver a Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Dónde estaba Israel cuando se hizo el censo?",
+      "opciones": [
+        "En Canaán",
+        "En Egipto",
+        "En el desierto del Sinaí"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué tribu no fue incluida en el censo de las demás?",
+      "opciones": [
+        "La de Rubén",
+        "La de Leví",
+        "La de Judá"
+      ],
+      "correcta": 1
+    }
+  ]
+}

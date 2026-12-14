@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Qué debían hacer con los altares idolátricos?",
+      "opciones": [
+        "Dejarlos",
+        "Usarlos para Dios",
+        "Destruirlos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde debían ofrecer sus sacrificios?",
+      "opciones": [
+        "En cualquier monte",
+        "En sus casas",
+        "En el lugar que Jehová eligiera"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué no debían preguntar sobre las naciones?",
+      "opciones": [
+        "Cómo se llamaban",
+        "Cómo servían a sus dioses",
+        "Cómo cultivaban"
+      ],
+      "correcta": 1
+    }
+  ]
+}

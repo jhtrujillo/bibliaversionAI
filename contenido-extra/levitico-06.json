@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Qué debía hacer quien robó o extorsionó a su prójimo?",
+      "opciones": [
+        "Solo pedir perdón",
+        "Devolver lo que tomó",
+        "Irse del campamento"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasaba con el fuego sobre el altar?",
+      "opciones": [
+        "Se apagaba cada noche",
+        "Solo se encendía en fiestas",
+        "Ardía continuamente y nunca se apagaba"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quiénes van dirigidas muchas instrucciones de este capítulo?",
+      "opciones": [
+        "A los reyes",
+        "A los soldados",
+        "A los sacerdotes"
+      ],
+      "correcta": 2
+    }
+  ]
+}

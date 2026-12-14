@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De quién son los descendientes que registra este capítulo?",
+      "opciones": [
+        "De José",
+        "De Ismael",
+        "De Esaú, es decir, de Edom"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿En qué región montañosa vivieron los descendientes de Esaú?",
+      "opciones": [
+        "Seír",
+        "Sinaí",
+        "Moriah"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué gobernaron en Edom antes de que hubiera rey en Israel?",
+      "opciones": [
+        "Reyes",
+        "Jueces",
+        "Sacerdotes"
+      ],
+      "correcta": 0
+    }
+  ]
+}

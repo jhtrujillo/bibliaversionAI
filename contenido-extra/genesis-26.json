@@ -1,0 +1,32 @@
+{
+  "clave": 4,
+  "quiz": [
+    {
+      "pregunta": "¿A dónde fue Isaac por causa del hambre?",
+      "opciones": [
+        "A Gerar",
+        "A Babilonia",
+        "A Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántas veces más cosechó Isaac porque Jehová lo bendijo?",
+      "opciones": [
+        "Cien veces más",
+        "Diez veces más",
+        "El doble"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo llamó Isaac al pozo por el que ya no discutieron?",
+      "opciones": [
+        "Rehobot",
+        "Betel",
+        "Beerseba"
+      ],
+      "correcta": 0
+    }
+  ]
+}

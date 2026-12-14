@@ -1,0 +1,5 @@
+despliegue/config.produccion.php
+app/inc/config.php
+app/inc/.esquema-ok
+_to_delete/
+.DS_Store

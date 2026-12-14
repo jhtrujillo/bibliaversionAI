@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Qué se hizo de oro puro sobre el Arca del Testimonio?",
+      "opciones": [
+        "El propiciatorio",
+        "Una corona",
+        "Un candado"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo se hizo el candelabro?",
+      "opciones": [
+        "Con piezas de madera",
+        "Labrado a martillo en una sola pieza",
+        "Con barro"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿De qué madera era el altar del incienso?",
+      "opciones": [
+        "De cedro",
+        "De pino",
+        "De acacia"
+      ],
+      "correcta": 2
+    }
+  ]
+}

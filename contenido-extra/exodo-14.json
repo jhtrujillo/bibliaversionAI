@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Quién persiguió a Israel después de que salieron?",
+      "opciones": [
+        "El faraón con su ejército",
+        "Los filisteos",
+        "Los amalecitas"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué le dijo Moisés al pueblo asustado?",
+      "opciones": [
+        "«¡Huyan!»",
+        "«Regresemos a Egipto»",
+        "«No tengan miedo; vean la salvación de Jehová»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué mar cruzó Israel?",
+      "opciones": [
+        "El Mediterráneo",
+        "El Mar Rojo",
+        "El Mar Muerto"
+      ],
+      "correcta": 1
+    }
+  ]
+}

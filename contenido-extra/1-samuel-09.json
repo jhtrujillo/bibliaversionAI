@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿De qué tribu era Saúl?",
+      "opciones": [
+        "Judá",
+        "Benjamín",
+        "Leví"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué estaba buscando Saúl cuando encontró a Samuel?",
+      "opciones": [
+        "A su hermano",
+        "Unas burras perdidas",
+        "Un tesoro"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo se veía Saúl a sí mismo según el versículo 21?",
+      "opciones": [
+        "El más fuerte de Israel",
+        "De la tribu más pequeña y la familia más insignificante",
+        "El hijo de un rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

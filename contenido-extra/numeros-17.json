@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué vara floreció?",
+      "opciones": [
+        "La de Moisés",
+        "La de Aarón",
+        "La de Coré"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Para qué se guardó la vara?",
+      "opciones": [
+        "Para usarla en la guerra",
+        "Como señal para recordar",
+        "Para venderla"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo reaccionó el pueblo al final?",
+      "opciones": [
+        "Con indiferencia",
+        "Con fiesta",
+        "Con temor: «¡Vamos a morir!»"
+      ],
+      "correcta": 2
+    }
+  ]
+}

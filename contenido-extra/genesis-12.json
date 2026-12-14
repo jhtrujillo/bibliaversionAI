@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le pidió Jehová a Abram?",
+      "opciones": [
+        "Que volviera a Ur",
+        "Que saliera de su tierra hacia la tierra que Dios le mostraría",
+        "Que construyera un arca"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué Abram bajó a Egipto?",
+      "opciones": [
+        "Para hacer guerra",
+        "Para buscar esposa",
+        "Por una hambruna"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué le pidió Abram a Sarai en Egipto?",
+      "opciones": [
+        "Que dijera que era su hermana",
+        "Que se quedara en casa",
+        "Que hablara con el faraón"
+      ],
+      "correcta": 0
+    }
+  ]
+}

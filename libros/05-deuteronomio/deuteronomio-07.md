@@ -1,0 +1,37 @@
+# Deuteronomio 7
+
+> **Antes de leer:** Al entrar en Canaán, Israel enfrentará naciones más grandes y una cultura llena de idolatría. Moisés les explica que Dios no los escogió por ser más fuertes ni más numerosos, sino simplemente porque los amó y fue fiel a su promesa. Por eso los llama a ser un pueblo apartado y a no dejarse arrastrar por los ídolos de la tierra. Este amor inmerecido señala directamente al evangelio de Jesús, quien nos eligió por pura gracia para hacernos un pueblo santo y darnos la victoria poco a poco.
+
+## Llamado a separarse de la idolatría de Canaán
+¹ »Cuando Jehová tu Dios te haya introducido en la tierra a la que vas a entrar para tomarla en posesión, y haya expulsado delante de ti a muchas naciones —a los hititas, los gergeseos, los amorreos, los cananeos, los ferezeos, los heveos y los jebuseos, siete naciones más grandes y más fuertes que tú—, ² y cuando Jehová tu Dios las haya entregado delante de ti y las hayas derrotado, las destruirás por completo. No harás ningún pacto con ellas ni les tendrás compasión. ³ No emparentarás con ellas; no darás tu hija a su hijo, ni tomarás a su hija para tu hijo. ⁴ Porque apartará a tu hijo de seguirme para que sirva a otros dioses; entonces la ira de Jehová se encenderá contra ustedes y los destruirá pronto. ⁵ Más bien, así harán con ellas: derribarán sus altares, romperán sus piedras sagradas, cortarán sus postes de Asera y quemarán en el fuego sus esculturas.
+
+## Un pueblo elegido por puro amor de Dios
+⁶ »Porque tú eres un pueblo santo para Jehová tu Dios; Jehová tu Dios te ha escogido para que seas un pueblo de su exclusiva propiedad entre todos los pueblos que están sobre la superficie de la tierra.
+
+⁷ »No porque ustedes fueran más numerosos que todos los demás pueblos los amó Jehová y los escogió, pues ustedes eran el más pequeño de todos los pueblos; ⁸ sino porque Jehová los amó y quiso cumplir el juramento que les hizo a sus antepasados, por eso los sacó Jehová con mano poderosa y los rescató de la casa de esclavitud, de la mano del faraón, rey de Egipto. ⁹ Reconoce, pues, que Jehová tu Dios es Dios, el Dios fiel, que guarda el pacto y el amor fiel por mil generaciones con los que lo aman y guardan sus mandamientos; ¹⁰ pero al que lo aborrece le da su pago en su propia cara, destruyéndolo; no se tarda con el que lo aborrece, sino que en su propia cara le dará su pago. ¹¹ Guarda, pues, los mandamientos, leyes y decretos que yo te mando hoy para que los cumplas.
+
+## Bendiciones de la obediencia
+¹² »Y sucederá que, si escuchan estos decretos y cuidan de ponerlos por obra, Jehová tu Dios guardará contigo el pacto y el amor fiel que juró a tus antepasados. ¹³ Te amará, te bendecirá y te multiplicará; bendecirá el fruto de tu vientre y el fruto de tu tierra —tu grano, tu vino nuevo y tu aceite—, las crías de tus vacas y los rebaños de tus ovejas, en la tierra que juró a tus antepasados que te daría. ¹⁴ Serás bendito más que todos los pueblos; no habrá entre ustedes hombre ni mujer estéril, ni tampoco en tu ganado. ¹⁵ Jehová apartará de ti toda enfermedad, y no pondrá sobre ti ninguna de las terribles plagas de Egipto que conociste, sino que las enviará sobre todos los que te aborrecen. ¹⁶ Consumirás a todos los pueblos que Jehová tu Dios te entrega; tu ojo no tendrá compasión de ellos ni servirás a sus dioses, porque eso sería una trampa para ti.
+
+## Dios dará la victoria poco a poco
+¹⁷ »Quizás digas en tu corazón: “Estas naciones son más numerosas que yo, ¿cómo podré expulsarlas?”. ¹⁸ No les tengas miedo; acuérdate bien de lo que Jehová tu Dios les hizo al faraón y a todo Egipto: ¹⁹ las grandes pruebas que vieron tus propios ojos, las señales y prodigios, la mano poderosa y el brazo extendido con que Jehová tu Dios te sacó. Así hará Jehová tu Dios con todos los pueblos a los que les tienes miedo. ²⁰ Además, Jehová tu Dios enviará entre ellos avispas, hasta que desaparezcan los que queden y los que se escondan de ti.
+
+²¹ »No te aterrorices delante de ellos, porque Jehová tu Dios está en medio de ti, Dios grande y temible. ²² Jehová tu Dios irá expulsando a esas naciones delante de ti poco a poco; no podrás acabar con ellas de una sola vez, no sea que las fieras del campo se multipliquen contra ti. ²³ Pero Jehová tu Dios las entregará delante de ti y las confundirá con gran confusión hasta que sean destruidas. ²⁴ Entregará a sus reyes en tus manos y borrarás su nombre de debajo del cielo; nadie podrá resistir frente a ti hasta que los destruyas. ²⁵ Quemarás en el fuego las esculturas de sus dioses; no codiciarás la plata ni el oro que hay sobre ellas ni los tomarás para ti, no sea que caigas en una trampa por causa de ellos, pues eso es algo detestable para Jehová tu Dios. ²⁶ No meterás nada detestable en tu casa, para que no seas tú también condenado a destrucción igual que eso; lo rechazarás por completo y lo detestarás totalmente, porque es algo condenado a destrucción.
+
+---
+
+## Para tu vida hoy (Aplicación diaria)
+* **¿Dónde vemos a Jesús aquí?** Dios eligió a Israel no por sus méritos ni por su tamaño, sino por amor puro y fidelidad a su promesa (vv. 6–8). En el Nuevo Testamento, Pedro toma estas mismas palabras para describir a la iglesia unida a **Jesús**: «linaje escogido, real sacerdocio, nación santa, pueblo adquirido por Dios» (1 Pedro 2:9). Jesús nos amó cuando no teníamos nada que ofrecerle y nos rescató de la esclavitud del pecado para hacernos suyos.
+* **Cuidado con lo que dejas entrar a tu «casa»:** Dios advirtió a Israel que no se dejara seducir por el oro de los ídolos ni metiera nada que los apartara de él (vv. 25–26). Hoy no adoramos estatuas de piedra, pero sí podemos dejar entrar a nuestra mente y corazón contenidos, relaciones o ambiciones que desplazan a Jesús. Proteger tu corazón es cuidar tu relación con Dios.
+* **Dios te da la victoria poco a poco:** A veces queremos que Dios cambie todas nuestras luchas de la noche a la mañana, pero el versículo 22 dice que Dios fue despejando el camino «poco a poco». Si hoy estás batallando con un mal hábito, una tentación o un proceso de crecimiento, no te desanimes si no todo cambia de golpe: Dios está contigo en el proceso.
+
+**Reto del día:** Revisa qué cosas «detestables» o distracciones has dejado entrar en tu rutina (en tu celular, tus amistades o tus pensamientos) que están enfriando tu amor por Jesús, y decide hoy dar un paso concreto para sacarlas de tu vida.
+
+---
+
+## Notas del texto original
+* **v. 6 — «Un pueblo santo... de su exclusiva propiedad» (*am kadosh... am segulá*):** *Kadosh* significa apartado o consagrado para Dios; *segulá* era el término usado para el tesoro personal o la joya más valiosa de un rey.
+* **v. 7 — «Los amó» (*jashak*):** Verbo hebreo muy expresivo que significa apegarse con afecto profundo, desear o enamorarse. No es un amor frío, sino una elección apasionada y gratuita de Dios.
+* **v. 9 — «El Dios fiel» (*haEl haneemán*):** Viene de la misma raíz que la palabra *Amén*; significa firme, digno de total confianza, alguien cuya palabra nunca falla.
+* **v. 22 — «Poco a poco» (*meat meat*):** Literalmente «poco, poco». La repetición en hebreo enfatiza un proceso gradual y cuidadoso diseñado por la sabiduría de Dios para el bien de su pueblo.
+* **v. 26 — «Algo condenado a destrucción» (*jérem*):** Lo que estaba bajo *jérem* quedaba irrevocablemente separado para el juicio de Dios; quien lo guardaba para sí mismo quedaba bajo la misma condenación (como ocurrió luego con Acán en Josué 7).

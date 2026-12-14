@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Qué anunció Dios en este capítulo?",
+      "opciones": [
+        "Una plaga final",
+        "El fin de las plagas sin castigo",
+        "Una fiesta"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué debía pedir el pueblo a sus vecinos egipcios?",
+      "opciones": [
+        "Armas",
+        "Comida",
+        "Objetos de plata y oro"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quiénes morirían en la última plaga?",
+      "opciones": [
+        "Los primogénitos de Egipto",
+        "Los animales del campo",
+        "Los magos"
+      ],
+      "correcta": 0
+    }
+  ]
+}

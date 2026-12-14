@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Quién compró a José en Egipto?",
+      "opciones": [
+        "El faraón",
+        "Potifar, capitán de la guardia",
+        "Un sacerdote"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué a José le salía todo bien?",
+      "opciones": [
+        "Porque tenía dinero",
+        "Porque Jehová estaba con él",
+        "Porque era muy astuto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo José ante la insistencia de la esposa de su amo?",
+      "opciones": [
+        "Se lo contó al faraón",
+        "Aceptó",
+        "No cedió"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿Qué sintió Raquel al ver que no tenía hijos?",
+      "opciones": [
+        "Alegría",
+        "Envidia de su hermana",
+        "Miedo de Labán"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo se llamó el hijo que finalmente tuvo Raquel?",
+      "opciones": [
+        "José",
+        "Benjamín",
+        "Isacar"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Con quién hizo Jacob un trato sobre el rebaño?",
+      "opciones": [
+        "Con Isaac",
+        "Con Labán",
+        "Con Esaú"
+      ],
+      "correcta": 1
+    }
+  ]
+}

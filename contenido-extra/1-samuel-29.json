@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quiénes rechazaron a David en este capítulo?",
+      "opciones": [
+        "Los jefes filisteos",
+        "Los israelitas",
+        "Su familia"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué desconfiaban de David?",
+      "opciones": [
+        "Temían que se volviera contra ellos en la batalla",
+        "No sabía pelear",
+        "Era muy joven"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo despidió Aquis a David?",
+      "opciones": [
+        "Encarcelándolo",
+        "En paz",
+        "Con enojo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

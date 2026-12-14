@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿A quiénes exhortó Josué en este capítulo?",
+      "opciones": [
+        "A los egipcios",
+        "A los niños",
+        "A los líderes de Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué les pidió sobre la ley de Moisés?",
+      "opciones": [
+        "Cambiarla",
+        "No desviarse ni a la derecha ni a la izquierda",
+        "Olvidarla"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué deben reconocer según el versículo 14?",
+      "opciones": [
+        "Que la guerra terminó",
+        "Que ninguna buena palabra de Dios ha fallado",
+        "Que Josué es rey"
+      ],
+      "correcta": 1
+    }
+  ]
+}

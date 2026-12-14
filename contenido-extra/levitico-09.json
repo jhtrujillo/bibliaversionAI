@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿Qué comenzó Aarón en este capítulo?",
+      "opciones": [
+        "Un viaje a Egipto",
+        "La construcción del altar",
+        "Su ministerio sacerdotal"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Aarón después de los sacrificios?",
+      "opciones": [
+        "Levantó sus manos y bendijo al pueblo",
+        "Castigó al pueblo",
+        "Se fue a su tienda"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué consumió el holocausto sobre el altar?",
+      "opciones": [
+        "Fuego de la presencia de Jehová",
+        "Un rayo del cielo",
+        "Los sacerdotes"
+      ],
+      "correcta": 0
+    }
+  ]
+}

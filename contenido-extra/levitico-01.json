@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Desde dónde le habló Jehová a Moisés al comienzo de Levítico?",
+      "opciones": [
+        "Desde el Mar Rojo",
+        "Desde una zarza",
+        "Desde la tienda de reunión"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo debía ser el animal para el holocausto?",
+      "opciones": [
+        "El más débil del rebaño",
+        "Cualquier animal",
+        "Un macho sin defecto"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué podían ofrecer quienes no tenían ganado?",
+      "opciones": [
+        "Dinero",
+        "Nada",
+        "Aves"
+      ],
+      "correcta": 2
+    }
+  ]
+}

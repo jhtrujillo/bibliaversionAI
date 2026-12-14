@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata este capítulo?",
+      "opciones": [
+        "La purificación después del parto",
+        "Las fiestas anuales",
+        "Las leyes de guerra"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué podía ofrecer quien no tenía para un cordero?",
+      "opciones": [
+        "Dos tórtolas o dos pichones",
+        "Nada",
+        "Harina"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A dónde llevaba la mujer su ofrenda?",
+      "opciones": [
+        "A su casa",
+        "Al río",
+        "A la entrada de la tienda de reunión"
+      ],
+      "correcta": 2
+    }
+  ]
+}

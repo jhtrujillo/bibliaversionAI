@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿De dónde salió agua para el pueblo en Horeb?",
+      "opciones": [
+        "Del cielo",
+        "De una roca",
+        "De un pozo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Contra quién peleó Israel en Refidim?",
+      "opciones": [
+        "Contra Amalec",
+        "Contra los filisteos",
+        "Contra el faraón"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quiénes sostuvieron los brazos de Moisés?",
+      "opciones": [
+        "Aarón y Hur",
+        "Josué y Caleb",
+        "Jetro y Aarón"
+      ],
+      "correcta": 0
+    }
+  ]
+}

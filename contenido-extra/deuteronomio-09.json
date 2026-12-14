@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué entraba Israel a poseer la tierra?",
+      "opciones": [
+        "No por su justicia, sino por la promesa de Dios",
+        "Por ser muy justo",
+        "Por su fuerza"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pecado recuerda Moisés en Horeb?",
+      "opciones": [
+        "La torre de Babel",
+        "El becerro de oro",
+        "La rebelión de Coré"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hizo Moisés con el becerro?",
+      "opciones": [
+        "Lo guardó",
+        "Lo quemó y lo molió hasta hacerlo polvo",
+        "Lo vendió"
+      ],
+      "correcta": 1
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quién fue llamado a liderar después de ser rechazado?",
+      "opciones": [
+        "Sansón",
+        "Gedeón",
+        "Jefté"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Contra quién peleó Jefté?",
+      "opciones": [
+        "Contra Amón",
+        "Contra Egipto",
+        "Contra Moab"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué intentó Jefté antes de la batalla?",
+      "opciones": [
+        "Huir",
+        "Una defensa diplomática ante el rey",
+        "Pagar tributo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

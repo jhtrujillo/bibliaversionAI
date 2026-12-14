@@ -1,0 +1,32 @@
+{
+  "clave": 16,
+  "quiz": [
+    {
+      "pregunta": "¿Qué ciudad salvó David?",
+      "opciones": [
+        "Gaza",
+        "Queilá",
+        "Jericó"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué hacía David antes de actuar?",
+      "opciones": [
+        "Echaba suertes con los filisteos",
+        "Nada",
+        "Consultaba a Jehová"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Jonatán en el desierto de Zif?",
+      "opciones": [
+        "Lo capturó",
+        "Lo traicionó",
+        "Animó a David a confiar en Dios"
+      ],
+      "correcta": 2
+    }
+  ]
+}

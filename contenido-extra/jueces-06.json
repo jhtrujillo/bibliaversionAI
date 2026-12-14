@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué pueblo oprimía a Israel?",
+      "opciones": [
+        "Filistea",
+        "Egipto",
+        "Madián"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cómo saludó el ángel a Gedeón?",
+      "opciones": [
+        "«Jehová está contigo, guerrero valiente»",
+        "«Eres rey»",
+        "«Huye, cobarde»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué usó Gedeón para pedir una señal?",
+      "opciones": [
+        "Una piedra",
+        "Un vellón de lana",
+        "Una vara"
+      ],
+      "correcta": 1
+    }
+  ]
+}

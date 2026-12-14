@@ -1,0 +1,32 @@
+{
+  "clave": 5,
+  "quiz": [
+    {
+      "pregunta": "¿En qué se convirtió la vara ante el faraón?",
+      "opciones": [
+        "En oro",
+        "En una serpiente",
+        "En un árbol"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cuál fue la primera plaga?",
+      "opciones": [
+        "El agua se convirtió en sangre",
+        "Ranas",
+        "Granizo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pasó con el corazón del faraón?",
+      "opciones": [
+        "Se endureció",
+        "Se arrepintió",
+        "Se ablandó"
+      ],
+      "correcta": 0
+    }
+  ]
+}

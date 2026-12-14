@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿De qué tribu es el territorio de este capítulo?",
+      "opciones": [
+        "Dan",
+        "Leví",
+        "Judá"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué pidió Acsa a su padre Caleb?",
+      "opciones": [
+        "Oro",
+        "Fuentes de agua",
+        "Un esposo rico"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A quiénes no pudo expulsar Judá de Jerusalén?",
+      "opciones": [
+        "A los filisteos",
+        "A los jebuseos",
+        "A los egipcios"
+      ],
+      "correcta": 1
+    }
+  ]
+}

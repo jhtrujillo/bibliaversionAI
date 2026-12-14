@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿Qué defendió Samuel al inicio del capítulo?",
+      "opciones": [
+        "Su ejército",
+        "Su integridad",
+        "Su riqueza"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué señal envió Dios desde el cielo?",
+      "opciones": [
+        "Truenos y lluvia",
+        "Una estrella",
+        "Fuego"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué prometió Samuel en el versículo 23?",
+      "opciones": [
+        "No dejar de orar por el pueblo",
+        "Irse de Israel",
+        "Hacerse rey"
+      ],
+      "correcta": 0
+    }
+  ]
+}

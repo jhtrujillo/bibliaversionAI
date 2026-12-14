@@ -1,0 +1,32 @@
+{
+  "clave": 4,
+  "quiz": [
+    {
+      "pregunta": "¿De qué se quejó el pueblo en el desierto?",
+      "opciones": [
+        "De Moisés solamente",
+        "De falta de comida",
+        "Del calor"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué envió Dios por la tarde y por la mañana?",
+      "opciones": [
+        "Codornices y maná",
+        "Frutas y agua",
+        "Peces y pan"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pasaba con el maná si lo dejaban para el día siguiente?",
+      "opciones": [
+        "Se dañaba",
+        "Se multiplicaba",
+        "Se volvía oro"
+      ],
+      "correcta": 0
+    }
+  ]
+}

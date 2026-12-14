@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo debían tratar los sacerdotes las ofrendas sagradas?",
+      "opciones": [
+        "Con profundo respeto",
+        "Con prisa",
+        "Sin importancia"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo debía ser el animal para que el sacrificio fuera aceptado?",
+      "opciones": [
+        "Un macho sin defecto",
+        "Cualquier animal",
+        "Viejo o enfermo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué se discute en la segunda parte del capítulo?",
+      "opciones": [
+        "Quiénes pueden viajar",
+        "Quiénes pueden comer de las ofrendas sagradas",
+        "Quiénes pueden ser reyes"
+      ],
+      "correcta": 1
+    }
+  ]
+}

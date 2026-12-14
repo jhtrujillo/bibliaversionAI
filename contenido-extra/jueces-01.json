@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿Qué tribus lideraron la conquista al inicio de Jueces?",
+      "opciones": [
+        "Rubén y Gad",
+        "Judá y Simeón",
+        "Dan y Aser"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué Judá no expulsó a los del valle?",
+      "opciones": [
+        "Porque no los encontró",
+        "Porque eran amigos",
+        "Porque tenían carros de hierro"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hizo Israel con los cananeos al hacerse fuerte?",
+      "opciones": [
+        "Los expulsó a todos",
+        "Se fue de la tierra",
+        "Los sometió a trabajos forzados sin expulsarlos"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo el pueblo al oír el informe de los espías?",
+      "opciones": [
+        "Lloró y se rebeló",
+        "Subió a pelear de inmediato",
+        "Celebró"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué respondió Dios a la intercesión de Moisés?",
+      "opciones": [
+        "«No los perdonaré»",
+        "«Vuelvan a Egipto»",
+        "«Yo los he perdonado conforme a tu palabra»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Cuántos años debía andar Israel por el desierto?",
+      "opciones": [
+        "Siete",
+        "Diez",
+        "Cuarenta"
+      ],
+      "correcta": 2
+    }
+  ]
+}

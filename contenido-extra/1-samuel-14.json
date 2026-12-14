@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Quién atacó con fe la guarnición filistea?",
+      "opciones": [
+        "Jonatán",
+        "Samuel",
+        "Saúl"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dijo Jonatán sobre el poder de Dios?",
+      "opciones": [
+        "Que nada le impide salvar con muchos o con pocos",
+        "Que solo salva a los fuertes",
+        "Que necesitaban más armas"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué tipo de juramento hizo Saúl?",
+      "opciones": [
+        "Un pacto de paz",
+        "Un voto de nazareo",
+        "Un juramento imprudente"
+      ],
+      "correcta": 2
+    }
+  ]
+}

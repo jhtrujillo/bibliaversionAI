@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De quiénes es el territorio de este capítulo?",
+      "opciones": [
+        "De los hijos de José",
+        "De Leví",
+        "De Judá"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A quiénes no expulsó Efraín de Gezer?",
+      "opciones": [
+        "A los jebuseos",
+        "A los cananeos",
+        "A los amalecitas"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tribu recibió ciudades dentro de la herencia de Manasés?",
+      "opciones": [
+        "Efraín",
+        "Rubén",
+        "Simeón"
+      ],
+      "correcta": 0
+    }
+  ]
+}

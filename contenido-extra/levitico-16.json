@@ -1,0 +1,32 @@
+{
+  "clave": 30,
+  "quiz": [
+    {
+      "pregunta": "¿Qué día describe este capítulo?",
+      "opciones": [
+        "El Día de la Expiación",
+        "El sábado",
+        "La Pascua"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos machos cabríos se sorteaban?",
+      "opciones": [
+        "Uno",
+        "Dos",
+        "Siete"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué llevaba sobre sí el macho cabrío enviado al desierto?",
+      "opciones": [
+        "Ofrendas de oro",
+        "Todas las maldades del pueblo",
+        "El arca"
+      ],
+      "correcta": 1
+    }
+  ]
+}

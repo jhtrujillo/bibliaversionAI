@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Rut en los campos?",
+      "opciones": [
+        "Cuidar ovejas",
+        "Vender trigo",
+        "Espigar detrás de los segadores"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿De quién era el campo donde llegó Rut?",
+      "opciones": [
+        "Del rey",
+        "De un extranjero",
+        "De Booz, pariente de Elimelec"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué deseó Booz para Rut en el versículo 12?",
+      "opciones": [
+        "Que trabajara más",
+        "Que Jehová la recompensara",
+        "Que se fuera"
+      ],
+      "correcta": 1
+    }
+  ]
+}

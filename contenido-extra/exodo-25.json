@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Cómo debían ser las ofrendas para el santuario?",
+      "opciones": [
+        "Solo de los ricos",
+        "Obligatorias",
+        "Voluntarias, de corazón generoso"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿De qué madera se haría el arca?",
+      "opciones": [
+        "De olivo",
+        "De acacia",
+        "De cedro"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué objeto de oro puro se describe al final del capítulo?",
+      "opciones": [
+        "Un becerro",
+        "El candelabro",
+        "Una corona"
+      ],
+      "correcta": 1
+    }
+  ]
+}

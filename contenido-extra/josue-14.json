@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué región pidió Caleb?",
+      "opciones": [
+        "Hebrón, en la región montañosa",
+        "Egipto",
+        "La costa"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cuántos años lo había mantenido Dios con vida desde la promesa?",
+      "opciones": [
+        "Diez",
+        "Cien",
+        "Cuarenta y cinco"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quiénes vivían en la región que pidió Caleb?",
+      "opciones": [
+        "Los anaceos",
+        "Los egipcios",
+        "Los madianitas"
+      ],
+      "correcta": 0
+    }
+  ]
+}

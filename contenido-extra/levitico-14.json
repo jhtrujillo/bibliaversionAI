@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata la primera parte del capítulo?",
+      "opciones": [
+        "La construcción de casas",
+        "Las cosechas",
+        "La purificación de quien ha sanado"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué se tomaba para la purificación según el versículo 4?",
+      "opciones": [
+        "Oro y plata",
+        "Dos aves vivas, cedro, hilo escarlata e hisopo",
+        "Pan y vino"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿En qué lugar podía aparecer moho además de la ropa?",
+      "opciones": [
+        "En las paredes de una casa",
+        "En el agua",
+        "En el altar"
+      ],
+      "correcta": 0
+    }
+  ]
+}

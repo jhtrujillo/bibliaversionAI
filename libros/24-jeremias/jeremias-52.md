@@ -1,0 +1,43 @@
+# Jeremías 52
+
+> **Antes de leer:** Este último capítulo funciona como un cierre histórico del libro (paralelo a 2 Reyes 24–25) que confirma que todas las profecías de Jeremías sobre Jerusalén se cumplieron al pie de la letra. Aunque termina mostrando la tragedia del exilio y la destrucción del templo, la última escena —el rey Joaquín saliendo de la cárcel y comiendo en la mesa del rey de Babilonia— deja encendida una chispa de gracia que apunta a la restauración definitiva en Jesús, el descendiente de David.
+
+## La caída de Jerusalén y la captura de Sedequías
+¹ Sedequías tenía veintiún años cuando comenzó a reinar, y reinó once años en Jerusalén. Su madre se llamaba Hamutal y era hija de Jeremías, de Libna. ² Sedequías hizo lo malo ante los ojos de Jehová, tal como había hecho Joacim. ³ Todo esto sucedió en Jerusalén y en Judá a causa de la ira de Jehová, hasta que finalmente los echó de su presencia.
+
+Y Sedequías se rebeló contra el rey de Babilonia. ⁴ Por eso, en el año noveno de su reinado, el día diez del mes décimo, Nabucodonosor, rey de Babilonia, marchó con todo su ejército contra Jerusalén, acampó frente a ella y construyó torres de asedio todo alrededor. ⁵ La ciudad estuvo sitiada hasta el año undécimo del rey Sedequías. ⁶ El día nueve del mes cuarto, el hambre se había vuelto tan terrible en la ciudad que ya no quedaba alimento para la gente del país. ⁷ Entonces se abrió una brecha en la muralla de la ciudad, y todos los hombres de guerra huyeron; salieron de la ciudad de noche por el camino de la puerta entre los dos muros, junto al jardín del rey, aunque los caldeos rodeaban la ciudad, y se fueron rumbo al valle del Jordán.
+
+⁸ Pero el ejército de los caldeos persiguió al rey Sedequías y lo alcanzó en las llanuras de Jericó, cuando ya todo su ejército se había dispersado lejos de él. ⁹ Capturaron al rey y lo llevaron ante el rey de Babilonia, en Ribla, en la tierra de Hamat, donde dictó sentencia contra él. ¹⁰ El rey de Babilonia mandó degollar a los hijos de Sedequías delante de sus propios ojos, y también mandó matar en Ribla a todos los jefes de Judá. ¹¹ Después le sacó los ojos a Sedequías, lo ató con cadenas de bronce y lo llevó a Babilonia, donde lo mantuvo en prisión hasta el día de su muerte.
+
+## El incendio del templo y el saqueo de sus tesoros
+¹² El día diez del mes quinto del año diecinueve del reinado de Nabucodonosor, rey de Babilonia, entró en Jerusalén Nabuzaradán, jefe de la guardia y oficial del rey de Babilonia. ¹³ Prendió fuego al templo de Jehová, al palacio real y a todas las casas de Jerusalén; incendió todo edificio importante. ¹⁴ Todo el ejército de los caldeos que venía con el jefe de la guardia derribó por completo las murallas que rodeaban a Jerusalén. ¹⁵ Luego Nabuzaradán, jefe de la guardia, se llevó desterrados a parte de los más pobres del pueblo, al resto de la gente que había quedado en la ciudad, a los desertores que se habían pasado al rey de Babilonia y al resto de los artesanos. ¹⁶ Sin embargo, Nabuzaradán dejó a algunos de los más pobres del país como viñadores y labradores.
+
+¹⁷ Los caldeos rompieron en pedazos las columnas de bronce que estaban en el templo de Jehová, las bases rodantes y el mar de bronce que estaba en el templo de Jehová, y se llevaron todo ese bronce a Babilonia. ¹⁸ También se llevaron las ollas, las palas, las despabiladeras, los tazones, las cucharas y todos los utensilios de bronce que se usaban en el servicio del templo. ¹⁹ El jefe de la guardia se llevó además las copas, los incensarios, los tazones, las ollas, los candelabros, las cucharas y las tazas para las ofrendas líquidas, tanto lo que era de oro puro como lo que era de plata pura.
+
+²⁰ En cuanto a las dos columnas, el gran mar de bronce, los doce toros de bronce que estaban debajo de las bases que el rey Salomón había hecho para el templo de Jehová, el peso del bronce de todos esos objetos era imposible de calcular. ²¹ Respecto a las columnas, la altura de cada columna era de unos ocho metros, su circunferencia medía unos cinco metros y medio, y el grosor de su pared era de cuatro dedos, pues era hueca por dentro. ²² Encima tenía un capitel de bronce de más de dos metros de altura, rodeado de una red con granadas todo alrededor, todo de bronce; la segunda columna era igual y también tenía granadas. ²³ Había noventa y seis granadas en los lados; en total, todas las granadas alrededor de la red eran cien.
+
+## Ejecuciones y cifra de los desterrados
+²⁴ El jefe de la guardia tomó también prisioneros a Seraías, el sumo sacerdote, a Sofonías, el segundo sacerdote, y a los tres guardias de la puerta del templo. ²⁵ De la ciudad tomó a un oficial que estaba al mando de los hombres de guerra, a siete consejeros cercanos del rey que fueron hallados en la ciudad, al secretario del jefe del ejército encargado de reclutar a la gente del país, y a sesenta hombres del pueblo que se encontraban en la ciudad. ²⁶ Nabuzaradán, jefe de la guardia, los tomó y los llevó ante el rey de Babilonia, en Ribla. ²⁷ Y el rey de Babilonia los mandó herir y ejecutar en Ribla, en la tierra de Hamat. Así fue llevado Judá al destierro, lejos de su tierra.
+
+²⁸ Este es el número de personas que Nabucodonosor llevó al destierro: en el año séptimo, tres mil veintitrés judíos; ²⁹ en el año dieciocho de Nabucodonosor, llevó desterradas de Jerusalén ochocientas treinta y dos personas; ³⁰ y en el año veintitrés de Nabucodonosor, Nabuzaradán, jefe de la guardia, llevó al destierro a setecientas cuarenta y cinco personas de Judá. En total fueron cuatro mil seiscientas personas.
+
+## Un rayo de esperanza para la casa de David
+³¹ En el año treinta y siete del destierro de Joaquín, rey de Judá, en el mes duodécimo, el día veinticinco del mes, Evil-merodac, rey de Babilonia, en el año en que comenzó a reinar, le concedió el indulto a Joaquín, rey de Judá, y lo sacó de la cárcel. ³² Le habló con amabilidad y le dio un asiento de honor por encima de los tronos de los demás reyes que estaban con él en Babilonia. ³³ Joaquín se quitó su ropa de prisionero y comió siempre a la mesa del rey todos los días de su vida. ³⁴ Y el rey de Babilonia le dio una pensión diaria continua para su sustento, todos los días, hasta el día de su muerte.
+
+---
+
+## Para tu vida hoy (Aplicación diaria)
+* **¿Dónde vemos a Jesús aquí?** El libro de Jeremías no termina en cenizas, sino en la mesa del rey (vv. 31–34). Joaquín, el heredero del trono de David, llevaba treinta y siete años en prisión, pero por pura gracia fue liberado, vestido con ropa nueva y sentado en un lugar de honor. Esa escena anticipa lo que **Jesús** —el verdadero Hijo de David— hace por nosotros: nos saca de la cárcel del pecado, nos quita los harapos de culpa y nos sienta a su mesa como hijos del Rey.
+* **La palabra de Dios siempre se cumple:** Durante cuarenta años muchos se rieron de Jeremías pensando que Jerusalén y su templo eran intocables. Este capítulo final demuestra que Dios no miente ni exagera: tanto sus advertencias como sus promesas se cumplen con exactitud.
+* **Nunca es el final cuando Dios sigue escribiendo la historia:** Aun en tierra extranjera y después de décadas de oscuridad, un pequeño gesto de gracia mantuvo viva la línea real de David hasta que nació Cristo.
+
+**Oración breve:** Señor Jesús, gracias porque eres fiel a cada palabra que prometes. Así como Joaquín fue sacado de la prisión para sentarse en la mesa del rey, hoy recibo tu gracia que me libera, me viste de tu justicia y me da un lugar contigo para siempre. Amén.
+
+---
+
+## Notas del texto original
+* **v. 12 — «Año diecinueve de Nabucodonosor»:** Año 586 a. C., fecha histórica de la destrucción de Jerusalén y del Primer Templo construido por Salomón.
+* **v. 21 — «Unos ocho metros... cinco metros y medio»:** En el hebreo original dice «dieciocho codos» de altura y «doce codos» de circunferencia (un codo equivalía aproximadamente a 45 centímetros).
+* **v. 28–30 — «Cuatro mil seiscientas personas»:** Estas cifras probablemente registran solo a los varones adultos o jefes de familia deportados en esas tres campañas específicas (sin contar mujeres y niños, ni la gran deportación del 597 a. C. mencionada en 2 R 24:14).
+* **v. 31 — «Evil-merodac»:** Nombre hebraizado de *Amel-Marduk*, hijo y sucesor de Nabucodonosor II, quien reinó entre el 562 y el 560 a. C. El episodio ocurrió en el año 561 a. C., treinta y siete años después del primer destierro de Joaquín.
+* **v. 33 — «Se quitó su ropa de prisionero»:** En el mundo antiguo, cambiar las vestiduras de cárcel por ropa de corte simbolizaba la restauración completa de la dignidad y el favor real.

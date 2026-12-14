@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué renovó Dios en este capítulo?",
+      "opciones": [
+        "El arca de Noé",
+        "Las tablas del pacto",
+        "El templo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A quién pertenecen los cielos y la tierra según el versículo 14?",
+      "opciones": [
+        "A Israel",
+        "A los reyes",
+        "A Jehová"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quiénes hace justicia Dios según el versículo 18?",
+      "opciones": [
+        "A los ricos",
+        "Al huérfano, a la viuda y al extranjero",
+        "Solo a los sacerdotes"
+      ],
+      "correcta": 1
+    }
+  ]
+}

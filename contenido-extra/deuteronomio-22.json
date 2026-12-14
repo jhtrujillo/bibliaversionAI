@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Qué debías hacer si veías perdido el buey de tu hermano?",
+      "opciones": [
+        "Devolvérselo",
+        "Quedártelo",
+        "Ignorarlo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué debía tener la azotea de una casa nueva?",
+      "opciones": [
+        "Una torre",
+        "Un altar",
+        "Un muro de protección"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué temas trata la última parte del capítulo?",
+      "opciones": [
+        "Las fiestas",
+        "La guerra",
+        "El matrimonio y la integridad sexual"
+      ],
+      "correcta": 2
+    }
+  ]
+}

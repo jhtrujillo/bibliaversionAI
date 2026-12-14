@@ -1,0 +1,32 @@
+{
+  "clave": 31,
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata este capítulo?",
+      "opciones": [
+        "La construcción del arca",
+        "Leyes de herencia",
+        "Impurezas por flujos del cuerpo"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué hacía la persona al quedar sana para purificarse?",
+      "opciones": [
+        "Ayunaba cuarenta días",
+        "Ofrecía oro",
+        "Contaba siete días, lavaba su ropa y se bañaba"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Para qué servían estas leyes según el versículo 31?",
+      "opciones": [
+        "Para cobrar impuestos",
+        "Para ganar batallas",
+        "Para no contaminar el tabernáculo de Dios"
+      ],
+      "correcta": 2
+    }
+  ]
+}

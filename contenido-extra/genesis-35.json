@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿A qué lugar le pidió Dios a Jacob que subiera?",
+      "opciones": [
+        "A Egipto",
+        "A Betel",
+        "A Jarán"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le pidió Jacob a su familia antes de ir a Betel?",
+      "opciones": [
+        "Que se deshicieran de los dioses extranjeros",
+        "Que ayunaran cuarenta días",
+        "Que vendieran el ganado"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Dónde fue sepultada Raquel?",
+      "opciones": [
+        "En Siquem",
+        "En el camino a Efrata, es decir, Belén",
+        "En la cueva de Macpela"
+      ],
+      "correcta": 1
+    }
+  ]
+}

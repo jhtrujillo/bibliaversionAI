@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Quién era Agar?",
+      "opciones": [
+        "La esposa de Lot",
+        "La hermana de Abram",
+        "La sierva egipcia de Sarai"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde encontró el ángel de Jehová a Agar?",
+      "opciones": [
+        "En la casa de Abram",
+        "Junto a un manantial en el desierto",
+        "En el templo"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo llamó Agar a Jehová?",
+      "opciones": [
+        "El Dios de los ejércitos",
+        "El Dios que me ve",
+        "El Dios Altísimo"
+      ],
+      "correcta": 1
+    }
+  ]
+}

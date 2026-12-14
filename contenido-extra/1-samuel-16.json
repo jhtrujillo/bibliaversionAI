@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿A dónde envió Dios a Samuel para ungir un rey?",
+      "opciones": [
+        "A Jerusalén",
+        "A Belén",
+        "A Gilgal"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿En qué se fija Jehová según el versículo 7?",
+      "opciones": [
+        "En el corazón",
+        "En la estatura",
+        "En la apariencia"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hacía David para Saúl?",
+      "opciones": [
+        "Le cocinaba",
+        "Le cuidaba los caballos",
+        "Tocaba el arpa"
+      ],
+      "correcta": 2
+    }
+  ]
+}

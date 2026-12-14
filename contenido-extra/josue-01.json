@@ -1,0 +1,32 @@
+{
+  "clave": 9,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le promete Dios a Josué en el versículo 5?",
+      "opciones": [
+        "Hacerlo rico",
+        "Estar con él como estuvo con Moisés",
+        "Darle un trono"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué debía hacer Josué con el libro de la ley?",
+      "opciones": [
+        "Entregarlo a los sacerdotes",
+        "Guardarlo en el arca sin leerlo",
+        "Meditar en él de día y de noche"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué frase repite Dios para animar a Josué?",
+      "opciones": [
+        "«Ten cuidado»",
+        "«Descansa»",
+        "«¡Sé fuerte y valiente!»"
+      ],
+      "correcta": 2
+    }
+  ]
+}

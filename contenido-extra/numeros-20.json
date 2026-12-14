@@ -1,0 +1,32 @@
+{
+  "clave": 8,
+  "quiz": [
+    {
+      "pregunta": "¿Quién murió en Cades al inicio del capítulo?",
+      "opciones": [
+        "Moisés",
+        "Aarón",
+        "María"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué le dijo Dios a Moisés que hiciera con la roca?",
+      "opciones": [
+        "Golpearla",
+        "Romperla",
+        "Hablarle"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde murió Aarón?",
+      "opciones": [
+        "En el monte Hor",
+        "En el Sinaí",
+        "En Egipto"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Por qué escogió Dios a Israel?",
+      "opciones": [
+        "Por ser el pueblo más grande",
+        "Por puro amor",
+        "Por ser el más fuerte"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo dice el versículo 6 que es Israel?",
+      "opciones": [
+        "Un pueblo olvidado",
+        "Un pueblo santo, propiedad exclusiva de Dios",
+        "Un pueblo como los demás"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo daría Dios la victoria sobre las naciones?",
+      "opciones": [
+        "Nunca",
+        "De un solo golpe",
+        "Poco a poco"
+      ],
+      "correcta": 2
+    }
+  ]
+}

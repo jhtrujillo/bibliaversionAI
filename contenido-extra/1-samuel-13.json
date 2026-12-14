@@ -1,0 +1,32 @@
+{
+  "clave": 14,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hizo Saúl mientras esperaba a Samuel?",
+      "opciones": [
+        "Huyó",
+        "Ofreció el sacrificio él mismo",
+        "Oró en silencio"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Por qué se impacientó Saúl?",
+      "opciones": [
+        "Tenía hambre",
+        "Ganó la batalla",
+        "El pueblo se dispersaba y Samuel no llegaba"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué buscó Jehová según el versículo 14?",
+      "opciones": [
+        "Un ejército más grande",
+        "Un nuevo templo",
+        "Un hombre conforme a su corazón"
+      ],
+      "correcta": 2
+    }
+  ]
+}

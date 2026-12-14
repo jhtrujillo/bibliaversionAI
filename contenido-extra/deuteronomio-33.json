@@ -1,0 +1,32 @@
+{
+  "clave": 27,
+  "quiz": [
+    {
+      "pregunta": "¿Qué hace Moisés en este capítulo?",
+      "opciones": [
+        "Bendice a las tribus",
+        "Pelea contra Moab",
+        "Hace un censo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué pide Moisés para Judá?",
+      "opciones": [
+        "Que Dios sea su ayuda contra sus enemigos",
+        "Riqueza",
+        "Un rey"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué recibe Leví en su bendición?",
+      "opciones": [
+        "Una gran ciudad",
+        "El Tumim y el Urim",
+        "Mucho ganado"
+      ],
+      "correcta": 1
+    }
+  ]
+}

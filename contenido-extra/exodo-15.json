@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Qué cantaron Moisés e Israel después de cruzar el mar?",
+      "opciones": [
+        "Un cántico de victoria a Jehová",
+        "Un lamento",
+        "Una canción egipcia"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Quién dirigió un cántico con panderos?",
+      "opciones": [
+        "Sara",
+        "Miriam",
+        "Débora"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasó con las aguas amargas de Mara?",
+      "opciones": [
+        "Se convirtieron en sangre",
+        "Se secaron",
+        "Se volvieron dulces"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 2,
+  "quiz": [
+    {
+      "pregunta": "¿Qué aceite debían traer para las lámparas?",
+      "opciones": [
+        "Aceite de palma",
+        "Aceite puro de olivas machacadas",
+        "Grasa animal"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué panes se mencionan en este capítulo?",
+      "opciones": [
+        "Panes de cebada",
+        "Panes con miel",
+        "Los panes de la presencia"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué ley de justicia se repite en el versículo 20?",
+      "opciones": [
+        "Ojo por ojo, diente por diente",
+        "El doble de castigo",
+        "Perdón sin condiciones"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 25,
+  "quiz": [
+    {
+      "pregunta": "¿Qué habían jurado los hombres de Israel en Mizpa?",
+      "opciones": [
+        "Volver a Egipto",
+        "Hacer un rey",
+        "No dar sus hijas a los benjaminitas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Por qué lamentaba Israel?",
+      "opciones": [
+        "Por la muerte de Josué",
+        "Por una sequía",
+        "Porque una tribu estaba a punto de desaparecer"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Con qué frase termina el libro de Jueces?",
+      "opciones": [
+        "«Y vivieron felices»",
+        "«Cada uno hacía lo que bien le parecía»",
+        "«Jehová es rey»"
+      ],
+      "correcta": 1
+    }
+  ]
+}

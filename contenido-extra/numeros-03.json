@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿A quiénes tomó Dios en lugar de los primogénitos de Israel?",
+      "opciones": [
+        "A los levitas",
+        "A los ancianos",
+        "A los soldados"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué todo primogénito era de Dios según el versículo 13?",
+      "opciones": [
+        "Porque eran los más fuertes",
+        "Porque los consagró cuando hirió a los primogénitos de Egipto",
+        "Porque lo decidió Moisés"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué tenían a su cargo los coatitas?",
+      "opciones": [
+        "El arca, la mesa, el candelabro y los altares",
+        "Las armas",
+        "Las ovejas"
+      ],
+      "correcta": 0
+    }
+  ]
+}

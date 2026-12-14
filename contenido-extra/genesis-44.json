@@ -1,0 +1,32 @@
+{
+  "clave": 33,
+  "quiz": [
+    {
+      "pregunta": "¿Qué objeto mandó esconder José en el costal de Benjamín?",
+      "opciones": [
+        "Un anillo",
+        "Una espada",
+        "Una copa"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quién se ofreció a quedarse como esclavo en lugar de Benjamín?",
+      "opciones": [
+        "Judá",
+        "Simeón",
+        "Rubén"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué hicieron los hermanos al entrar en casa de José?",
+      "opciones": [
+        "Se postraron rostro en tierra",
+        "Huyeron",
+        "Le reclamaron"
+      ],
+      "correcta": 0
+    }
+  ]
+}

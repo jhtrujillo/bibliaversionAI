@@ -1,0 +1,32 @@
+{
+  "clave": 23,
+  "quiz": [
+    {
+      "pregunta": "¿Qué tribus pidieron quedarse al este del Jordán?",
+      "opciones": [
+        "Dan y Aser",
+        "Judá y Benjamín",
+        "Rubén y Gad"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué temía Moisés de su pedido?",
+      "opciones": [
+        "Que desanimaran al pueblo",
+        "Que se fueran a Egipto",
+        "Que se hicieran ricos"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A qué se comprometieron estas tribus?",
+      "opciones": [
+        "A pagar impuestos",
+        "A no cruzar nunca",
+        "A pelear junto a sus hermanos"
+      ],
+      "correcta": 2
+    }
+  ]
+}

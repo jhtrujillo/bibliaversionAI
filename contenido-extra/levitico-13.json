@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Quién examinaba las enfermedades de la piel?",
+      "opciones": [
+        "El sacerdote",
+        "El rey",
+        "Un médico egipcio"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué se revisaba también al final del capítulo además de la piel?",
+      "opciones": [
+        "Las casas de piedra",
+        "Moho en la ropa y el cuero",
+        "Los animales"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasaba con el enfermo de una enfermedad infecciosa?",
+      "opciones": [
+        "Era expulsado del pueblo para siempre",
+        "Era castigado",
+        "Era aislado"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 13,
+  "quiz": [
+    {
+      "pregunta": "¿Cuál fue la señal del pacto de Dios con la tierra?",
+      "opciones": [
+        "El arco en las nubes",
+        "Una estrella",
+        "Una paloma"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué la vida humana es tan valiosa, según el versículo 6?",
+      "opciones": [
+        "Porque Dios hizo al ser humano a su imagen",
+        "Porque los humanos son fuertes",
+        "Porque viven mucho tiempo"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo se llamaban los tres hijos de Noé?",
+      "opciones": [
+        "Sem, Cam y Jafet",
+        "Caín, Abel y Set",
+        "Abraham, Isaac y Jacob"
+      ],
+      "correcta": 0
+    }
+  ]
+}

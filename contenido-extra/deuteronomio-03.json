@@ -1,0 +1,32 @@
+{
+  "clave": 28,
+  "quiz": [
+    {
+      "pregunta": "¿Qué rey de Basán fue derrotado?",
+      "opciones": [
+        "Sehón",
+        "Og",
+        "Faraón"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le negó Dios a Moisés?",
+      "opciones": [
+        "Entrar a la tierra prometida",
+        "Hablar al pueblo",
+        "Ver la tierra de lejos"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué debía hacer Moisés con Josué?",
+      "opciones": [
+        "Animarlo y fortalecerlo",
+        "Castigarlo",
+        "Enviarlo a Egipto"
+      ],
+      "correcta": 0
+    }
+  ]
+}

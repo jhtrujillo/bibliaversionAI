@@ -1,0 +1,32 @@
+{
+  "clave": 7,
+  "quiz": [
+    {
+      "pregunta": "¿Qué renovó Dios en este capítulo?",
+      "opciones": [
+        "Su promesa de redención",
+        "La construcción del arca",
+        "El nombre de Egipto"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué los israelitas no hicieron caso a Moisés?",
+      "opciones": [
+        "Porque no lo conocían",
+        "Por el desánimo y la cruel esclavitud",
+        "Porque estaban de fiesta"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué expresó de nuevo Moisés al final del capítulo?",
+      "opciones": [
+        "Su inseguridad",
+        "Su enojo",
+        "Su alegría"
+      ],
+      "correcta": 0
+    }
+  ]
+}

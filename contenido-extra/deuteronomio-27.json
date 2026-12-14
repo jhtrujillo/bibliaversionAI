@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿En qué monte construirían el altar de piedras?",
+      "opciones": [
+        "El monte Ebal",
+        "El monte Sinaí",
+        "El monte Hor"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué no debían usar en las piedras del altar?",
+      "opciones": [
+        "Herramientas de hierro",
+        "Agua",
+        "Fuego"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué respondía el pueblo a cada maldición?",
+      "opciones": [
+        "Nada",
+        "«¡Amén!»",
+        "«¡No!»"
+      ],
+      "correcta": 1
+    }
+  ]
+}

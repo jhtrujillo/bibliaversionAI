@@ -1,0 +1,32 @@
+{
+  "clave": 18,
+  "quiz": [
+    {
+      "pregunta": "¿Qué fiesta celebró Israel en el desierto del Sinaí?",
+      "opciones": [
+        "Las Trompetas",
+        "La Pascua",
+        "Los Tabernáculos"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué solución dio Dios a quienes estaban impuros en la Pascua?",
+      "opciones": [
+        "Celebrarla solos en el desierto",
+        "No celebrarla nunca",
+        "Celebrarla un mes después"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué indicaba cuándo partir o acampar?",
+      "opciones": [
+        "Moisés al azar",
+        "Las estrellas",
+        "La nube sobre el tabernáculo"
+      ],
+      "correcta": 2
+    }
+  ]
+}

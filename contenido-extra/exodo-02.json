@@ -1,0 +1,32 @@
+{
+  "clave": 24,
+  "quiz": [
+    {
+      "pregunta": "¿De qué tribu eran los padres de Moisés?",
+      "opciones": [
+        "De Benjamín",
+        "De Judá",
+        "De Leví"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A dónde huyó Moisés?",
+      "opciones": [
+        "A Babilonia",
+        "A Canaán",
+        "A Madián"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿De qué se acordó Dios al escuchar los gemidos de Israel?",
+      "opciones": [
+        "De su pacto con Abraham, Isaac y Jacob",
+        "De José",
+        "De las pirámides"
+      ],
+      "correcta": 0
+    }
+  ]
+}

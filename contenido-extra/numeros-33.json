@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué registró Moisés en este capítulo?",
+      "opciones": [
+        "Los nombres de los reyes",
+        "Las leyes del sábado",
+        "Las etapas del viaje desde Egipto"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿En qué monte murió Aarón?",
+      "opciones": [
+        "El monte Nebo",
+        "El monte Hor",
+        "El monte Sinaí"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pasaría si no expulsaban a los habitantes de la tierra?",
+      "opciones": [
+        "Serían sus amigos",
+        "Nada",
+        "Serían como espinas en sus ojos"
+      ],
+      "correcta": 2
+    }
+  ]
+}

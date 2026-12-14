@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿Qué tribu buscaba territorio en este capítulo?",
+      "opciones": [
+        "Judá",
+        "Benjamín",
+        "Dan"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué robaron los danitas a Micaías?",
+      "opciones": [
+        "Su ganado",
+        "Su oro",
+        "Sus ídolos y su sacerdote"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué ciudad conquistaron los danitas?",
+      "opciones": [
+        "Gaza",
+        "Jericó",
+        "Lais"
+      ],
+      "correcta": 2
+    }
+  ]
+}

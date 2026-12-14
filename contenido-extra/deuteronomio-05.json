@@ -1,0 +1,32 @@
+{
+  "clave": 6,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde se hizo el pacto que recuerda este capítulo?",
+      "opciones": [
+        "En Moab",
+        "En Horeb",
+        "En Egipto"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué recuerda el mandamiento del día de descanso en este capítulo?",
+      "opciones": [
+        "Que era día de fiesta",
+        "Que Israel fue esclavo en Egipto",
+        "Que Dios creó en seis días"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué pidió el pueblo después de oír la voz de Dios?",
+      "opciones": [
+        "Ver a Dios",
+        "Volver a Egipto",
+        "Que Moisés fuera su mediador"
+      ],
+      "correcta": 2
+    }
+  ]
+}

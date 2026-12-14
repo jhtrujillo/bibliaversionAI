@@ -1,0 +1,32 @@
+{
+  "clave": 9,
+  "quiz": [
+    {
+      "pregunta": "¿Quién se ofreció como garantía por Benjamín?",
+      "opciones": [
+        "Rubén",
+        "Judá",
+        "Leví"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿A quién llevaron los hermanos en el segundo viaje a Egipto?",
+      "opciones": [
+        "A Benjamín",
+        "A Jacob",
+        "A Dina"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué les dijo el administrador de José sobre el dinero?",
+      "opciones": [
+        "Que eran ladrones",
+        "Que debían pagarlo doble",
+        "Que su Dios les había puesto ese tesoro en los costales"
+      ],
+      "correcta": 2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "quiz": [
+    {
+      "pregunta": "¿De qué trata este capítulo?",
+      "opciones": [
+        "Las ciudades de refugio",
+        "Los reyes",
+        "Las fiestas"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Ante quiénes exponía su caso quien huía?",
+      "opciones": [
+        "Ante el rey",
+        "Ante el ejército",
+        "Ante los ancianos de la ciudad"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Para quiénes eran estas ciudades?",
+      "opciones": [
+        "Para los ladrones",
+        "Para israelitas y extranjeros que mataron por accidente",
+        "Solo para sacerdotes"
+      ],
+      "correcta": 1
+    }
+  ]
+}

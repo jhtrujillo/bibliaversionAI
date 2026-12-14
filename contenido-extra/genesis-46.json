@@ -1,0 +1,32 @@
+{
+  "clave": 3,
+  "quiz": [
+    {
+      "pregunta": "¿Dónde ofreció Israel sacrificios camino a Egipto?",
+      "opciones": [
+        "En Betel",
+        "En Beerseba",
+        "En Hebrón"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Qué le prometió Dios a Jacob sobre Egipto?",
+      "opciones": [
+        "Que nunca debía ir",
+        "Que sería rey de Egipto",
+        "Que allí haría de él una gran nación"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿A quién envió Jacob delante para que le indicara el camino a Gosén?",
+      "opciones": [
+        "A Judá",
+        "A Benjamín",
+        "A Rubén"
+      ],
+      "correcta": 0
+    }
+  ]
+}

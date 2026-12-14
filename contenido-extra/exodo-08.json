@@ -1,0 +1,32 @@
+{
+  "clave": 19,
+  "quiz": [
+    {
+      "pregunta": "¿Cuál fue la segunda plaga?",
+      "opciones": [
+        "Las ranas",
+        "Las langostas",
+        "Las tinieblas"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué dijeron los magos al ver la plaga de los mosquitos?",
+      "opciones": [
+        "«¡Esto es el dedo de Dios!»",
+        "«Es un truco»",
+        "«Podemos hacerlo igual»"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Qué tierra protegió Dios de las moscas?",
+      "opciones": [
+        "Gosén",
+        "Madián",
+        "Canaán"
+      ],
+      "correcta": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "clave": 20,
+  "quiz": [
+    {
+      "pregunta": "¿Qué decidieron hacer los filisteos con el arca?",
+      "opciones": [
+        "Esconderla",
+        "Quemarla",
+        "Devolverla a Israel"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué animales llevaron el arca?",
+      "opciones": [
+        "Dos vacas",
+        "Dos caballos",
+        "Dos camellos"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿A qué lugar llegó el arca?",
+      "opciones": [
+        "Egipto",
+        "Jerusalén",
+        "Bet-semes"
+      ],
+      "correcta": 2
+    }
+  ]
+}

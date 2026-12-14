@@ -1,0 +1,32 @@
+{
+  "clave": 21,
+  "quiz": [
+    {
+      "pregunta": "¿Cuántos bueyes debía pagar quien robara y vendiera un buey?",
+      "opciones": [
+        "Cinco",
+        "Dos",
+        "Diez"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Por qué no debían maltratar al extranjero?",
+      "opciones": [
+        "Porque ellos fueron extranjeros en Egipto",
+        "Porque eran pocos",
+        "Porque eran ricos"
+      ],
+      "correcta": 0
+    },
+    {
+      "pregunta": "¿Cómo se describe Dios cuando el pobre clama a él?",
+      "opciones": [
+        "Como enojado",
+        "Como lejano",
+        "Como compasivo"
+      ],
+      "correcta": 2
+    }
+  ]
+}

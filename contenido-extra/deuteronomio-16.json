@@ -1,0 +1,32 @@
+{
+  "clave": 11,
+  "quiz": [
+    {
+      "pregunta": "¿Qué tres fiestas menciona este capítulo?",
+      "opciones": [
+        "Purim, Luces y Año Nuevo",
+        "Ninguna",
+        "Pascua, Semanas y Enramadas"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quiénes debían alegrarse en las fiestas?",
+      "opciones": [
+        "Solo los sacerdotes",
+        "Todos: familia, siervos, levitas, extranjeros, huérfanos y viudas",
+        "Solo los hombres"
+      ],
+      "correcta": 1
+    },
+    {
+      "pregunta": "¿Cómo debían juzgar los jueces?",
+      "opciones": [
+        "Según la tribu",
+        "Con justicia verdadera",
+        "Según los regalos"
+      ],
+      "correcta": 1
+    }
+  ]
+}

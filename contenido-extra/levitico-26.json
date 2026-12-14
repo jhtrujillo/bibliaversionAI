@@ -1,0 +1,32 @@
+{
+  "clave": 12,
+  "quiz": [
+    {
+      "pregunta": "¿Qué prometió Dios por la obediencia según el versículo 11?",
+      "opciones": [
+        "Darles un rey",
+        "Hacerlos ricos sin trabajar",
+        "Poner su morada en medio de ellos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué prohíbe el comienzo del capítulo?",
+      "opciones": [
+        "Construir casas",
+        "Hacer fiestas",
+        "Hacerse ídolos"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Qué esperanza ofrece el final del capítulo?",
+      "opciones": [
+        "Castigo eterno sin remedio",
+        "Ninguna",
+        "Restauración si confiesan su culpa"
+      ],
+      "correcta": 2
+    }
+  ]
+}

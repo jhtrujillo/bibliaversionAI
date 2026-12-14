@@ -1,0 +1,32 @@
+{
+  "clave": 1,
+  "quiz": [
+    {
+      "pregunta": "¿Qué le dijo Dios a Josué antes de volver a Hai?",
+      "opciones": [
+        "«No vayas»",
+        "«Espera un año»",
+        "«No tengas miedo ni te acobardes»"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Dónde edificó Josué un altar?",
+      "opciones": [
+        "En Jericó",
+        "En el monte Sinaí",
+        "En el monte Ebal"
+      ],
+      "correcta": 2
+    },
+    {
+      "pregunta": "¿Quiénes escucharon la lectura de la ley?",
+      "opciones": [
+        "Solo los soldados",
+        "Solo los sacerdotes",
+        "Toda la asamblea, incluidos mujeres y niños"
+      ],
+      "correcta": 2
+    }
+  ]
+}
