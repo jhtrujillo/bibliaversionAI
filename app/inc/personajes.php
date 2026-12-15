@@ -234,8 +234,13 @@ function personaje_grafo_genealogico(): array {
         $hKey = isset($todos[$hSlug]) ? $hSlug : 'ext:' . $hSlug;
         $nombres[$pKey] = isset($todos[$pSlug]) ? $todos[$pSlug]['nombre'] : $pRaw;
         $nombres[$hKey] = isset($todos[$hSlug]) ? $todos[$hSlug]['nombre'] : $hRaw;
-        $agregar($hijosDe, $pKey, $hRaw, $rel);
-        $agregar($padresDe, $hKey, $pRaw, 'Padre/Madre');
+        if (preg_match('/\b(esposo|esposa)\b/ui', $rel)) {
+            $agregar($parejasDe, $pKey, $hRaw, $rel);
+            $agregar($parejasDe, $hKey, $pRaw, mb_strtolower(trim($rel)) === 'esposa' ? 'Esposo' : 'Esposa');
+        } else {
+            $agregar($hijosDe, $pKey, $hRaw, $rel);
+            $agregar($padresDe, $hKey, $pRaw, 'Padre/Madre');
+        }
     }
 
     foreach ($todos as $id => $pj) {
