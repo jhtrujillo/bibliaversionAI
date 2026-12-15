@@ -1,43 +1,43 @@
 # Eclesiastés 12
 
 ## v. 1
-«Acuérdate de tu Creador en los días de tu juventud». En la Biblia, acordarse de alguien no es solo pensar en él, sino vivir de acuerdo con esa relación. El Maestro te invita a no esperar a ser mayor para buscar a Dios. El Nuevo Testamento nos dice que todo fue creado por medio de Jesús (Colosenses 1:16): **acordarte de tu Creador es acercarte a él**.
+El Maestro llama a los jóvenes a recordar a su Creador —en hebreo *boréja*, un plural de majestad que resalta su grandeza— antes de que lleguen los «días malos» de la vejez. Acordarse de Dios no es solo pensarlo, sino rendirle la vida desde temprano, algo que se cumple plenamente al seguir a **Jesús**, nuestro Creador y Salvador. No esperes a tener problemas o envejecer para tomarte en serio tu relación con Cristo; dale hoy tus mejores años.
 
 ## v. 2
-Antes de que se oscurezcan el sol, la luna y las estrellas, y vuelvan las nubes después de la lluvia. Es una imagen de la vejez y de los días difíciles: momentos en que todo parece más gris y las tristezas regresan una y otra vez.
+Con lenguaje poético, el Maestro describe el inicio de la vejez como un cielo que se oscurece y tormentas que regresan una tras otra sin dar tregua. Frente a ese declive inevitable del mundo caído, **Jesús** promete ser la luz eterna que nunca se apaga para quienes confían en Él. Aprovecha la claridad y energía de tu juventud para fortalecer tu fe antes de que lleguen las tormentas de la vida.
 
 ## v. 3
-Aquí empieza una descripción poética del cuerpo envejeciendo, como una casa que se deteriora. Muchos lo entienden así: los guardianes que tiemblan son las manos y los brazos; los hombres fuertes que se encorvan, las piernas; las molineras que dejan de moler porque son pocas, los dientes; y las que miran por las ventanas, los ojos que pierden la vista.
+El Maestro inicia una famosa alegoría hebrea de la casa para describir el cuerpo que envejece: tiemblan los brazos («guardianes»), se encorvan las piernas («hombres fuertes»), faltan los dientes («molineras») y se nubla la vista («ventanas»). Nuestra fragilidad física nos recuerda que necesitamos a **Jesús**, quien asumió un cuerpo humano, venció la muerte y nos dará un cuerpo nuevo en la resurrección. Cuida tu salud con gratitud, sabiendo que tu valor eterno no está en tu apariencia física sino en Cristo.
 
 ## v. 4
-Las puertas a la calle que se cierran y el ruido del molino que se apaga pueden referirse a los oídos que oyen menos. Se despierta con el canto del pájaro, porque el sueño de los ancianos es ligero, y las «hijas del canto» quedan en silencio: la voz y el oído para la música se debilitan.
+Continúa la imagen de la casa que se apaga: disminuye la audición («puertas cerradas»), el sueño se vuelve ligero al alba y la voz pierde fuerza («hijas del canto»). Incluso cuando nuestras capacidades humanas se debilitan, **Jesús**, el Hijo de Dios, escucha el susurro más débil de quien clama a Él para salvación. Aprende a valorar y cuidar a los adultos mayores de tu familia o iglesia, tratándolos con el amor de Cristo.
 
 ## v. 5
-Miedo a las alturas y a los peligros del camino, como le pasa a quien ya no tiene fuerzas. El almendro florece con flores blancas: una imagen del pelo blanco. La langosta se vuelve pesada, el andar se hace lento, y el deseo se apaga. Al final, el ser humano va hacia su «morada eterna», y otros lloran su partida.
+El poema cierra mostrando el miedo a tropezar, el cabello blanco como un almendro en flor, la pérdida de agilidad y el cortejo fúnebre rumbo a la tumba («morada eterna»). La muerte parece tener la última palabra, pero **Jesús** derrotó la tumba al resucitar y abrió para nosotros la entrada al hogar eterno con Dios. Vive hoy sin miedo al futuro, seguro de que en Cristo tu destino final es la vida eterna.
 
 ## v. 6
-El cordón de plata, el tazón de oro, el cántaro y la polea del pozo: cosas valiosas que se rompen. Son imágenes de la vida que termina, a veces de forma repentina. La vida es preciosa y frágil a la vez.
+El Maestro usa cuatro objetos valiosos del hogar antiguo —un cordón de plata, una lámpara de oro, un cántaro y una polea— que se rompen de golpe para ilustrar lo frágil que es la vida física. Así como nadie puede reparar por sí solo esa ruptura final, solo **Jesús**, el Autor de la vida, tiene el poder para rescatarnos de la muerte y darnos vida nueva. Recuerda cada día que tu tiempo es limitado e inviértelo en lo que tiene valor eterno.
 
 ## v. 7
-El polvo vuelve a la tierra, como al principio (Génesis 3:19), y el espíritu regresa a Dios, que lo dio. La muerte no es desaparecer: volvemos a quien nos dio la vida. Jesús, en la cruz, dijo: «Padre, en tus manos encomiendo mi espíritu» (Lucas 23:46).
+Al morir, el cuerpo vuelve al polvo —como en la creación de Génesis— y el espíritu (*rúaj*) regresa a Dios, quien lo dio. Este regreso recuerda que nuestra existencia depende totalmente del Creador, y en **Jesús** el Salvador ese encuentro con Dios deja de ser aterrador para convertirse en un abrazo de bienvenida. Vive con la certeza de que fuiste creado por Dios y para Él.
 
 ## v. 8
-El libro termina como empezó: «¡Todo es puro humo!» (Eclesiastés 1:2). Después de todo el recorrido, la conclusión «bajo el sol» no cambia. Pero el Maestro está a punto de mostrar lo único que no es humo.
+El Maestro repite su lema inicial: *hébel havalim* («¡Todo es puro humo!»), cerrando su recorrido por la vida humana bajo el sol. Todo lo que el mundo ofrece se desvanece, dejando el corazón sediento hasta que encuentra a **Jesús**, quien es el único fundamento firme que jamás pasa. No pongas tu identidad en likes, logros o cosas pasajeras; ancla tu vida en Cristo.
 
 ## v. 9
-El Maestro no solo fue sabio: también enseñó al pueblo y organizó con cuidado muchos proverbios. La sabiduría verdadera se comparte.
+Aquí habla un narrador final presentando al Maestro como un sabio que no guardó su conocimiento para sí, sino que investigó y ordenó proverbios para enseñar al pueblo. Esa vocación de maestro apunta a **Jesús**, la sabiduría de Dios hecha carne, quien enseñó con autoridad y amor para guiar a su pueblo hacia la verdad. Cultiva el hábito de aprender de la Palabra de Dios y compartirla con otros de forma clara.
 
 ## v. 10
-Buscó palabras agradables y, al mismo tiempo, escribió con exactitud palabras de verdad. Es un buen ejemplo: decir la verdad no está peleado con decirla de forma bella y cuidadosa.
+El Maestro se esforzó por unir belleza literaria y verdad exacta, buscando «palabras agradables» que comunicaran con fidelidad la realidad de Dios. De forma suprema, **Jesús** habló palabras llenas de gracia y verdad que transforman el corazón humano y revelan el camino de salvación. Cuando hables de tu fe con tus amigos, busca ser siempre fiel a la verdad bíblica y amable en tu trato.
 
 ## v. 11
-Las palabras de los sabios son como aguijones, esas varas con punta que se usaban para empujar al ganado: incomodan, pero te mueven en la dirección correcta. Y son como clavos firmes que sostienen. Vienen de «un solo Pastor»: Dios es la fuente de la verdadera sabiduría, y Jesús es el gran Pastor de las ovejas (Hebreos 13:20).
+Las palabras sabias se comparan con aguijones que dirigen al ganado y clavos firmes que aseguran la tienda, y todas provienen de **«un solo Pastor»**, título que en el Antiguo Testamento pertenece a Jehová. En el Nuevo Testamento, **Jesús** se identifica como ese Buen Pastor que da su vida por sus ovejas y nos guía con su voz. Deja que la Escritura te corrija cuando te desvías y te dé estabilidad en medio de las dudas.
 
 ## v. 12
-«De hacer muchos libros no hay fin, y estudiar demasiado cansa el cuerpo». No es una crítica al estudio, sino una advertencia: puedes leer y escuchar sin fin y seguir sin respuestas. Hoy diríamos: miles de videos y podcasts. Lo que necesitas no es más información, sino la verdad de Dios.
+Con tono paternal (*«Hijo mío»*), el sabio advierte que acumular libros y estudios humanos sin fin agota el cuerpo y nunca satisface el alma por completo. Frente a tanta información que abruma hoy, **Jesús** nos invita a descansar en Él y a descubrir que conocerlo a Él es la verdadera sabiduría. Disfruta aprender y estudiar, pero no dejes que las pantallas o teorías humanas desplacen tu tiempo diario con Cristo.
 
 ## v. 13
-Esta es la conclusión de todo el libro: **respeta profundamente a Dios y guarda sus mandamientos, porque eso es el todo del ser humano**. Después de buscar en todo lo que hay bajo el sol, el sentido de la vida está en Dios. Jesús lo dijo con amor: si me aman, obedecerán mis mandamientos (Juan 14:15).
+Tras explorar placeres, trabajo y filosofía, el Maestro resume *ze kol haadam* («el todo del ser humano») en dos pilares: **respetar profundamente a Dios y obedecer sus mandamientos**. Ese propósito completo solo se alcanza en **Jesús**, quien obedeció perfectamente al Padre por nosotros y nos da un corazón nuevo para amar y obedecer a Dios. No compliques tu propósito de vida: ama a Dios con reverencia y síguelo en lo cotidiano.
 
 ## v. 14
-Dios juzgará toda obra, incluso lo oculto, sea bueno o malo. Nada queda fuera de su vista. Pero hay buenas noticias: quien escucha a Jesús y cree en el Padre tiene vida eterna y no será condenado, porque ya pasó de muerte a vida (Juan 5:24).
+El libro termina recordando que Dios traerá a juicio toda obra, incluso lo que nadie ve en secreto, sea bueno o sea malo. Esta verdad seria nos lleva directamente a la cruz de **Jesús**, el Hijo de Dios y Juez justo, quien cargó nuestro castigo para que quienes creen en Él sean perdonados y transformados. Vive con integridad incluso cuando nadie te ve, sabiendo que Cristo conoce tu corazón y recompensa tu fidelidad.

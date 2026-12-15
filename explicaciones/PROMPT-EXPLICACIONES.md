@@ -25,10 +25,10 @@ Reglas del formato (si no se cumplen, el programa no podrá cargarlo):
 6. Si te pido varios capítulos, entrega un bloque de código separado por capítulo.
 
 ## Cómo debe ser cada explicación
-- **Extensión:** 2 a 4 frases (máximo unas 80 palabras). Versículos muy importantes pueden llegar a 5 frases.
-- **Contenido:** qué significa el versículo, su contexto (quién habla, a quién, qué está pasando) y, cuando ayude, un dato histórico, cultural o del idioma original (hebreo, arameo o griego) explicado en simple.
-- **Enfoque en Jesús:** toda la Biblia apunta a Jesús como el Hijo de Dios y el Salvador. Cuando el versículo lo permita de forma natural (promesas, símbolos, profecías, enseñanzas), muestra esa conexión. No la fuerces en cada versículo.
-- **Aplicación:** de vez en cuando (no en todos), una frase breve que conecte con la vida de un joven hoy (identidad, decisiones, amistades, fe, propósito).
+- **Extensión:** 2 a 4 frases (máximo unas 90 palabras). Versículos muy importantes pueden llegar a 5 frases.
+- **1. Contexto histórico:** ubica quién habla, a quién, qué está pasando y el trasfondo histórico, cultural o del idioma original (hebreo, arameo o griego) explicado en simple.
+- **2. Enfoque Cristocéntrico:** muestra cómo cada versículo apunta a **Jesús como el Hijo de Dios y el Salvador** (de forma natural y fiel al texto: por promesa, contraste, símbolo, necesidad humana o cumplimiento en Cristo).
+- **3. Aplicación a la vida diaria:** incluye en cada versículo una frase concreta que conecte el mensaje con la vida diaria de un joven hoy (decisiones, identidad, relaciones, fe, propósito).
 - **Fidelidad:** explica lo que el texto dice, sin inventar detalles que no están en la Biblia. Si algo es incierto o hay varias interpretaciones respetadas, dilo con honestidad ("Algunos entienden que…; otros, que…") sin tomar partido en temas donde las iglesias cristianas difieren.
 - **Originalidad:** escribe con tus propias palabras. No copies ni parafrasees de cerca comentarios bíblicos ni Biblias con derechos de autor.
 

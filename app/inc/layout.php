@@ -22,7 +22,7 @@ function icono(string $n, int $s = 20): string {
 
 function cabecera(string $titulo, array $op = []): void {
     $u = db_ok() ? usuario_actual() : null;
-    $pref = db_ok() ? preferencias_usuario($u) : ['tamano' => 18, 'tema' => 'claro', 'animaciones' => 1];
+    $pref = db_ok() ? preferencias_usuario($u) : ['tamano' => 18, 'tema' => 'sepia', 'animaciones' => 1];
     $activo = $op['activo'] ?? '';
     $clase = $op['clase'] ?? '';
     $desc = $op['descripcion'] ?? 'BibliaversionAI: la Biblia como una sola historia, traducida desde los idiomas originales para jóvenes.';
@@ -41,10 +41,10 @@ function cabecera(string $titulo, array $op = []): void {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?= e(base_url('assets/app.css')) ?>?v=39">
+<link rel="stylesheet" href="<?= e(base_url('assets/app.css')) ?>?v=74">
 </head>
 <body class="<?= e($clase) ?>" data-base="<?= e(rtrim((string)cfg('base'), '/')) ?>" data-sesion="<?= $u ? '1' : '0' ?>"
-  data-tamano="<?= (int)$pref['tamano'] ?>" data-tema="<?= e($pref['tema']) ?>" data-animaciones="<?= (int)$pref['animaciones'] ?>">
+  data-tamano="<?= (int)$pref['tamano'] ?>" data-tema="<?= e($pref['tema']) ?>" data-animaciones="<?= (int)$pref['animaciones'] ?>" data-fondo="neutro" data-ilustraciones="0">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <?php if (empty($op['sin_barra'])): ?>
 <header class="barra">
@@ -88,8 +88,8 @@ function pie(array $op = []): void {
 <?php endif; ?>
 <script>window.BV_PLAN = <?= json_encode(array_map(fn($p) => $p['libro'] . ':' . $p['cap'], plan_lectura()), JSON_UNESCAPED_UNICODE) ?>;
 window.BV_LIBROS = <?= json_encode(array_map(fn($l) => $l['nombre'], catalogo()), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?>;</script>
-<script src="<?= e(base_url('assets/app.js')) ?>?v=39" defer></script>
-<script src="<?= e(base_url('assets/citas.js')) ?>?v=39" defer></script>
+<script src="<?= e(base_url('assets/app.js')) ?>?v=74" defer></script>
+<script src="<?= e(base_url('assets/citas.js')) ?>?v=41" defer></script>
 </body>
 </html><?php
 }

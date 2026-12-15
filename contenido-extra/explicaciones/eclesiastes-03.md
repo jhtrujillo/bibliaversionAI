@@ -1,61 +1,67 @@
 # Eclesiastés 3
 
 ## v. 1
-Este es el inicio de uno de los poemas más conocidos de la Biblia. Todo tiene su momento: la vida no es una sola estación, sino muchas. El poema no dice que tú controles cada tiempo, sino que **cada tiempo tiene su lugar** dentro del plan de Dios.
+El Maestro abre uno de los poemas más célebres de Israel usando dos términos hebreos: *zemán* (plazo fijado) y *et* (ocasión precisa), afirmando que Dios gobierna cada etapa bajo el cielo. Esta soberanía sobre el calendario humano apunta a **Jesús**, quien vino en el tiempo exacto dispuesto por el Padre para salvarnos. Confía en que Dios no llega tarde a tu vida y respeta el ritmo de su plan para ti.
 
 ## v. 2
-Nacer y morir, plantar y arrancar: el poema empieza con los extremos de la vida. Ni el comienzo ni el final están en nuestras manos. Plantar y arrancar recuerda el ritmo del campo, donde cada cosa tiene su temporada.
+El poema inicia contrastando los extremos absolutos de la existencia: nacer y morir, así como plantar y arrancar en la vida agrícola de Israel. Aunque no elegimos cuándo nacer ni podemos evitar la muerte física, **Jesús, el Señor de la vida**, venció la muerte para darnos un nuevo nacimiento espiritual. Vive cada etapa con propósito sabiendo que en Cristo tienes vida más allá de la tumba.
 
 ## v. 3
-Hay tiempo de matar y de sanar, de derribar y de construir. No es una invitación a la violencia, sino una descripción realista del mundo: hay momentos de destrucción y momentos de restauración. Dios puede traer sanidad incluso después de lo que se derrumbó.
+En un mundo caído marcado por conflictos y enfermedades, el sabio menciona que hay momentos de juicio o muerte, pero también de sanidad, demolición y construcción. **Jesús, el Médico divino**, vino a sanar a los quebrantados de corazón y a derribar el poder del pecado para edificar su iglesia. Si hoy te toca soltar o reconstruir algo en tu vida, deja que Cristo sea quien sane y edifique.
 
 ## v. 4
-Hay tiempo de llorar y de reír, de luto y de baile. La fe no te obliga a sonreír siempre: hay temporadas de tristeza que son normales. Jesús mismo lloró ante la tumba de su amigo Lázaro (Juan 11:35), y también celebró en una boda.
+El Maestro valida todas las emociones humanas dentro de los ciclos de la vida, desde el llanto y el luto hasta la risa y el baile festivo de la comunidad judía. **Jesús** mismo lloró ante la tumba de su amigo Lázaro y compartió la alegría de una boda en Caná, santificando nuestras emociones. No reprimas tu dolor ni te avergüences de celebrar; camina con Cristo tanto en las lágrimas como en la alegría.
 
 ## v. 5
-Esparcir y recoger piedras puede referirse a preparar un campo o a construir; abrazar y dejar de abrazar habla de cercanía y distancia en las relaciones. Hay momentos para estar cerca y momentos en que es sano tomar distancia.
+Las costumbres antiguas de esparcir piedras en campos enemigos o recogerlas para construir, junto al contraste entre abrazar y guardar distancia, muestran que la sabiduría sabe discernir cada momento. **Jesús** nos enseña a amar con discernimiento, abrazando al necesitado pero manteniéndonos firmes frente al pecado. Pide sabiduría al Espíritu Santo para saber cuándo acercarte y cuándo poner límites sanos en tus relaciones.
 
 ## v. 6
-Hay tiempo de buscar y de dar algo por perdido, de guardar y de soltar. No todo lo que se pierde se recupera, y no todo lo que guardamos nos conviene. Saber soltar también es sabiduría.
+La vida alterna entre el esfuerzo por buscar o conservar algo y la madurez de soltar lo que ya cumplió su ciclo o se perdió. **Jesús** nos dio el ejemplo supremo al no aferrarse a su gloria sino entregarse por nosotros, prometiendo que quien pierde su vida por Él la hallará. Suelta hoy aquello que te aleja de Dios y busca primero su Reino con todo tu corazón.
 
 ## v. 7
-Rasgar la ropa era una señal de luto en Israel; coser es volver a arreglar. Y hay tiempo de callar y de hablar: el sabio no habla siempre, pero tampoco calla cuando debe decir la verdad.
+En el duelo hebreo, rasgar la ropa expresaba dolor profundo, mientras coserla simbolizaba el regreso a la calma; del mismo modo hay tiempo de guardar silencio y tiempo de hablar. **Jesús** guardó silencio ante sus acusadores para salvarnos y habló con autoridad para darnos verdad y consuelo. Aprende a escuchar con respeto antes de opinar y usa tus palabras para animar a otros.
 
 ## v. 8
-Hay tiempo de amar y de odiar, de guerra y de paz. Odiar aquí se entiende como rechazar el mal; la Biblia también enseña a aborrecer lo malo (Romanos 12:9). El poema termina con la paz, y Jesús es llamado el Príncipe de Paz (Isaías 9:6).
+El poema cierra con los contrastes más intensos de la convivencia humana: amar y rechazar el mal, enfrentar conflictos y disfrutar la paz. **Jesús, el Príncipe de Paz**, nos amó hasta dar su vida en la cruz y reconcilió a los pecadores con Dios, trayendo paz verdadera. Ama a las personas como Cristo te ama, rechaza el pecado con firmeza y busca ser un instrumento de paz hoy.
 
-## vv. 9–10
-Después del poema, la pregunta vuelve: ¿qué ganancia saca el que trabaja? El Maestro reconoce que Dios dio a los seres humanos una tarea pesada: vivir en un mundo de tiempos que no controlan.
+## v. 9
+Tras el poema, el Maestro vuelve a preguntar qué ganancia saca el ser humano de tanto esfuerzo si no controla los tiempos que Dios ha fijado. Esta limitación nos recuerda que la salvación y el sentido último no vienen de nuestro esfuerzo, sino de la gracia de **Jesús**. Trabaja con ánimo hoy, pero descansa sabiendo que tu valor delante de Dios no depende de tus resultados.
+
+## v. 10
+Observando a la humanidad entera, el sabio describe la búsqueda de sentido como una tarea pesada que Dios permite para humillar nuestro orgullo. Esa carga pesada encuentra alivio en **Jesús**, quien prometió descanso a todos los que están cansados y agobiados. Cuando sientas que no entiendes todo lo que pasa en tu vida, entrega tu carga a Cristo.
 
 ## v. 11
-Es uno de los versículos más profundos del libro. Dios hizo todo hermoso en su momento y **puso eternidad en el corazón humano**: por eso nada pasajero nos llena del todo. Aun así, no entendemos todo lo que Dios hace. Jesús responde a ese anhelo: la vida eterna es conocer al Padre y a él (Juan 17:3).
+El Maestro afirma que Dios hace todo hermoso a su tiempo y puso *haolam* («la eternidad») en el corazón humano, aunque nadie alcance a comprender toda su obra. Ese anhelo eterno en nuestro interior solo se satisface en **Jesús, el Hijo de Dios**, quien nos da vida eterna y revela el corazón del Padre. No te conformes con vivir solo para lo inmediato; alimenta tu sed de eternidad buscando a Cristo.
 
-## vv. 12–13
-Lo mejor que podemos hacer es alegrarnos, hacer el bien y disfrutar lo bueno de nuestro trabajo. Y eso también es un regalo de Dios. La fe no es solo esperar el cielo; también es vivir con gratitud el día de hoy.
+## v. 12
+Ante el misterio de los tiempos de Dios, el sabio concluye que lo mejor para la gente es alegrarse y hacer el bien mientras tenga vida. Esta ética práctica florece en **Jesús**, quien anduvo haciendo el bien por toda Galilea y nos llama a servir al prójimo con gozo. Aprovecha tu día haciendo algo bueno por alguien más, sin esperar a entender todo el futuro.
+
+## v. 13
+El autor reafirma que disfrutar con moderación y gratitud la comida, la bebida y el fruto del trabajo es un regalo directo de Dios. **Jesús** nos enseñó a pedir el pan de cada día y a dar gracias al Padre por su provisión cotidiana. Mira tus comidas y oportunidades de hoy como regalos de amor de parte de Cristo.
 
 ## v. 14
-Lo que Dios hace permanece para siempre: no se le puede agregar ni quitar nada. Mientras lo humano es humo, lo de Dios es firme. Esta verdad no nos aplasta: nos lleva a respetarlo y a confiar en él.
+El Maestro destaca que todo lo que Dios hace permanece para siempre sin que nadie pueda añadirle ni quitarle nada, inspirando *yirá* («respeto profundo» o reverencia). La obra perfecta e irrepetible de **Jesús** en la cruz es definitiva: no necesita que le agreguemos méritos humanos para salvarnos. Acércate a Dios con asombro y gratitud por la salvación completa que tienes en Cristo.
 
 ## v. 15
-Lo que existe ya existió antes, y Dios vuelve a traer lo que pasó. La historia parece repetirse, pero no está fuera de control: Dios la sostiene y la guía hacia su propósito.
+Con un giro poético, el sabio señala que Dios trae de vuelta (*nirdaf*) los ciclos de la historia para mantener el orden del universo bajo su control. Nada escapa a las manos de **Jesús**, quien es el mismo ayer, hoy y por los siglos, sosteniendo toda la creación con su palabra. Si tu pasado te pesa o el futuro te asusta, confía en que Cristo gobierna toda tu historia.
 
 ## v. 16
-El Maestro mira los tribunales y ve maldad donde debía haber justicia. Es una experiencia que muchas personas viven hoy: leyes que no se cumplen y culpables que quedan libres. La Biblia no lo esconde.
+Mirando los tribunales y lugares de autoridad en Israel, el Maestro denuncia con dolor que la maldad y la corrupción ocupan muchas veces el lugar donde debería reinar la justicia. **Jesús** mismo sufrió en carne propia la mayor injusticia en un tribunal humano para pagar por nuestros pecados y vencer al mal. No te vuelvas cínico ante la injusticia; ora, actúa con integridad y confía en la justicia de Cristo.
 
 ## v. 17
-Pero el Maestro confía en algo: **Dios juzgará** al justo y al malvado, porque también hay un tiempo para eso. El Nuevo Testamento dice que Dios juzgará al mundo con justicia por medio de Jesús, a quien resucitó (Hechos 17:31).
+Frente a la corrupción terrenal, el sabio se consuela recordando que Dios juzgará tanto al justo como al malvado en el tiempo que Él ha fijado. Esa promesa se cumple en **Jesús**, a quien el Padre entregó todo juicio y quien un día restaurará toda justicia en su regreso. Vive con la conciencia limpia hoy, sabiendo que el Juez justo también es tu Salvador.
 
 ## v. 18
-El Maestro piensa que Dios permite estas cosas para que los seres humanos vean lo frágiles que son. Sin Dios, el ser humano se cree más de lo que es; esta verdad nos baja los humos.
+El Maestro reflexiona que Dios permite estas pruebas para que los seres humanos reconozcan su fragilidad y no se crean superiores o autosuficientes, viéndose mortales como los animales. Solo cuando reconocemos nuestra debilidad acudimos con humildad a **Jesús**, el único que puede rescatarnos de nuestra condición caída. Deja a un lado el orgullo hoy y reconoce cuánto necesitas la gracia diaria de Cristo.
 
 ## v. 19
-Vistos solo bajo el sol, el ser humano y el animal mueren igual y tienen el mismo aliento de vida. El Maestro habla de lo que se ve desde la tierra. La Biblia en su totalidad enseña que el ser humano es distinto porque fue creado a imagen de Dios (Génesis 1:27).
+Desde una perspectiva estrictamente terrenal («bajo el sol»), humanos y animales comparten el mismo *rúaj* («aliento de vida») y mueren físicamente de la misma manera. Sin embargo, el evangelio de **Jesús** rompe esa apariencia al revelar que somos portadores de la imagen de Dios y herederos de la resurrección. Cuida tu vida y tu dignidad, recordando que Cristo murió por ti porque vales infinitamente para Dios.
 
 ## v. 20
-Todos vienen del polvo y vuelven al polvo, como Dios le dijo a Adán (Génesis 3:19). La muerte es igual para todos. Es una verdad dura que nos recuerda que necesitamos a alguien más fuerte que la muerte.
+Aludiendo directamente a Génesis 3:19, el sabio recuerda que todos los cuerpos vienen del polvo y vuelven al polvo en la tumba. **Jesús**, el Verbo hecho carne, compartió nuestra fragilidad mortal y resucitó con un cuerpo glorioso para transformar un día nuestro cuerpo mortal. No vivas obsesionado con tu apariencia física; cuida tu cuerpo, pero invierte más en tu alma eterna.
 
 ## v. 21
-«¿Quién sabe si el espíritu del ser humano sube?». El Maestro no tiene la respuesta completa. Jesús sí: él destruyó la muerte y sacó a la luz la vida y la inmortalidad (2 Timoteo 1:10). Lo que aquí es una pregunta, en Cristo es una esperanza segura.
+El Maestro plantea una pregunta retórica desde la duda humana: sin revelación de lo alto, nadie puede comprobar por sí mismo si el espíritu humano sube ante Dios al morir. Esa incertidumbre del Antiguo Testamento queda respondida plenamente en **Jesús**, quien en la cruz entregó su espíritu al Padre y abrió el camino al cielo para nosotros. Hoy puedes vivir sin miedo a la muerte gracias a la promesa segura de Cristo.
 
 ## v. 22
-Por eso el Maestro concluye que lo mejor es disfrutar de las propias obras, porque nadie sabe lo que vendrá después. Es una invitación a vivir el hoy con gratitud, sin desperdiciarlo en ansiedad por lo que no controlamos.
+El capítulo concluye animando al ser humano a disfrutar con alegría su labor presente, ya que nadie puede volver de la tumba para controlar lo que pasará después. Con **Jesús** como Señor, el presente no es un escape desesperado, sino una oportunidad para disfrutar y servir con paz mientras esperamos su Reino. Disfruta tu trabajo, estudio y familia hoy dando gracias a Dios por este regalo.

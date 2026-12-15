@@ -36,55 +36,80 @@
     if (p.tamano) body.dataset.tamano = p.tamano;
     if (p.tema) body.dataset.tema = p.tema;
     if (p.animaciones !== undefined) body.dataset.animaciones = p.animaciones ? '1' : '0';
+    if (p.ilustraciones !== undefined) body.dataset.ilustraciones = p.ilustraciones ? '1' : '0';
+    else if (!body.dataset.ilustraciones) body.dataset.ilustraciones = '0';
+    if (p.fondo) body.dataset.fondo = p.fondo;
+    else if (!body.dataset.fondo) body.dataset.fondo = 'neutro';
     $$('[data-tamano]', document).forEach((b) => b.tagName === 'BUTTON' && b.setAttribute('aria-pressed', String(b.dataset.tamano === body.dataset.tamano)));
     $$('button[data-tema]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tema === body.dataset.tema)));
+    $$('button[data-fondo]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.fondo === body.dataset.fondo)));
     const t = $('[data-animaciones-toggle]');
     if (t) t.textContent = body.dataset.animaciones === '1' ? 'Animaciones: activadas' : 'Animaciones: reducidas';
+    const ti = $('[data-ilustraciones-toggle]');
+    if (ti) {
+      const vis = body.dataset.ilustraciones !== '0';
+      ti.textContent = vis ? 'Ilustración de fondo: visible' : 'Ilustración de fondo: oculta';
+      ti.setAttribute('aria-pressed', String(vis));
+    }
   }
   function guardarPref() {
-    const p = { tamano: +body.dataset.tamano, tema: body.dataset.tema, animaciones: body.dataset.animaciones === '1' ? 1 : 0 };
+    const p = { tamano: +body.dataset.tamano, tema: body.dataset.tema, animaciones: body.dataset.animaciones === '1' ? 1 : 0, ilustraciones: body.dataset.ilustraciones === '1' ? 1 : 0, fondo: body.dataset.fondo || 'neutro' };
     local.set('pref', p);
     if (LOGUEADO) api('preferencias.php', { method: 'POST', body: p });
   }
-  if (!LOGUEADO) { const p = local.get('pref', null); if (p) aplicarPref(p); }
-  aplicarPref({});
+  {
+    const p = local.get('pref', null);
+    if (p) aplicarPref(LOGUEADO ? { ilustraciones: p.ilustraciones, fondo: p.fondo } : p);
+    else aplicarPref({});
+  }
   document.addEventListener('click', (ev) => {
     const b = ev.target.closest('button');
     if (!b) return;
     if (b.matches('button[data-tamano]')) { body.dataset.tamano = b.dataset.tamano; aplicarPref({}); guardarPref(); }
-    else if (b.matches('button[data-tema]')) { body.dataset.tema = b.dataset.tema; aplicarPref({}); guardarPref(); }
+    else if (b.matches('button[data-tema]')) { body.dataset.tema = b.dataset.tema; aplicarPref({}); guardarPref(); window.bvActualizarHist && window.bvActualizarHist(); }
+    else if (b.matches('button[data-fondo]')) { body.dataset.fondo = b.dataset.fondo; aplicarPref({}); guardarPref(); window.bvActualizarHist && window.bvActualizarHist(); }
     else if (b.matches('[data-animaciones-toggle]')) { body.dataset.animaciones = body.dataset.animaciones === '1' ? '0' : '1'; aplicarPref({}); guardarPref(); }
+    else if (b.matches('[data-ilustraciones-toggle]')) { body.dataset.ilustraciones = body.dataset.ilustraciones === '0' ? '1' : '0'; aplicarPref({}); guardarPref(); }
   });
 
   // ---------- Diálogos ----------
-  function abrir(id) { const d = document.getElementById(id); if (d && !d.open) d.showModal(); return d; }
+  function abrir(id) { const d = document.getElementById(id); if (d && !d.open) { d.showModal(); if (id === 'dlg-arbol') { if (window.bvInitArbol) window.bvInitArbol(); else if (window.bvDibujarArboles) requestAnimationFrame(window.bvDibujarArboles); } } return d; }
   document.addEventListener('click', (ev) => {
     const a = ev.target.closest('[data-abrir]');
     if (a) { ev.preventDefault(); abrir(a.dataset.abrir); }
   });
-  $$('dialog').forEach((d) => d.addEventListener('click', (ev) => { if (ev.target === d) d.close(); }));
+  $$('dialog').forEach((d) => d.addEventListener('click', (ev) => { if (ev.target === d && d.matches(':modal')) d.close(); }));
 
   // Hojas: botón X para cerrar y, en el celular, deslizar hacia abajo
   const iconoX = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
   $$('dialog.hoja').forEach((d) => {
-    if (!d.querySelector(':scope > .hoja-cerrar')) {
-      const x = document.createElement('button');
+    let x = d.querySelector('.hoja-cerrar');
+    if (!x) {
+      x = document.createElement('button');
       x.type = 'button'; x.className = 'hoja-cerrar'; x.setAttribute('aria-label', 'Cerrar'); x.innerHTML = iconoX;
-      x.addEventListener('click', () => d.close());
       d.prepend(x);
     }
-    let y0 = null, dy = 0, t0 = 0, arrastrando = false;
+    x.addEventListener('click', () => d.close());
+    // Hoja que abre a media altura y se puede agrandar (solo celular)
+    const expandible = () => d.classList.contains('hoja-expandible') && window.matchMedia('(max-width: 699px)').matches;
+    d.addEventListener('scroll', () => { if (expandible() && !d.classList.contains('expandida') && d.scrollTop > 24) d.classList.add('expandida'); }, { passive: true });
+    let y0 = null, dy = 0, t0 = 0, arrastrando = false, haciaArriba = false;
     d.addEventListener('touchstart', (ev) => {
       if (ev.touches.length !== 1) { y0 = null; return; }
-      const enTirador = ev.target.closest('.hoja-tirador');
+      const enTirador = ev.target.closest('.hoja-tirador, .verso-cab');
       if (!enTirador && (d.scrollTop > 0 || ev.target.closest('input, textarea, select, canvas, [contenteditable], .orig-palabras, .verso-cita'))) { y0 = null; return; }
-      y0 = ev.touches[0].clientY; dy = 0; t0 = Date.now(); arrastrando = false;
+      y0 = ev.touches[0].clientY; dy = 0; t0 = Date.now(); arrastrando = false; haciaArriba = !!enTirador;
     }, { passive: true });
     d.addEventListener('touchmove', (ev) => {
       if (y0 === null) return;
       dy = ev.touches[0].clientY - y0;
       if (!arrastrando) {
-        if (dy < 0) { y0 = null; return; }      // va hacia arriba: dejar que haga scroll
+        if (dy < 0) {
+          // Arrastrar la cabecera hacia arriba agranda la hoja
+          if (haciaArriba && dy < -40 && expandible() && !d.classList.contains('expandida')) { d.classList.add('expandida'); y0 = null; }
+          else if (!haciaArriba) y0 = null;       // dejar que haga scroll
+          return;
+        }
         if (dy < 10) return;
         arrastrando = true;
         d.style.transition = 'none';
@@ -99,7 +124,10 @@
       arrastrando = false;
       const rapido = dy / Math.max(1, Date.now() - t0) > 0.6;
       d.style.transition = 'transform .22s ease';
-      if (dy > 110 || (rapido && dy > 40)) {
+      if ((dy > 110 || (rapido && dy > 40)) && expandible() && d.classList.contains('expandida')) {
+        d.style.transform = ''; d.classList.remove('expandida'); d.scrollTop = 0;
+        setTimeout(() => { d.style.transition = ''; }, 260);
+      } else if (dy > 110 || (rapido && dy > 40)) {
         d.style.transform = 'translateY(100%)';
         setTimeout(() => { d.close(); d.style.transform = ''; d.style.transition = ''; }, 210);
       } else {
@@ -176,12 +204,627 @@
       const n = caps.filter((k) => leidos[k]).length;
       const t = $('[data-pj-leidos]', el); if (t) t.textContent = (n || el.classList.contains('pj-avance')) ? n + ' de ' + caps.length + ' capítulos leídos' : caps.length + (caps.length === 1 ? ' capítulo' : ' capítulos');
       const b = $('[data-pj-barra]', el); if (b) b.style.width = (n / caps.length * 100).toFixed(1) + '%';
-      const a = $('[data-pj-leer]', el); if (a) { const pend = caps.find((k) => !leidos[k]); if (pend) a.href = urlCap(pend); }
+      const a = $('[data-pj-leer]', el); if (a) { const pend = caps.find((k) => !leidos[k]); if (pend) a.href = urlCap(pend) + (el.dataset.pjId ? '&personaje=' + encodeURIComponent(el.dataset.pjId) : ''); }
     });
     $$('.pj-momentos a[data-k]').forEach((a) => a.classList.toggle('leido', !!leidos[a.dataset.k]));
     const lk = $('[data-continuar]');
     if (lk) { const k = siguienteNoLeido(); if (k) lk.href = urlCap(k); }
     marcarChips();
+  }
+  // ---------- Árbol genealógico (conectores SVG) ----------
+  let estadoArbol = null;
+  function dibujarArboles() {
+    $$('[data-pj-arbol]').forEach((arbol) => {
+      const svg = $('.pj-arbol-svg', arbol); if (!svg) return;
+      const z = parseFloat(arbol.dataset.zoom || '1') || 1;
+      const rA = arbol.getBoundingClientRect();
+      svg.setAttribute('viewBox', '0 0 ' + Math.max(1, arbol.scrollWidth) + ' ' + Math.max(1, arbol.scrollHeight));
+      const nodos = {};
+      $$('.pj-arbol-nodo[data-key]', arbol).forEach((n) => { nodos[n.dataset.key] = n; });
+      const dibujados = new Set();
+      let paths = '';
+      // Líneas horizontales entre parejas en cualquier generación
+      const parejaCon = {};
+      if (estadoArbol) {
+        Object.keys(estadoArbol.niveles).forEach((g) => {
+          (estadoArbol.niveles[g] || []).forEach((n) => {
+            if (n.extra === 'pj-arbol-pareja' && n.de) (parejaCon[n.de] = parejaCon[n.de] || []).push(n.key);
+          });
+        });
+      }
+      const act = $('.pj-arbol-actual', arbol);
+      const par0 = $('.pj-arbol-pareja[data-gen="0"]', arbol);
+      if (act && par0) parejaCon[act.dataset.key] = [par0.dataset.key];
+      Object.keys(parejaCon).forEach((k1) => {
+        const p1 = nodos[k1]; if (!p1) return;
+        parejaCon[k1].forEach((k2) => {
+          const p2 = nodos[k2]; if (!p2) return;
+          const r1 = p1.getBoundingClientRect(), r2 = p2.getBoundingClientRect();
+          if (Math.abs(r1.top - r2.top) < 20) {
+            const yM = (r1.top + r1.height / 2 - rA.top) / z;
+            const x1 = (r1.right - rA.left) / z, x2 = (r2.left - rA.left) / z;
+            if (x2 > x1) paths += '<path d="M' + x1.toFixed(1) + ',' + yM.toFixed(1) + ' L' + x2.toFixed(1) + ',' + yM.toFixed(1) + '"/>';
+          }
+        });
+      });
+      const elbow = (x1, y1, x2, y2) => {
+        const my = (y1 + y2) / 2;
+        return Math.abs(x1 - x2) < 2
+          ? 'M' + x1.toFixed(1) + ',' + y1.toFixed(1) + ' L' + x2.toFixed(1) + ',' + y2.toFixed(1)
+          : 'M' + x1.toFixed(1) + ',' + y1.toFixed(1) + ' L' + x1.toFixed(1) + ',' + my.toFixed(1) + ' L' + x2.toFixed(1) + ',' + my.toFixed(1) + ' L' + x2.toFixed(1) + ',' + y2.toFixed(1);
+      };
+      $$('.pj-arbol-nodo[data-enlaces]', arbol).forEach((n) => {
+        let enlaces = []; try { enlaces = JSON.parse(n.dataset.enlaces) || []; } catch (e) {}
+        const padres = enlaces.map((k) => nodos[k]).filter(Boolean);
+        if (!padres.length) return;
+        const rN = n.getBoundingClientRect();
+        const xN = (rN.left - rA.left + rN.width / 2) / z;
+        const esDesc = n.dataset.dir === 'desc';
+        const yN = ((esDesc ? rN.top : rN.bottom) - rA.top) / z;
+        if (padres.length >= 2) {
+          const r1 = padres[0].getBoundingClientRect(), r2 = padres[1].getBoundingClientRect();
+          if (Math.abs(r1.top - r2.top) < 20) {
+            const kPar = [padres[0].dataset.key, padres[1].dataset.key, n.dataset.key].sort().join('|');
+            if (dibujados.has(kPar)) return;
+            dibujados.add(kPar);
+            const xP = ((r1.left + r1.width / 2 + r2.left + r2.width / 2) / 2 - rA.left) / z;
+            const yP = ((esDesc ? r1.bottom : r1.top) - rA.top) / z;
+            paths += '<path d="' + elbow(xP, yP, xN, yN) + '"/>';
+            return;
+          }
+        }
+        padres.forEach((p) => {
+          const par = [p.dataset.key, n.dataset.key].sort().join('|');
+          if (dibujados.has(par)) return;
+          dibujados.add(par);
+          const rP = p.getBoundingClientRect();
+          const xP = (rP.left - rA.left + rP.width / 2) / z;
+          const yP = ((esDesc ? rP.bottom : rP.top) - rA.top) / z;
+          paths += '<path d="' + elbow(xP, yP, xN, yN) + '"/>';
+        });
+      });
+      svg.innerHTML = paths;
+    });
+  }
+  window.bvDibujarArboles = dibujarArboles;
+  if ($('[data-pj-arbol]')) {
+    dibujarArboles();
+    window.addEventListener('resize', dibujarArboles);
+  }
+  const dlgArbol = $('#dlg-arbol');
+  if (dlgArbol) {
+    dlgArbol.addEventListener('click', (ev) => { if (ev.target === dlgArbol) dlgArbol.close(); });
+    const raizId = dlgArbol.dataset.arbolInicial || '';
+    const cacheArbol = {};
+    const posManual = {}; // { [key]: { dx, dy } }
+    const ocultos = new Set();
+    let zoomArbol = 1;
+    let recienArrastrado = false;
+    let expandidos = new Set([raizId]);
+    let expandidosHijos = new Set();
+    function aplicarZoom(z) {
+      zoomArbol = Math.max(0.35, Math.min(1.5, Math.round(z * 100) / 100));
+      const arb = $('[data-pj-arbol]', dlgArbol);
+      if (arb) {
+        arb.dataset.zoom = String(zoomArbol);
+        arb.style.transform = zoomArbol === 1 ? '' : 'scale(' + zoomArbol + ')';
+      }
+      const pct = $('[data-arbol-zoom-pct]', dlgArbol);
+      if (pct) pct.textContent = Math.round(zoomArbol * 100) + '%';
+      requestAnimationFrame(dibujarArboles);
+    }
+    function ajustarArbol() {
+      const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
+      const arb = $('[data-pj-arbol]', dlgArbol);
+      if (!cuerpo || !arb) return;
+      arb.style.transform = '';
+      arb.dataset.zoom = '1';
+      const sw = arb.scrollWidth || 1, sh = arb.scrollHeight || 1;
+      const cw = Math.max(200, cuerpo.clientWidth - 8), ch = Math.max(200, cuerpo.clientHeight - 8);
+      aplicarZoom(Math.min(1, cw / sw, ch / sh));
+    }
+    const etqGen = (g) => {
+      if (g < 0) return ({ '-1': 'Padres / Antepasados', '-2': 'Abuelos / Anteriores', '-3': 'Bisabuelos / Anteriores' })[String(g)] || ('Generación -' + Math.abs(g));
+      if (g > 0) return ({ '1': 'Hijos / Descendientes', '2': 'Nietos / Posteriores', '3': 'Bisnietos / Posteriores' })[String(g)] || ('Generación +' + g);
+      return 'Protagonista';
+    };
+    const renderNodoJs = (n, extra, dir, gen) => {
+      const abierto = expandidos.has(n.key) && n.key !== raizId;
+      const tieneDir = gen < 0 ? n.mas_asc : (gen > 0 ? n.mas_desc : (n.mas_asc || n.mas_desc));
+      const exp = !expandidos.has(n.key) && tieneDir;
+      const pm = posManual[n.key];
+      const st = pm ? ' style="transform:translate(' + pm.dx + 'px,' + pm.dy + 'px)"' : '';
+      const attrs = 'class="pj-arbol-nodo' + (extra ? ' ' + extra : '') + (abierto ? ' pj-arbol-foco' : '') + '" data-key="' + esc(n.key) + '" data-gen="' + gen + '"' + (exp ? ' data-mas="1"' : '') + (n.enlaces && n.enlaces.length ? ' data-enlaces="' + esc(JSON.stringify(n.enlaces)) + '" data-dir="' + dir + '"' : '') + st;
+      const badge = abierto && tieneDir ? '<span class="pj-arbol-mas" aria-label="Ocultar">−</span>' : (exp ? '<span class="pj-arbol-mas" aria-label="Mostrar">+</span>' : '');
+      const btnHijos = gen < 0 && n.mas_desc ? '<span class="pj-arbol-hijos-btn" role="button" tabindex="0" data-ver-hijos="' + esc(n.key) + '" aria-pressed="' + String(expandidosHijos.has(n.key)) + '" title="Mostrar u ocultar otros hijos">⌄</span>' : '';
+      const btnOcultar = n.key !== raizId ? '<span class="pj-arbol-ocultar" role="button" tabindex="0" data-ocultar-nodo="' + esc(n.key) + '" title="Ocultar del gráfico" aria-label="Ocultar ' + esc(n.nombre) + '">×</span>' : '';
+      const inner = '<span class="pj-avatar pj-avatar-chico" aria-hidden="true">' + esc(n.inicial) + '</span><span class="pj-arbol-txt"><b>' + esc(n.nombre) + '</b>' + (n.rel ? '<small>' + esc(n.rel) + '</small>' : '') + '</span>' + badge + btnHijos + btnOcultar;
+      return n.url ? '<a href="' + esc(n.url) + '" ' + attrs + '>' + inner + '</a>' : ((tieneDir || (gen < 0 && n.mas_desc)) ? '<button type="button" ' + attrs + '>' + inner + '</button>' : '<span ' + attrs + '>' + inner + '</span>');
+    };
+    function agregarNodo(gen, n, dir, enlaceDesde) {
+      if (ocultos.has(n.key)) return;
+      if (!estadoArbol.niveles[gen]) estadoArbol.niveles[gen] = [];
+      if (estadoArbol.vistos.has(n.key)) {
+        const gEx = estadoArbol.pos[n.key];
+        const ex = (estadoArbol.niveles[gEx] || []).find((x) => x.key === n.key);
+        if (ex && enlaceDesde && !ex.enlaces.includes(enlaceDesde)) ex.enlaces.push(enlaceDesde);
+        return;
+      }
+      estadoArbol.vistos.add(n.key);
+      estadoArbol.pos[n.key] = gen;
+      estadoArbol.niveles[gen].push({
+        key: n.key, id: n.id, nombre: n.nombre, inicial: n.inicial,
+        rel: n.rel || '', url: n.url || null, dir, de: n.de || null,
+        mas_asc: !!n.mas_asc, mas_desc: !!n.mas_desc, extra: n.extra || '',
+        enlaces: n.enlaces && n.enlaces.length ? [...n.enlaces] : (enlaceDesde ? [enlaceDesde] : []),
+      });
+    }
+    async function obtenerNodo(id) {
+      if (cacheArbol[id]) return cacheArbol[id];
+      const r = await api('arbol.php?depth=1&id=' + encodeURIComponent(id));
+      if (r && r.ok) cacheArbol[id] = r;
+      return r && r.ok ? r : null;
+    }
+    function reconstruirArbol(focoId) {
+      const root = cacheArbol[raizId]; if (!root) return;
+      estadoArbol = { niveles: {}, pos: {}, vistos: new Set(), foco: focoId || raizId };
+      agregarNodo(0, { key: root.id, id: root.id, nombre: root.nombre, inicial: root.inicial, url: root.url, extra: 'pj-arbol-actual' }, 'desc', null);
+      (root.parejas || []).forEach((par) => agregarNodo(0, { ...par, extra: 'pj-arbol-pareja' }, 'desc', null));
+      // Expande en orden BFS desde raizId solo los nodos que siguen en `expandidos`
+      const procesados = new Set();
+      let progreso = true;
+      while (progreso) {
+        progreso = false;
+        for (const id of [...expandidos]) {
+          if (procesados.has(id) || !estadoArbol.vistos.has(id) || !cacheArbol[id]) continue;
+          procesados.add(id);
+          progreso = true;
+          const r = cacheArbol[id];
+          const gBase = estadoArbol.pos[id] || 0;
+          if (gBase <= 0) {
+            Object.keys(r.asc || {}).forEach((k) => r.asc[k].forEach((n) => {
+              if (Number(k) === 1 && estadoArbol.vistos.has(n.key)) {
+                const exId = (estadoArbol.niveles[gBase] || []).find((x) => x.key === id);
+                if (exId && !exId.enlaces.includes(n.key)) exId.enlaces.push(n.key);
+              } else {
+                agregarNodo(gBase - Number(k), n, 'asc', Number(k) === 1 ? id : null);
+              }
+            }));
+          }
+          if (gBase >= 0 || expandidosHijos.has(id)) {
+            Object.keys(r.desc || {}).forEach((k) => r.desc[k].forEach((n) => agregarNodo(gBase + Number(k), n, 'desc', Number(k) === 1 ? id : null)));
+          }
+          if (id !== raizId && (gBase >= 0 || expandidosHijos.has(id))) {
+            (r.parejas || []).forEach((par) => agregarNodo(gBase, { ...par, extra: 'pj-arbol-pareja', de: id }, 'desc', null));
+          }
+        }
+      }
+      // Limpia nodos de `expandidos` que ya no estén visibles tras colapsar un padre
+      expandidos = new Set([...expandidos].filter((id) => estadoArbol.vistos.has(id)));
+      const focusR = cacheArbol[estadoArbol.foco] || root;
+      $('#dlg-arbol-tit').textContent = focusR.nombre;
+      const ficha = $('[data-arbol-ficha]', dlgArbol);
+      if (ficha) { ficha.hidden = !focusR.url; if (focusR.url) ficha.href = focusR.url; }
+      const gens = Object.keys(estadoArbol.niveles).map(Number).sort((a, b) => a - b);
+      let html = '<div class="pj-arbol" data-pj-arbol><svg class="pj-arbol-svg" aria-hidden="true"></svg>';
+      gens.forEach((g) => {
+        const lista = estadoArbol.niveles[g] || [];
+        if (!lista.length) return;
+        html += '<div class="pj-arbol-nivel' + (g === 0 ? ' pj-arbol-centro' : '') + '"><div class="pj-arbol-fila">';
+        html += lista.map((n) => renderNodoJs(n, n.extra || '', n.dir || (g < 0 ? 'asc' : 'desc'), g)).join('');
+        html += '</div></div>';
+      });
+      html += '</div>';
+      $('[data-arbol-cuerpo]', dlgArbol).innerHTML = html;
+      const atras = $('[data-arbol-atras]', dlgArbol);
+      if (atras) atras.hidden = expandidos.size <= 1 && ocultos.size === 0;
+      const btnMostrar = $('[data-arbol-mostrar]', dlgArbol);
+      if (btnMostrar) {
+        btnMostrar.hidden = ocultos.size === 0;
+        const nEl = $('[data-arbol-ocultos-n]', btnMostrar);
+        if (nEl) nEl.textContent = String(ocultos.size);
+      }
+      const resumen = $('[data-arbol-resumen]', dlgArbol);
+      const minG = Math.min(...gens, 0), maxG = Math.max(...gens, 0);
+      if (resumen) resumen.textContent = 'Toca +/− para expandir u ocultar, o arrastra los nombres (' + Math.abs(minG) + ' gen. atrás, ' + maxG + ' adelante).';
+      organizarArbol(false);
+    }
+    function organizarArbol(limpiarManual = true) {
+      const arbEl = $('[data-pj-arbol]', dlgArbol);
+      const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
+      if (!arbEl || !cuerpo || !estadoArbol) return;
+      if (limpiarManual) Object.keys(posManual).forEach((k) => delete posManual[k]);
+      const prevT = arbEl.style.transform;
+      arbEl.style.transform = '';
+      arbEl.style.width = '';
+      arbEl.style.height = '';
+      const nodosEl = {};
+      $$('.pj-arbol-nodo[data-key]', arbEl).forEach((el) => {
+        el.style.position = 'static';
+        el.style.left = '';
+        el.style.top = '';
+        el.style.transform = '';
+        nodosEl[el.dataset.key] = el;
+      });
+      const gens = Object.keys(estadoArbol.niveles).map(Number).sort((a, b) => a - b);
+      const GAP_X = 18, GAP_Y = 84, PAD = 24;
+      // Medir tamaños naturales una sola vez
+      const dim = {};
+      Object.keys(nodosEl).forEach((k) => {
+        const r = nodosEl[k].getBoundingClientRect();
+        dim[k] = { w: Math.ceil(r.width), h: Math.ceil(r.height) };
+      });
+      // Mapa de parejas por nodo (ej. Abraham -> [Sara], Jacob -> [Lea, Raquel])
+      const parejasDe = {};
+      gens.forEach((g) => {
+        (estadoArbol.niveles[g] || []).forEach((n) => {
+          if (n.extra === 'pj-arbol-pareja' && n.de) (parejasDe[n.de] = parejasDe[n.de] || []).push(n.key);
+        });
+      });
+      const anchoConParejas = (k) => {
+        let w = (dim[k] && dim[k].w) || 120;
+        (parejasDe[k] || []).forEach((pk) => { w += GAP_X + ((dim[pk] && dim[pk].w) || 120); });
+        return w;
+      };
+      // Construir árbol de descendientes (g > 0) para layout por subárboles sin solapamientos
+      const hijosVis = {};
+      const anchoSub = {};
+      gens.filter((g) => g > 0).forEach((g) => {
+        (estadoArbol.niveles[g] || []).forEach((n) => {
+          if (n.extra === 'pj-arbol-pareja') return;
+          const pKey = (n.enlaces || []).find((k) => nodosEl[k] && Number(nodosEl[k].dataset.gen) === g - 1);
+          if (pKey) (hijosVis[pKey] = hijosVis[pKey] || []).push(n.key);
+        });
+      });
+      const calcAncho = (k) => {
+        const w = anchoConParejas(k);
+        const hs = hijosVis[k] || [];
+        if (!hs.length) return anchoSub[k] = w;
+        const sumH = hs.reduce((s, hk) => s + calcAncho(hk), 0) + GAP_X * (hs.length - 1);
+        return anchoSub[k] = Math.max(w, sumH);
+      };
+      const fila1 = (estadoArbol.niveles[1] || []).filter((n) => n.extra !== 'pj-arbol-pareja').map((n) => n.key);
+      fila1.forEach(calcAncho);
+      const fila0 = (estadoArbol.niveles[0] || []).map((n) => n.key);
+      const w0 = fila0.reduce((s, k) => s + ((dim[k] && dim[k].w) || 120), 0) + GAP_X * Math.max(0, fila0.length - 1);
+      const w1 = fila1.reduce((s, k) => s + (anchoSub[k] || 120), 0) + GAP_X * Math.max(0, fila1.length - 1);
+      let maxRowW = Math.max(w0, w1);
+      gens.filter((g) => g < 0).forEach((g) => {
+        const ks = (estadoArbol.niveles[g] || []).map((n) => n.key);
+        const wg = ks.reduce((s, k) => s + ((dim[k] && dim[k].w) || 120), 0) + GAP_X * Math.max(0, ks.length - 1);
+        if (wg > maxRowW) maxRowW = wg;
+      });
+      const totalW = Math.max(cuerpo.clientWidth - 4, maxRowW + PAD * 2);
+      const totalH = Math.max(220, PAD * 2 + (gens.length - 1) * GAP_Y + 54);
+      const posAbs = {}; // key -> { x, y }
+      const colocarDesc = (k, cx, rowIdx) => {
+        const wTotal = anchoConParejas(k);
+        const w = (dim[k] && dim[k].w) || 120;
+        let xCur = Math.round(cx - wTotal / 2);
+        posAbs[k] = { x: xCur, y: PAD + rowIdx * GAP_Y };
+        xCur += w + GAP_X;
+        (parejasDe[k] || []).forEach((pk) => {
+          const wp = (dim[pk] && dim[pk].w) || 120;
+          posAbs[pk] = { x: xCur, y: PAD + rowIdx * GAP_Y };
+          xCur += wp + GAP_X;
+        });
+        const hs = hijosVis[k] || [];
+        if (!hs.length) return;
+        const sumH = hs.reduce((s, hk) => s + anchoSub[hk], 0) + GAP_X * (hs.length - 1);
+        let x = cx - sumH / 2;
+        hs.forEach((hk) => {
+          colocarDesc(hk, x + anchoSub[hk] / 2, rowIdx + 1);
+          x += anchoSub[hk] + GAP_X;
+        });
+      };
+      const idx0 = gens.indexOf(0);
+      // Posicionar fila 0 centrada
+      let x0 = (totalW - w0) / 2;
+      fila0.forEach((k) => {
+        const w = (dim[k] && dim[k].w) || 120;
+        posAbs[k] = { x: Math.round(x0), y: PAD + idx0 * GAP_Y };
+        x0 += w + GAP_X;
+      });
+      // Posicionar filas de ancestros (g < 0) de abajo hacia arriba, alineados sobre sus hijos (o debajo de su padre si dir==='desc')
+      let maxUsedW = totalW;
+      gens.filter((g) => g < 0).sort((a, b) => b - a).forEach((g) => {
+        const idx = gens.indexOf(g);
+        const listaG = estadoArbol.niveles[g] || [];
+        const target = {};
+        listaG.forEach((n) => {
+          const refs = (n.enlaces || []).filter((rk) => posAbs[rk]);
+          if (refs.length) {
+            target[n.key] = refs.reduce((s, rk) => s + posAbs[rk].x + ((dim[rk] && dim[rk].w) || 120) / 2, 0) / refs.length;
+          } else {
+            target[n.key] = totalW / 2;
+          }
+        });
+        const ks = listaG.map((n) => n.key).sort((a, b) => target[a] - target[b]);
+        let cursor = PAD;
+        ks.forEach((k) => {
+          const w = (dim[k] && dim[k].w) || 120;
+          const xIdeal = target[k] - w / 2;
+          const x = Math.round(Math.max(cursor, xIdeal));
+          posAbs[k] = { x, y: PAD + idx * GAP_Y };
+          cursor = x + w + GAP_X;
+          if (cursor + PAD > maxUsedW) maxUsedW = cursor + PAD;
+        });
+      });
+      if (maxUsedW > totalW) arbEl.style.width = Math.ceil(maxUsedW) + 'px';
+      // Posicionar fila 1..maxG centrada debajo de fila 0
+      if (fila1.length) {
+        let x1 = (totalW - w1) / 2;
+        fila1.forEach((k) => {
+          colocarDesc(k, x1 + (anchoSub[k] || 120) / 2, idx0 + 1);
+          x1 += (anchoSub[k] || 120) + GAP_X;
+        });
+      }
+      // Respaldo: cualquier nodo en fila g que no quedó ubicado va en su propia fila g (nunca arriba)
+      gens.forEach((g, idx) => {
+        let maxR = PAD;
+        (estadoArbol.niveles[g] || []).forEach((n) => {
+          if (posAbs[n.key]) maxR = Math.max(maxR, posAbs[n.key].x + ((dim[n.key] && dim[n.key].w) || 120) + GAP_X);
+        });
+        (estadoArbol.niveles[g] || []).forEach((n) => {
+          if (!posAbs[n.key]) {
+            const w = (dim[n.key] && dim[n.key].w) || 120;
+            posAbs[n.key] = { x: Math.round(maxR), y: PAD + idx * GAP_Y };
+            maxR += w + GAP_X;
+          }
+        });
+      });
+      // Aplicar posiciones absolutas (+ arrastres manuales si limpiarManual=false)
+      arbEl.style.width = Math.ceil(Math.max(totalW, maxUsedW || totalW)) + 'px';
+      arbEl.style.height = Math.ceil(totalH) + 'px';
+      Object.keys(nodosEl).forEach((k) => {
+        const el = nodosEl[k];
+        const p = posAbs[k] || { x: PAD, y: PAD };
+        const pm = posManual[k];
+        el.style.position = 'absolute';
+        el.style.left = p.x + 'px';
+        el.style.top = p.y + 'px';
+        el.style.transform = pm ? 'translate(' + pm.dx + 'px,' + pm.dy + 'px)' : '';
+      });
+      arbEl.style.transform = prevT;
+      if (limpiarManual) ajustarArbol();
+      else aplicarZoom(zoomArbol);
+    }
+    if (window.ResizeObserver) {
+      const ro = new ResizeObserver(() => { requestAnimationFrame(dibujarArboles); });
+      const cuerpoEl = $('[data-arbol-cuerpo]', dlgArbol);
+      if (cuerpoEl) ro.observe(cuerpoEl);
+    }
+    let arbolCargado = false;
+    function generarSvgArbol() {
+      const arbEl = $('[data-pj-arbol]', dlgArbol);
+      if (!arbEl) return '';
+      const prevT = arbEl.style.transform;
+      const prevZ = arbEl.dataset.zoom;
+      arbEl.style.transform = '';
+      arbEl.dataset.zoom = '1';
+      dibujarArboles();
+      const rA = arbEl.getBoundingClientRect();
+      const W = Math.max(400, Math.ceil(arbEl.scrollWidth));
+      const H = Math.max(240, Math.ceil(arbEl.scrollHeight) + 28);
+      const escXml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      let out = '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + ' ' + H + '">';
+      out += '<rect width="100%" height="100%" fill="#FBF8F2"/>';
+      const svgEl = $('.pj-arbol-svg', arbEl);
+      if (svgEl) {
+        $$('path', svgEl).forEach((p) => {
+          out += '<path d="' + escXml(p.getAttribute('d')) + '" fill="none" stroke="#6B6458" stroke-opacity="0.7" stroke-width="2.5"/>';
+        });
+      }
+      $$('.pj-arbol-nodo[data-key]', arbEl).forEach((el) => {
+        const r = el.getBoundingClientRect();
+        const x = r.left - rA.left, y = r.top - rA.top, w = r.width, h = r.height;
+        const esAct = el.classList.contains('pj-arbol-actual');
+        const esPar = el.classList.contains('pj-arbol-pareja');
+        const fill = esAct ? '#1F7A4D' : '#FBF8F2';
+        const stroke = esAct ? '#1F7A4D' : (el.classList.contains('pj-arbol-foco') ? '#1F7A4D' : '#E4DED2');
+        const txtCol = esAct ? '#FFFFFF' : '#1C1A17';
+        const subCol = esAct ? 'rgba(255,255,255,0.85)' : '#6B6458';
+        out += '<rect x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + w.toFixed(1) + '" height="' + h.toFixed(1) + '" rx="' + (h / 2).toFixed(1) + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="1.6"' + (esPar ? ' stroke-dasharray="5 3"' : '') + '/>';
+        const av = $('.pj-avatar', el);
+        const nom = $('b', el); const rel = $('small', el);
+        if (av) {
+          const cx = x + 22, cy = y + h / 2;
+          out += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="13" fill="' + (esAct ? 'rgba(255,255,255,0.2)' : '#E3F4EA') + '"/>';
+          out += '<text x="' + cx.toFixed(1) + '" y="' + (cy + 4.5).toFixed(1) + '" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="' + (esAct ? '#FFFFFF' : '#145336') + '">' + escXml(av.textContent) + '</text>';
+        }
+        if (nom) {
+          const tx = x + 42;
+          const ty = rel ? y + h / 2 - 2 : y + h / 2 + 5;
+          out += '<text x="' + tx.toFixed(1) + '" y="' + ty.toFixed(1) + '" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="' + txtCol + '">' + escXml(nom.textContent) + '</text>';
+          if (rel) out += '<text x="' + tx.toFixed(1) + '" y="' + (y + h / 2 + 12).toFixed(1) + '" font-family="system-ui,sans-serif" font-size="11" fill="' + subCol + '">' + escXml(rel.textContent) + '</text>';
+        }
+      });
+      const tit = ($('#dlg-arbol-tit') || {}).textContent || 'Árbol genealógico';
+      out += '<text x="16" y="' + (H - 10) + '" font-family="system-ui,sans-serif" font-size="11" fill="#6B6458">BibliaversionAI · ' + escXml(tit) + '</text>';
+      out += '</svg>';
+      arbEl.style.transform = prevT;
+      arbEl.dataset.zoom = prevZ || '1';
+      dibujarArboles();
+      return out;
+    }
+    function descargarArbol(fmt) {
+      const svgStr = generarSvgArbol();
+      if (!svgStr) return;
+      const nombre = (raizId || 'arbol') + '-genealogia';
+      if (fmt === 'svg') {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' }));
+        a.download = nombre + '.svg';
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+        return;
+      }
+      const img = new Image();
+      const url = URL.createObjectURL(new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' }));
+      img.onload = () => {
+        const esc2 = 2;
+        const c = document.createElement('canvas');
+        c.width = img.width * esc2; c.height = img.height * esc2;
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = '#FBF8F2';
+        ctx.fillRect(0, 0, c.width, c.height);
+        ctx.scale(esc2, esc2);
+        ctx.drawImage(img, 0, 0);
+        URL.revokeObjectURL(url);
+        c.toBlob((blob) => {
+          if (!blob) return;
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = nombre + '.' + fmt;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+        }, fmt === 'jpg' ? 'image/jpeg' : 'image/png', 0.94);
+      };
+      img.src = url;
+    }
+    async function guardarArbolUsuario() {
+      const btn = $('[data-arbol-guardar]', dlgArbol);
+      const est = { expandidos: [...expandidos], expandidosHijos: [...expandidosHijos], ocultos: [...ocultos], posManual, zoom: zoomArbol };
+      local.set('arbol_' + raizId, est);
+      if (LOGUEADO) {
+        if (btn) btn.textContent = 'Guardando…';
+        const r = await api('arbol_usuario.php', { method: 'POST', body: { personaje: raizId, estado: est } });
+        if (btn) btn.textContent = (r && r.ok) ? 'Guardado ✓' : 'Error al guardar';
+      } else if (btn) {
+        btn.textContent = 'Guardado ✓';
+      }
+      setTimeout(() => { if (btn) btn.textContent = 'Guardar'; }, 2000);
+    }
+    window.bvInitArbol = async () => {
+      if (!arbolCargado) {
+        arbolCargado = true;
+        let guardado = null;
+        if (LOGUEADO) {
+          const r = await api('arbol_usuario.php?personaje=' + encodeURIComponent(raizId));
+          if (r && r.ok && r.estado) guardado = r.estado;
+        }
+        if (!guardado) guardado = local.get('arbol_' + raizId, null);
+        if (guardado) {
+          (guardado.ocultos || []).forEach((k) => ocultos.add(k));
+          Object.assign(posManual, guardado.posManual || {});
+          if (guardado.zoom) zoomArbol = guardado.zoom;
+          const listaExp = [...new Set([raizId, ...(guardado.expandidos || []), ...(guardado.expandidosHijos || [])])];
+          await Promise.all(listaExp.map((k) => obtenerNodo(k)));
+          expandidos = new Set([...new Set([raizId, ...(guardado.expandidos || [])])]);
+          expandidosHijos = new Set(guardado.expandidosHijos || []);
+          reconstruirArbol(raizId);
+          return;
+        }
+      }
+      if (!cacheArbol[raizId]) { await obtenerNodo(raizId); reconstruirArbol(raizId); }
+      else requestAnimationFrame(dibujarArboles);
+    };
+    async function alternarNodo(id) {
+      if (!cacheArbol[raizId]) await obtenerNodo(raizId);
+      if (!id || id === raizId) return;
+      if (expandidos.has(id)) {
+        expandidos.delete(id);
+        reconstruirArbol(raizId);
+        return;
+      }
+      const r = await obtenerNodo(id);
+      if (!r) return;
+      expandidos.add(id);
+      reconstruirArbol(id);
+    }
+    // Mover nodos arrastrando (mouse y táctil)
+    let arr = null;
+    dlgArbol.addEventListener('dragstart', (ev) => { if (ev.target.closest('.pj-arbol-nodo')) ev.preventDefault(); });
+    dlgArbol.addEventListener('pointerdown', (ev) => {
+      if (ev.target.closest('[data-ocultar-nodo], [data-ver-hijos]')) return;
+      const nodo = ev.target.closest('.pj-arbol-nodo[data-key]');
+      if (!nodo || !$('[data-arbol-cuerpo]', dlgArbol).contains(nodo) || ev.button > 0) return;
+      ev.preventDefault();
+      const pm = posManual[nodo.dataset.key] || { dx: 0, dy: 0 };
+      arr = { nodo, key: nodo.dataset.key, pid: ev.pointerId, x0: ev.clientX, y0: ev.clientY, dx0: pm.dx, dy0: pm.dy, movio: false };
+      try { nodo.setPointerCapture && nodo.setPointerCapture(ev.pointerId); } catch (e) {}
+    });
+    dlgArbol.addEventListener('pointermove', (ev) => {
+      if (!arr || ev.pointerId !== arr.pid) return;
+      const dx = (ev.clientX - arr.x0) / zoomArbol, dy = (ev.clientY - arr.y0) / zoomArbol;
+      if (!arr.movio && Math.hypot(ev.clientX - arr.x0, ev.clientY - arr.y0) < 5) return;
+      arr.movio = true;
+      arr.nodo.classList.add('arrastrando');
+      const nx = Math.round(arr.dx0 + dx), ny = Math.round(arr.dy0 + dy);
+      posManual[arr.key] = { dx: nx, dy: ny };
+      arr.nodo.style.transform = 'translate(' + nx + 'px,' + ny + 'px)';
+      requestAnimationFrame(dibujarArboles);
+    });
+    const finArr = (ev) => {
+      if (!arr || (ev.pointerId !== undefined && ev.pointerId !== arr.pid)) return;
+      arr.nodo.classList.remove('arrastrando');
+      try { arr.nodo.releasePointerCapture && arr.nodo.releasePointerCapture(arr.pid); } catch (e) {}
+      if (arr.movio) { recienArrastrado = true; setTimeout(() => { recienArrastrado = false; }, 120); }
+      arr = null;
+    };
+    dlgArbol.addEventListener('pointerup', finArr);
+    dlgArbol.addEventListener('pointercancel', finArr);
+
+    dlgArbol.addEventListener('click', async (ev) => {
+      if (recienArrastrado) { ev.preventDefault(); return; }
+      const vh = ev.target.closest('[data-ver-hijos]');
+      if (vh) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        const k = vh.dataset.verHijos;
+        if (expandidosHijos.has(k)) expandidosHijos.delete(k);
+        else { await obtenerNodo(k); expandidosHijos.add(k); expandidos.add(k); }
+        reconstruirArbol(k);
+        return;
+      }
+      const oc = ev.target.closest('[data-ocultar-nodo]');
+      if (oc) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        ocultos.add(oc.dataset.ocultarNodo);
+        expandidos.delete(oc.dataset.ocultarNodo);
+        reconstruirArbol(raizId);
+        return;
+      }
+      if (ev.target.closest('[data-arbol-mostrar]')) {
+        ocultos.clear();
+        reconstruirArbol(raizId);
+        return;
+      }
+      if (ev.target.closest('[data-arbol-guardar]')) { guardarArbolUsuario(); return; }
+      if (ev.target.closest('[data-arbol-descargar]')) {
+        const sel = $('[data-arbol-formato]', dlgArbol);
+        descargarArbol((sel && sel.value) || 'svg');
+        return;
+      }
+      const zb = ev.target.closest('[data-arbol-zoom]');
+      if (zb) { aplicarZoom(zoomArbol + parseFloat(zb.dataset.arbolZoom)); return; }
+      if (ev.target.closest('[data-arbol-ajustar]')) { ajustarArbol(); return; }
+      if (ev.target.closest('[data-arbol-reorganizar]')) { organizarArbol(true); return; }
+      const amp = ev.target.closest('[data-arbol-ampliar]');
+      if (amp) {
+        const am = dlgArbol.classList.toggle('ampliada');
+        amp.textContent = am ? 'Vista normal' : 'Ampliar';
+        amp.setAttribute('aria-pressed', String(am));
+        setTimeout(() => { organizarArbol(false); }, 260);
+        return;
+      }
+      const nodo = ev.target.closest('.pj-arbol-nodo[data-key]');
+      if (nodo && $('[data-arbol-cuerpo]', dlgArbol).contains(nodo) && !nodo.classList.contains('pj-arbol-actual')) {
+        ev.preventDefault();
+        alternarNodo(nodo.dataset.key);
+        return;
+      }
+      if (ev.target.closest('[data-arbol-atras]')) {
+        Object.keys(posManual).forEach((k) => delete posManual[k]);
+        ocultos.clear();
+        expandidosHijos.clear();
+        zoomArbol = 1;
+        expandidos = new Set([raizId]);
+        if (!cacheArbol[raizId]) await obtenerNodo(raizId);
+        reconstruirArbol(raizId);
+      }
+    });
   }
   async function sincronizar() {
     if (!LOGUEADO) return;
@@ -242,7 +885,23 @@
     const prev = $('[data-prev]', hist), next = $('[data-next]', hist);
     const actualEl = $('[data-actual]', hist);
     let actual = -1, pendiente = null;
-    const claras = (t) => t.matches('.t-amarilla, .t-panel, .t-clara');
+    const claras = (t) => {
+      if (t.matches('.t-portada, .t-escena')) {
+        const f = body.dataset.fondo || 'neutro';
+        if (f === 'oscuro') return false;
+        if (f === 'suave' || f === 'neutro') return body.dataset.tema !== 'oscuro';
+        return t.matches('.t-clara');
+      }
+      return t.matches('.t-amarilla, .t-panel:not(.t-oscura)');
+    };
+    function actualizarCabeceraHist() {
+      const t = tarjetas[Math.max(0, actual)];
+      if (!t) return;
+      const escena = t.classList.contains('t-escena');
+      hist.style.setProperty('--hist-fg', claras(t) ? '#1C1A17' : '#FFFFFF');
+      hist.style.setProperty('--hist-chip', claras(t) ? 'rgba(28,26,23,.12)' : (escena ? 'rgba(0,0,0,.25)' : 'rgba(255,255,255,.2)'));
+    }
+    window.bvActualizarHist = actualizarCabeceraHist;
     const ancho = () => pista.clientWidth || 1;
     function ir(i) {
       i = Math.max(0, Math.min(tarjetas.length - 1, i));
@@ -257,10 +916,7 @@
       indice.forEach((b, j) => b.setAttribute('aria-current', String(j === i)));
       actualEl.textContent = i + 1;
       prev.disabled = i === 0; next.disabled = i === tarjetas.length - 1;
-      const t = tarjetas[i];
-      const escena = t.classList.contains('t-escena');
-      hist.style.setProperty('--hist-fg', claras(t) ? '#1C1A17' : '#FFFFFF');
-      hist.style.setProperty('--hist-chip', claras(t) ? 'rgba(28,26,23,.12)' : (escena ? 'rgba(0,0,0,.25)' : 'rgba(255,255,255,.2)'));
+      actualizarCabeceraHist();
       history.replaceState(null, '', '#t' + (i + 1));
     }
     function alDesplazar() {
@@ -287,7 +943,11 @@
       if (ev.key === 'ArrowRight' || ev.key === 'PageDown') { ev.preventDefault(); ir(base() + 1); }
       if (ev.key === 'ArrowLeft' || ev.key === 'PageUp') { ev.preventDefault(); ir(base() - 1); }
     });
-    window.addEventListener('resize', () => { const i = actual; actual = -1; pista.scrollLeft = i * ancho(); marcar(i); });
+    function realinear() { const i = Math.max(0, actual); actual = -1; pista.style.scrollBehavior = 'auto'; pista.scrollLeft = i * ancho(); pista.style.scrollBehavior = ''; marcar(i); }
+    window.addEventListener('resize', realinear);
+    // Cuando el panel del versículo cambia el ancho de la pista, mantener la tarjeta actual
+    if (window.ResizeObserver) { let w0 = pista.clientWidth; new ResizeObserver(() => { if (pista.clientWidth !== w0) { w0 = pista.clientWidth; realinear(); } }).observe(pista); }
+    window.bvIrATarjeta = (t) => { const i = tarjetas.indexOf(t); if (i < 0) return; pendiente = null; pista.style.scrollBehavior = 'auto'; pista.scrollLeft = i * ancho(); pista.style.scrollBehavior = ''; alDesplazar(); };
     const m = /^#t(\d+)$/.exec(location.hash);
     const inicial = m ? Math.min(tarjetas.length - 1, +m[1] - 1) : (location.hash === '#notas' ? tarjetas.findIndex((t) => t.id === 'notas') : 0);
     requestAnimationFrame(() => {
@@ -706,13 +1366,70 @@
       $('.check-compartir', f).hidden = false;
       $('[data-verso-original]', dlgV).hidden = typeof window.bvAbrirOriginal !== 'function';
     }
+    const versosCap = [...new Set($$('.vs[data-vs]').map((s) => +s.dataset.vs))].sort((a, b) => a - b);
+    dlgV.classList.add('hoja-expandible');
     function abrirVerso(v) {
       vSel = v; pintarHoja();
       $$('.vs.sel').forEach((s) => s.classList.remove('sel'));
       $$('.vs[data-vs="' + v + '"]').forEach((s) => s.classList.add('sel'));
-      if (!dlgV.open) dlgV.showModal();
+      const i = versosCap.indexOf(v);
+      $('[data-verso-ant]', dlgV).disabled = i <= 0;
+      $('[data-verso-sig]', dlgV).disabled = i < 0 || i >= versosCap.length - 1;
+      if (!dlgV.open) {
+        dlgV.classList.remove('expandida');
+        if (alLado()) { document.body.classList.add('con-panel-verso'); dlgV.show(); }
+        else dlgV.showModal();
+      }
+      dlgV.scrollTop = 0;
+      if (alLado()) { requestAnimationFrame(() => requestAnimationFrame(() => mostrarVersoEnTexto(v))); setTimeout(() => { if (vSel === v) mostrarVersoEnTexto(v); }, 300); }
     }
-    dlgV.addEventListener('close', () => $$('.vs.sel').forEach((s) => s.classList.remove('sel')));
+    // Computador: el panel se abre al lado y el texto se corre a la izquierda, sin taparse
+    function alLado() { return window.matchMedia('(min-width: 700px)').matches; }
+    function mostrarVersoEnTexto(v) {
+      const s = $('.vs[data-vs="' + v + '"]'); if (!s) return;
+      const t = s.closest('.tarjeta'); const pista = t && t.closest('[data-pista]');
+      if (pista && window.bvIrATarjeta) window.bvIrATarjeta(t);
+      s.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'auto' });
+    }
+    document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && dlgV.open && !dlgV.matches(':modal')) dlgV.close(); });
+    function moverVerso(paso) {
+      const i = versosCap.indexOf(vSel); const v = versosCap[i + paso];
+      if (v == null) return;
+      abrirVerso(v);
+    }
+    dlgV.addEventListener('click', (ev) => {
+      if (ev.target.closest('[data-verso-ant]')) moverVerso(-1);
+      else if (ev.target.closest('[data-verso-sig]')) moverVerso(1);
+    });
+    dlgV.addEventListener('keydown', (ev) => {
+      if (ev.target.closest('input, textarea, select')) return;
+      if (ev.key === 'ArrowLeft') { ev.preventDefault(); moverVerso(-1); }
+      if (ev.key === 'ArrowRight') { ev.preventDefault(); moverVerso(1); }
+    });
+    // En el celular: deslizar a los lados sobre el versículo o la explicación cambia de versículo
+    let sx = null, sy = 0;
+    dlgV.addEventListener('touchstart', (ev) => {
+      const zona = ev.target.closest('.verso-cita, .verso-explica');
+      if (!zona || ev.touches.length !== 1) { sx = null; return; }
+      sx = ev.touches[0].clientX; sy = ev.touches[0].clientY;
+    }, { passive: true });
+    dlgV.addEventListener('touchend', (ev) => {
+      if (sx === null) return;
+      const t = ev.changedTouches[0]; const dx = t.clientX - sx; const dyy = t.clientY - sy; sx = null;
+      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dyy) * 2) {
+        const sel = window.getSelection && String(window.getSelection()); if (sel && sel.length > 2) return;
+        moverVerso(dx < 0 ? 1 : -1);
+      }
+    });
+    dlgV.addEventListener('close', () => {
+      const v = vSel;
+      $$('.vs.sel').forEach((s) => s.classList.remove('sel'));
+      if (document.body.classList.contains('con-panel-verso')) {
+        document.body.classList.remove('con-panel-verso');
+        const alinear = () => { const s = $('.vs[data-vs="' + v + '"]'); const t = s && s.closest('.tarjeta'); if (t && window.bvIrATarjeta) window.bvIrATarjeta(t); };
+        requestAnimationFrame(() => requestAnimationFrame(alinear));
+      }
+    });
     $$('.vs[data-vs]').forEach((s) => { s.tabIndex = 0; s.setAttribute('role', 'button'); s.setAttribute('aria-label', 'Versículo ' + s.dataset.vs + ': resaltar o anotar'); });
     document.addEventListener('click', (ev) => {
       if (ev.target.closest('.palabra, sup.v, a, button, .vi-pal')) return;

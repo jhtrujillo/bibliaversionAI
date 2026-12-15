@@ -34,6 +34,7 @@ for ruta in sorted(glob.glob(os.path.join(DIR_P, '*.md'))):
                         codigos.setdefault(c, []).append(id_)
 
 apar = {}
+apar_versos = {}
 for ruta in glob.glob(os.path.join(DIR_O, '*.json')):
     base = os.path.basename(ruta)[:-5]
     m = re.match(r'^(.+)-(\d+)$', base)
@@ -43,12 +44,16 @@ for ruta in glob.glob(os.path.join(DIR_O, '*.json')):
     with open(ruta, encoding='utf-8') as fh:
         datos = json.load(fh)
     vistos = set()
-    for palabras in datos.get('versos', {}).values():
+    por_pj = {}
+    for v_str, palabras in datos.get('versos', {}).items():
+        v_num = int(v_str)
         for w in palabras:
             for id_ in codigos.get(w.get('l', ''), []):
                 vistos.add(id_)
+                por_pj.setdefault(id_, set()).add(v_num)
     for id_ in vistos:
         apar.setdefault(id_, set()).add((libro, cap))
+        apar_versos.setdefault(id_, {})[f'{libro}:{cap}'] = sorted(por_pj[id_])
 
 salida = {}
 for id_, caps in sorted(apar.items()):
@@ -57,6 +62,8 @@ for id_, caps in sorted(apar.items()):
 
 with open(os.path.join(DIR_P, '_apariciones.json'), 'w', encoding='utf-8') as fh:
     json.dump(salida, fh, ensure_ascii=False, indent=0)
+with open(os.path.join(DIR_P, '_apariciones_versos.json'), 'w', encoding='utf-8') as fh:
+    json.dump(apar_versos, fh, ensure_ascii=False, separators=(',', ':'))
 
 sin = sorted({i for ids in codigos.values() for i in ids} - set(salida))
 for id_, caps in salida.items():

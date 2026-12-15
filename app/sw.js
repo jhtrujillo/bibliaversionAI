@@ -1,5 +1,5 @@
 /* BibliaversionAI · funcionamiento sin conexión */
-const VERSION = 'bv-v39';
+const VERSION = 'bv-v41';
 const BASE = new URL('./', self.registration.scope).pathname;
 const BASICOS = ['', 'assets/app.css?v=18', 'assets/app.js?v=18', 'assets/icono.svg', 'biblioteca.php', 'libros.php'].map((p) => BASE + p);
 

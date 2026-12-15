@@ -14,14 +14,28 @@ if (!$C) {
     pie();
     exit;
 }
+$pjId = preg_replace('/[^a-z0-9-]/', '', (string)($_GET['personaje'] ?? ''));
+$pj = $pjId !== '' ? personaje($pjId) : null;
+$pjVersos = $pj ? personaje_versos_capitulo($pj, $libro, $cap) : [];
+if ($pj && $pjVersos) {
+    $C['escenas'] = filtrar_escenas_por_versos($C['escenas'], $pjVersos);
+}
 $modo = ($_GET['modo'] ?? '') === 'corrido' ? 'corrido' : 'historias';
 $pos = posicion_en_plan($libro, $cap);
 $etapa = etapa_por_id($plan[$pos]['etapa'] ?? 1);
 $parteTxt = parte_nombre($etapa, $plan[$pos]['parte'] ?? null);
 $sig = $plan[$pos + 1] ?? null;
 $ant = $pos > 0 ? $plan[$pos - 1] : null;
+if ($pj) {
+    $rutaPj = personaje_apariciones($pj);
+    $idxPj = array_search($libro . ':' . $cap, $rutaPj, true);
+    $a = $idxPj !== false ? ($rutaPj[$idxPj - 1] ?? null) : null;
+    $s = $idxPj !== false ? ($rutaPj[$idxPj + 1] ?? null) : ($rutaPj[0] ?? null);
+    $ant = $a ? (function ($k) { [$l, $c] = explode(':', $k); return ['libro' => $l, 'cap' => (int)$c]; })($a) : null;
+    $sig = $s ? (function ($k) { [$l, $c] = explode(':', $k); return ['libro' => $l, 'cap' => (int)$c]; })($s) : null;
+}
 $cat = catalogo();
-$urlCap = fn($p, $m = null) => base_url('leer.php?libro=' . $p['libro'] . '&cap=' . $p['cap'] . ($m ? '&modo=' . $m : ''));
+$urlCap = fn($p, $m = null) => base_url('leer.php?libro=' . $p['libro'] . '&cap=' . $p['cap'] . ($m ? '&modo=' . $m : '') . ($pj ? '&personaje=' . rawurlencode($pj['id']) : ''));
 $sigNombre = $sig ? $cat[$sig['libro']]['nombre'] . ' ' . $sig['cap'] : '';
 
 $u = db_ok() ? usuario_actual() : null;
@@ -132,6 +146,12 @@ if ($modo === 'corrido') {
   </header>
   <div class="envoltura-lectura">
     <aside class="antes"><strong>Antes de leer</strong><p><?= md_inline($C['antes']) ?></p></aside>
+    <?php if ($pj): ?>
+      <div class="pj-lectura-aviso">
+        <span>Leyendo versículos de <strong><?= e($pj['nombre']) ?></strong><?= $pjVersos ? ' (' . count($pjVersos) . ')' : '' ?></span>
+        <span><a href="<?= e(personaje_url($pj['id'])) ?>">Su ficha</a> · <a href="<?= e(base_url('leer.php?libro=' . $libro . '&cap=' . $cap . '&modo=corrido')) ?>">Capítulo completo</a></span>
+      </div>
+    <?php endif; ?>
     <?php if ($expl): ?><p class="aviso-explica"><span aria-hidden="true">?</span> Toca cualquier versículo para ver qué significa.</p><?php endif; ?>
     <div class="texto-biblico">
       <?php foreach ($C['escenas'] as $esc): if (str_ends_with($esc['titulo'], '(continúa)')): ?>
@@ -234,6 +254,12 @@ cabecera($titulo, ['activo' => 'leer', 'clase' => 'pagina-historias', 'sin_barra
             <?php if ($tieneOriginal && $esc['primer_verso']): ?><button type="button" class="boton-redondo boton-borde boton-heb" data-original-abrir="<?= (int)$esc['primer_verso'] ?>" aria-label="Ver esta escena en <?= $idiomaOrig ?> original" title="Ver en <?= $idiomaOrig ?>"><?= $letraOrig ?></button><?php endif; ?>
             <button type="button" class="boton-redondo boton-borde" data-compartir="<?= (int)$esc['primer_verso'] ?>" aria-label="Compartir un versículo de esta escena"><?= icono('compartir', 18) ?></button>
           </div>
+          <?php if ($pj && $t['n'] === 1): ?>
+            <div class="pj-lectura-aviso">
+              <span>Versículos de <strong><?= e($pj['nombre']) ?></strong><?= $pjVersos ? ' (' . count($pjVersos) . ')' : '' ?></span>
+              <span><a href="<?= e(personaje_url($pj['id'])) ?>">Su ficha</a> · <a href="<?= e(base_url('leer.php?libro=' . $libro . '&cap=' . $cap)) ?>">Capítulo completo</a></span>
+            </div>
+          <?php endif; ?>
           <div class="texto-biblico"><?= bloque_escena_html($esc) ?></div>
         </div>
       </section>

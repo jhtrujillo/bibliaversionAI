@@ -17,8 +17,13 @@
   <div class="opciones opciones-3" role="group" aria-label="Tema">
     <button type="button" data-tema="claro">Claro</button><button type="button" data-tema="sepia">Sepia</button><button type="button" data-tema="oscuro">Oscuro</button>
   </div>
+  <p class="sobretitulo">Fondo de color</p>
+  <div class="opciones opciones-4" role="group" aria-label="Fondo de color">
+    <button type="button" data-fondo="color">De color</button><button type="button" data-fondo="suave">Suave</button><button type="button" data-fondo="neutro">Neutro</button><button type="button" data-fondo="oscuro">Oscuro</button>
+  </div>
   <button type="button" class="boton boton-claro boton-ancho" data-interlineal-toggle aria-pressed="false" hidden>Hebreo bajo cada versículo: no</button>
   <button type="button" class="boton boton-claro boton-ancho" data-animaciones-toggle>Animaciones: activadas</button>
+  <button type="button" class="boton boton-claro boton-ancho" data-ilustraciones-toggle aria-pressed="true">Ilustración de fondo: visible</button>
   <form method="dialog"><button class="boton boton-oscuro boton-ancho">Listo</button></form>
 </dialog>
 
@@ -50,8 +55,15 @@
 </dialog>
 
 <dialog id="dlg-verso" class="hoja hoja-verso" aria-labelledby="dlg-verso-ref">
-  <div class="hoja-tirador" aria-hidden="true"></div>
-  <p class="sobretitulo" id="dlg-verso-ref" data-verso-ref></p>
+  <div class="verso-cab">
+    <div class="hoja-tirador" aria-hidden="true"></div>
+    <div class="verso-cab-fila">
+      <button type="button" class="verso-nav" data-verso-ant aria-label="Versículo anterior"><?= icono('atras', 18) ?></button>
+      <h2 class="verso-ref" id="dlg-verso-ref" data-verso-ref></h2>
+      <button type="button" class="verso-nav" data-verso-sig aria-label="Versículo siguiente"><?= icono('adelante', 18) ?></button>
+      <button type="button" class="hoja-cerrar" aria-label="Cerrar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
   <blockquote class="verso-cita" data-verso-texto></blockquote>
   <div class="verso-explica" data-verso-explica hidden>
     <p class="sobretitulo">Qué significa · <span data-verso-explica-ref></span></p>

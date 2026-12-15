@@ -1,34 +1,37 @@
 # Eclesiastés 6
 
 ## v. 1
-El Maestro presenta otro mal que pesa sobre la humanidad. No es un caso raro: es algo que se repite en muchas vidas, y por eso vale la pena prestarle atención.
+El Maestro observa un mal común «bajo el sol» —la vida terrenal sin perspectiva eterna— que pesa sobre toda la humanidad. En Israel se asociaba la riqueza con la bendición directa, pero aquí advierte que tener bienes no garantiza paz interior. Esa carga señala nuestra necesidad de **Jesús, el Hijo de Dios**, quien vino a cargar con nuestro vacío y darnos descanso real. Cuando sientas que acumular logros no te llena, recuerda que solo Cristo da verdadero sentido a tu vida.
 
 ## v. 2
-Dios le da a alguien riquezas, bienes y honra, de modo que no le falta nada; sin embargo, no puede disfrutarlos, y otro se queda con todo. Tener y disfrutar son cosas distintas: **la capacidad de disfrutar también es un regalo de Dios** (Eclesiastés 5:19).
+El sabio describe la ironía de alguien a quien Dios da riquezas y honra, pero no capacidad de disfrutarlas; el hebreo *joli ra* («enfermedad maligna») resalta lo doloroso de dejarlo todo a un extraño. En el antiguo Oriente, perder el fruto del trabajo propio era símbolo de ruina. Esto recuerda que **solo Jesús, nuestro Salvador, transforma las bendiciones en gozo verdadero** cuando Él gobierna el corazón. Agradece hoy lo que tienes y pide a Dios un corazón contento en lugar de vivir obsesionado por acumular más.
 
 ## v. 3
-Tener cien hijos y vivir muchos años era, en esa cultura, la imagen de una vida bendecida. Pero si el alma nunca se sacia y ni siquiera recibe una sepultura digna, el Maestro dice que un niño que nació sin vida está mejor. Es una comparación fuerte para mostrar que vivir mucho no es lo mismo que vivir bien.
+En Israel, tener cien hijos y vivir muchos años representaba la máxima bendición, mientras quedar sin sepultura digna era una profunda deshonra. El Maestro afirma que, si el alma (*néfesh*) no se sacia de lo bueno, hasta un bebé nacido sin vida está mejor. Ningún éxito familiar basta sin **Jesús, el Pan de Vida**, único capaz de saciar el alma y darnos esperanza eterna. No midas tu valor por tu popularidad o años por delante, sino por caminar cada día cerca de Cristo.
 
-## vv. 4–5
-Ese niño vino y se fue sin ver el sol, y aun así «tiene más descanso» que el hombre insatisfecho. El Maestro no desprecia la vida; está mostrando cuánto pesa una existencia llena de cosas pero vacía de alegría.
+## v. 4
+El autor describe al niño nacido sin vida como alguien que llega como un suspiro (*hevel*, «humo») y parte a la oscuridad sin que su nombre sea recordado. En Israel, preservar el nombre familiar era vital, por lo que morir en el anonimato parecía trágico. Sin embargo, el evangelio asegura que **Jesús conoce por nombre a los suyos** y escribe su identidad en el libro de la vida. Aunque nadie note tus esfuerzos en el colegio o el trabajo, para Cristo eres valioso e inolvidable.
+
+## v. 5
+El Maestro añade que ese niño nunca vio el sol ni conoció las luchas del mundo, y aun así tiene más descanso (*nájat*) que el rico incapaz de disfrutar su vida. En la poesía hebrea, «ver el sol» equivale a vivir bajo los afanes terrenales. Esa sed de descanso apunta a **Jesús, quien prometió: «Vengan a mí todos los que están cansados y cargados, y yo los haré descansar»**. Si la ansiedad te roba la paz hoy, detente y entrega tus cargas a Cristo en oración.
 
 ## v. 6
-Aunque alguien viviera dos mil años sin disfrutar nada bueno, al final todos van al mismo lugar. Alargar la vida no resuelve el vacío. Jesús no vino a darnos solo más años, sino **vida en plenitud** (Juan 10:10).
+El autor usa una hipérbole al hablar de vivir «dos mil años» —el doble que los patriarcas de Génesis— para mostrar que muchos años sin disfrutar lo bueno no añaden sentido, pues todos van al mismo *Seol*. La longevidad sin propósito termina igual que una vida breve. Solo **Jesús venció la muerte con su resurrección**, abriendo la puerta a una vida eterna de gozo en Dios. Invierte tu juventud en conocer a Cristo, porque vivir muchos años sin Él no te dará plenitud.
 
 ## v. 7
-Todo el esfuerzo humano es para llenar la boca, pero el apetito nunca queda satisfecho. Comemos y volvemos a tener hambre; conseguimos algo y queremos más. Jesús dijo que no solo de pan vive el ser humano, sino de toda palabra que sale de la boca de Dios (Mateo 4:4).
+El Maestro resume el motor del esfuerzo humano: trabajar para llenar la boca, aunque el apetito —en hebreo *néfesh*, «garganta» o «deseo»— nunca queda satisfecho. En una sociedad agrícola donde el alimento exigía duro trabajo, esta imagen ilustraba la insaciabilidad del corazón. Esto anticipa a **Jesús, el Salvador, quien ofrece el agua viva y el pan que quitan para siempre la sed espiritual**. Cuando notes que un gusto o meta solo te deja queriendo más, busca primero tu satisfacción en Él.
 
 ## v. 8
-¿Qué ventaja tiene el sabio sobre el necio, o el pobre educado sobre los demás? Ante el hambre del alma, ni la sabiduría ni los buenos modales bastan. Todos necesitamos algo que venga de fuera de nosotros.
+El sabio plantea dos preguntas retóricas: ¿qué ventaja tiene el sabio sobre el necio, o el pobre que sabe comportarse ante los demás? En el Israel antiguo, la educación sapiencial prometía éxito social, pero el Maestro reconoce que ni la inteligencia ni los buenos modales garantizan plenitud. Esa limitación nos guía a **Jesús, la sabiduría de Dios encarnada**, en quien ricos y pobres hallan igual salvación. No confíes en tu talento ni en tu imagen para justificarte; descansa en la gracia de Cristo.
 
 ## v. 9
-Vale más disfrutar lo que tienes delante que andar persiguiendo deseos imposibles. Es un consejo muy actual: comparar tu vida con lo que ves en las pantallas te roba la alegría de lo real. Pablo aprendió a estar contento en cualquier situación (Filipenses 4:12).
+El Maestro aconseja disfrutar lo que se tiene delante de los ojos en vez de andar «vagando detrás de deseos» (*haloj néfesh*, una mente inquieta persiguiendo fantasías), pues eso es puro humo. La sabiduría bíblica valora el presente como regalo de Dios por encima de ilusiones irreales. **Jesús nos enseña a confiar en el Padre por el pan de cada día** y a vivir agradecidos sin afán. Deja de comparar tu vida con lo que ves en redes sociales y disfruta hoy lo que Dios puso en tus manos.
 
 ## v. 10
-Todo lo que existe ya tiene nombre, y se sabe bien lo que es el ser humano: no puede discutir con alguien más fuerte que él, es decir, con Dios. En lugar de discutir, Jesús nos mostró el camino de la confianza: «No se haga mi voluntad, sino la tuya» (Lucas 22:42).
+El autor recuerda que todo lo existente ya tiene nombre —sus límites fueron fijados por el Creador— y que el ser humano (*adam*, «hecho de tierra») no puede discutir con Alguien más fuerte. En el mundo antiguo, poner nombre implicaba autoridad soberana de Jehová sobre la historia. Frente a esa distancia infinita, **Jesús, el Hijo de Dios, se hizo humano para reconciliarnos con el Padre**. Cuando no entiendas por qué ocurre algo, cambia las quejas contra Dios por confianza humilde en su amor.
 
 ## v. 11
-Cuantas más palabras se dicen, más humo se produce. Discutir y quejarse mucho no cambia la realidad. A veces la respuesta más sabia es el silencio humilde delante de Dios.
+El Maestro señala que cuantas más palabras y reclamos se multiplican frente al misterio de la vida, más humo (*hevel*) se produce y menos ganancia se obtiene. En la tradición sapiencial, debatir sin medida contra Dios solo aumenta la confusión. **Jesús, la Palabra viva de Dios**, nos invita a acercarnos con oraciones sencillas, sabiendo que el Padre conoce nuestras necesidades. Antes de desahogarte con discursos llenos de frustración, guarda silencio y escucha la voz de Cristo en su Palabra.
 
 ## v. 12
-El capítulo termina con dos preguntas: ¿quién sabe qué es lo mejor para nuestra vida, que pasa como una sombra?, y ¿quién sabe lo que vendrá después? Bajo el sol no hay respuesta. Jesús dice: «Yo soy el camino, la verdad y la vida» (Juan 14:6); él conoce lo que es mejor y lo que viene después.
+El capítulo cierra con dos preguntas humildes: ¿quién sabe qué es lo mejor durante esta vida que pasa como una sombra (*katsel*), y quién puede predecir lo que vendrá después? La sombra que desaparece al atardecer ilustraba en Israel nuestra brevedad y falta de control. Precisamente por no ver el mañana, necesitamos a **Jesús, el Señor de la historia y la resurrección**, quien sí conoce el porvenir y nos sostiene. Vive hoy sin miedo al futuro, sabiendo que tu vida está segura en las manos de Cristo.

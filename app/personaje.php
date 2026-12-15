@@ -21,7 +21,10 @@ $otros = array_merge(array_values(array_filter($otros, fn($k) => !in_array(explo
 $clave = personaje_clave($p);
 $esHebreo = (bool)preg_match('/\p{Hebrew}/u', $p['original']);
 $primer = $p['historia'][0] ?? ($apar[0] ?? null);
-$urlCap = function (string $k): string { [$l, $c] = explode(':', $k); return base_url('leer.php?libro=' . $l . '&cap=' . $c); };
+$primerLectura = null;
+foreach ($p['historia'] as $hk) if (in_array($hk, $apar, true)) { $primerLectura = $hk; break; }
+if (!$primerLectura) $primerLectura = $apar[0] ?? $primer;
+$urlCap = function (string $k) use ($p): string { [$l, $c] = explode(':', $k); return base_url('leer.php?libro=' . $l . '&cap=' . $c . '&personaje=' . rawurlencode($p['id'])); };
 
 // ---------- Vista narrativa: «Su historia» ----------
 if (($_GET['ver'] ?? '') === 'historia' && $p['relato']) {
@@ -115,12 +118,12 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
 
   <div class="envoltura-lectura pj-cuerpo">
     <?php if ($primer): ?>
-    <section class="pj-avance" data-pj-caps="<?= e(json_encode($p['historia'] ?: [$primer])) ?>">
+    <section class="pj-avance" data-pj-id="<?= e($p['id']) ?>" data-pj-caps="<?= e(json_encode(array_values(array_intersect($p['historia'], $apar)) ?: ($p['historia'] ?: [$primerLectura]))) ?>">
       <?php if ($p['relato']): ?>
       <a class="boton boton-grande pj-leer" href="<?= e(personaje_url($p['id']) . '&ver=historia') ?>">Leer su historia <?= icono('flecha', 18) ?></a>
-      <a class="pj-leer-biblia" href="<?= e($urlCap($primer)) ?>" data-pj-leer>O lee sus capítulos en la Biblia →</a>
+      <a class="pj-leer-biblia" href="<?= e($urlCap($primerLectura)) ?>" data-pj-leer>O lee sus capítulos en la Biblia →</a>
       <?php else: ?>
-      <a class="boton boton-grande pj-leer" href="<?= e($urlCap($primer)) ?>" data-pj-leer>Leer sus capítulos en la Biblia <?= icono('flecha', 18) ?></a>
+      <a class="boton boton-grande pj-leer" href="<?= e($urlCap($primerLectura)) ?>" data-pj-leer>Leer sus capítulos en la Biblia <?= icono('flecha', 18) ?></a>
       <?php endif; ?>
       <?php if (count($p['historia']) > 1): ?>
       <div class="pj-avance-fila"><span>Tu avance</span><span data-pj-leidos>0 de <?= count($p['historia']) ?> capítulos</span></div>
@@ -149,6 +152,104 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
         <?php endforeach; ?>
       </ol>
     </section>
+    <?php endif; ?>
+
+    <?php
+    $arbol = personaje_arbol_genealogico($p, 1);
+    if ($arbol['asc'] || $arbol['desc']):
+      $etiquetaGen = function (int $g): string {
+          if ($g < 0) return [-1 => 'Padres / Antepasados', -2 => 'Abuelos / Anteriores', -3 => 'Bisabuelos / Anteriores'][$g] ?? 'Generación -' . abs($g);
+          if ($g > 0) return [1 => 'Hijos / Descendientes', 2 => 'Nietos / Posteriores', 3 => 'Bisnietos / Posteriores'][$g] ?? 'Generación +' . $g;
+          return 'Protagonista';
+      };
+      $renderNodo = function (array $n, string $extra = '', bool $esHijo = true, int $gen = 0): string {
+          $exp = !empty($n['mas_asc']) || !empty($n['mas_desc']);
+          $tag = $n['id'] ? 'a href="' . e(personaje_url($n['id'])) . '"' : ($exp ? 'button type="button"' : 'span');
+          $cierre = $n['id'] ? 'a' : ($exp ? 'button' : 'span');
+          $attrs = 'class="pj-arbol-nodo' . ($extra ? ' ' . $extra : '') . '" data-key="' . e($n['key']) . '" data-gen="' . $gen . '"' . ($exp ? ' data-mas="1"' : '');
+          if (!empty($n['enlaces'])) $attrs .= ' data-enlaces="' . e(json_encode($n['enlaces'])) . '" data-dir="' . ($esHijo ? 'desc' : 'asc') . '"';
+          $badge = $exp ? '<span class="pj-arbol-mas" aria-label="Tiene más familiares">+</span>' : '';
+          return '<' . $tag . ' ' . $attrs . '><span class="pj-avatar pj-avatar-chico" aria-hidden="true">' . e(iniciales($n['nombre'])) . '</span><span class="pj-arbol-txt"><b>' . e($n['nombre']) . '</b>' . (!empty($n['rel']) ? '<small>' . e($n['rel']) . '</small>' : '') . '</span>' . $badge . '</' . $cierre . '>';
+      };
+      $renderArbol = function (array $arb, int $limite) use ($p, $etiquetaGen, $renderNodo): string {
+          $ascKeys = array_slice(array_keys($arb['asc']), 0, $limite);
+          $ascOrden = array_reverse($ascKeys, true);
+          $descKeys = array_slice(array_keys($arb['desc']), 0, $limite);
+          ob_start();
+          ?>
+          <div class="pj-arbol" data-pj-arbol>
+            <svg class="pj-arbol-svg" aria-hidden="true"></svg>
+            <?php foreach ($ascOrden as $g): ?>
+              <div class="pj-arbol-nivel">
+                <div class="pj-arbol-fila"><?php foreach ($arb['asc'][$g] as $n) echo $renderNodo($n, '', false, -$g); ?></div>
+              </div>
+            <?php endforeach; ?>
+            <div class="pj-arbol-nivel pj-arbol-centro">
+              <div class="pj-arbol-fila">
+                <span class="pj-arbol-nodo pj-arbol-actual" data-key="<?= e($p['id']) ?>" data-gen="0">
+                  <span class="pj-avatar pj-avatar-chico" aria-hidden="true"><?= e(iniciales($p['nombre'])) ?></span>
+                  <span class="pj-arbol-txt"><b><?= e($p['nombre']) ?></b></span>
+                </span>
+                <?php foreach ($arb['parejas'] as $par) echo $renderNodo($par, 'pj-arbol-pareja', true, 0); ?>
+              </div>
+            </div>
+            <?php foreach ($descKeys as $g): ?>
+              <div class="pj-arbol-nivel">
+                <div class="pj-arbol-fila"><?php foreach ($arb['desc'][$g] as $n) echo $renderNodo($n, '', true, $g); ?></div>
+              </div>
+            <?php endforeach; ?>
+          </div>
+          <?php
+          return (string)ob_get_clean();
+      };
+    ?>
+    <section class="pj-arbol-sec" aria-label="Árbol genealógico">
+      <div class="pj-arbol-cab">
+        <div>
+          <h2>Ascendencia y descendencia</h2>
+          <p class="ayuda" style="margin:4px 0 0">Toca un nombre para ver su ficha, o explora el árbol paso a paso.</p>
+        </div>
+        <button type="button" class="boton boton-pequeno boton-claro" data-abrir="dlg-arbol">Explorar árbol →</button>
+      </div>
+      <?= $renderArbol($arbol, 1) ?>
+    </section>
+    <dialog id="dlg-arbol" class="hoja-lateral" aria-labelledby="dlg-arbol-tit" data-arbol-inicial="<?= e($p['id']) ?>">
+      <div class="hoja-lat-cab">
+        <div style="display:flex;align-items:center;gap:10px">
+          <button type="button" class="boton-redondo" data-arbol-atras hidden aria-label="Reiniciar árbol"><?= icono('atras', 18) ?></button>
+          <div>
+            <p class="sobretitulo">Árbol genealógico interactivo</p>
+            <h2 id="dlg-arbol-tit"><?= e($p['nombre']) ?></h2>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <button type="button" class="boton boton-pequeno" data-arbol-guardar>Guardar</button>
+          <span class="pj-arbol-descarga">
+            <select data-arbol-formato aria-label="Formato de descarga">
+              <option value="svg">SVG</option>
+              <option value="png">PNG</option>
+              <option value="jpg">JPG</option>
+            </select>
+            <button type="button" class="boton boton-pequeno boton-claro" data-arbol-descargar>Descargar</button>
+          </span>
+          <button type="button" class="boton boton-pequeno boton-claro" data-arbol-ampliar aria-pressed="false">Ampliar</button>
+          <a class="boton boton-pequeno boton-claro" data-arbol-ficha href="<?= e(personaje_url($p['id'])) ?>">Ver ficha →</a>
+          <form method="dialog"><button class="boton-redondo" aria-label="Cerrar panel"><?= icono('cerrar', 18) ?></button></form>
+        </div>
+      </div>
+      <div class="pj-arbol-herramientas">
+        <p class="ayuda" data-arbol-resumen style="margin:0">Toca <strong>+</strong>/<strong>−</strong> para desplegar u ocultar, o arrastra cualquier nombre para moverlo.</p>
+        <div class="pj-arbol-zoom">
+          <button type="button" class="boton-redondo" data-arbol-zoom="-0.15" aria-label="Alejar">−</button>
+          <span data-arbol-zoom-pct>100%</span>
+          <button type="button" class="boton-redondo" data-arbol-zoom="0.15" aria-label="Acercar">+</button>
+          <button type="button" class="boton boton-pequeno boton-claro" data-arbol-mostrar hidden>Mostrar ocultos (<span data-arbol-ocultos-n>0</span>)</button>
+          <button type="button" class="boton boton-pequeno boton-claro" data-arbol-ajustar>Ajustar</button>
+          <button type="button" class="boton boton-pequeno boton-claro" data-arbol-reorganizar>Reorganizar</button>
+        </div>
+      </div>
+      <div class="hoja-lat-cuerpo" data-arbol-cuerpo><?= $renderArbol($arbol, 1) ?></div>
+    </dialog>
     <?php endif; ?>
 
     <?php if ($p['familia']): ?>

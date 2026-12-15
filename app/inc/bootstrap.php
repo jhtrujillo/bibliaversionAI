@@ -107,7 +107,7 @@ function es_moderador(?array $u): bool {
 }
 
 function preferencias_usuario(?array $u): array {
-    $p = ['tamano' => 18, 'tema' => 'claro', 'animaciones' => 1];
+    $p = ['tamano' => 18, 'tema' => 'sepia', 'animaciones' => 1];
     if ($u) {
         $st = db()->prepare('SELECT tamano, tema, animaciones FROM preferencias WHERE usuario_id = ?');
         $st->execute([$u['id']]);

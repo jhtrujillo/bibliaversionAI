@@ -1,59 +1,55 @@
 # Eclesiastés 1
 
 ## v. 1
-El libro se presenta como las palabras del Maestro (*Qohélet*), alguien que reúne a la gente para enseñarle. Se describe como hijo de David y rey en Jerusalén; por eso tradicionalmente se ha pensado en Salomón, aunque el libro nunca dice su nombre. Lo importante es su perfil: alguien con todo el poder, la riqueza y la sabiduría para buscar el sentido de la vida.
+El autor se presenta a sus lectores en Israel como *Qohélet*, «el Maestro» (de *qahal*, «asamblea»), un rey sabio de la línea de David en Jerusalén, tradicionalmente identificado con Salomón. Esta introducción real anticipa al verdadero **Hijo de David**, Jesucristo, quien no solo enseña con sabiduría humana limitada, sino que es la Sabiduría eterna de Dios hecha persona. Cuando escuches consejos hoy, recuerda que solo la Palabra de Jesús tiene autoridad definitiva para guiar tu vida.
 
 ## v. 2
-Es la frase que resume todo el libro. La palabra hebrea *hével* significa «vapor» o «aliento»: algo real, pero que no puedes agarrar. Repetirla es la forma hebrea de decir «lo más pasajero de todo». No dice que la vida sea mala, sino que, vista sin Dios, **se escapa entre los dedos**. Pablo retoma esta idea en Romanos 8:20 y anuncia que no es el final: en Cristo, la creación será liberada.
+El Maestro abre su discurso con la palabra clave *hével* («vapor» o «puro humo»), repitiéndola cinco veces en hebreo para mostrar que toda existencia sin Dios se desvanece rápido. Este vacío universal revela nuestra necesidad urgente de **Jesús, el Salvador**, quien vino a rescatar al mundo de su futilidad y darnos una esperanza que no se evapora. No pongas tu felicidad en logros o tendencias que mañana desaparecerán como neblina.
 
 ## v. 3
-Aquí está la gran pregunta del libro: después de tanto esfuerzo, ¿qué **ganancia** queda? La palabra *yitrón* era un término de negocios: lo que te queda limpio después de pagar todo. «Bajo el sol» describe la vida mirada solo desde la tierra. En Cristo hay una respuesta: el trabajo hecho para el Señor no es en vano (1 Corintios 15:58).
+Dirigiéndose a quienes buscan sentido en sus metas, el Maestro usa el término comercial *yitrón* («ganancia neta») para preguntar qué queda realmente después de tanto desgaste «bajo el sol». La respuesta apunta a **Cristo**, porque fuera de Él ninguna ganancia terrenal sobrevive a la muerte, mientras que en Él nuestro esfuerzo cobra valor eterno. Evalúa hoy si estás gastando tus mejores energías en metas pasajeras o en lo que permanece para Dios.
 
 ## v. 4
-Las personas pasan y la tierra sigue igual. Una generación muere, otra nace, y el mundo parece no notarlo. Es una forma honesta de decir que somos muy breves. La Biblia no esconde esa fragilidad: la pone delante de nosotros para que busquemos lo que dura.
+El sabio observa a la sociedad israelita y contrasta la brevedad de las generaciones humanas con la permanencia de la tierra física. Frente a este ciclo donde todos mueren, **Jesús, el Hijo de Dios**, venció la tumba para ofrecernos una vida que no termina y una nueva creación eterna. Aprovecha tu juventud para construir tu vida sobre Cristo, en lugar de vivir como si este mundo fuera para siempre.
 
 ## v. 5
-El sol sale, se pone y «vuelve corriendo» a su lugar para empezar otra vez. La imagen es la de alguien que corre sin descanso y nunca llega. Así se siente la rutina cuando no tiene un propósito más grande que ella misma.
+Con lenguaje poético, el Maestro describe el recorrido diario del sol en el cielo de Israel como un corredor incansable que vuelve siempre al punto de partida. Este ciclo repetitivo muestra que la naturaleza por sí sola no ofrece salvación, señalando hacia **Jesús, la luz del mundo**, quien ilumina con un propósito nuevo cada amanecer. Empieza tu día buscando primero a Cristo para que tu rutina no se sienta vacía.
 
 ## v. 6
-El viento parece libre, pero también da vueltas y regresa por el mismo camino. En hebreo, la palabra *rúaj* puede significar viento, aliento o espíritu, y el libro jugará con esa idea cuando hable de «atrapar el viento» (v. 14).
+El autor usa el movimiento constante del viento (*rúaj*) entre el sur y el norte para ilustrar una vida que gira sin llegar a ningún destino nuevo. Solo **Jesús** tiene autoridad sobre los vientos y puede calmar el alma inquieta con la paz que el mundo no puede dar. Si sientes que das vueltas en los mismos problemas, entrégale el control de tu rumbo a Cristo.
 
 ## v. 7
-Los ríos llevan su agua al mar sin parar, y el mar nunca se llena. Es una imagen del corazón humano: siempre recibe y nunca queda satisfecho. Jesús usó una imagen parecida cuando prometió un agua con la que ya no se vuelve a tener sed (Juan 4:14).
+En la geografía de Israel, los ríos fluyen continuamente hacia el mar sin llenarlo jamás, lo que sirve al Maestro para retratar el deseo insaciable del corazón humano. Ninguna experiencia terrenal llena ese vacío, porque fuimos creados para **Jesús, el agua viva**, el único que satisface nuestra sed espiritual para siempre. Deja de buscar plenitud en distracciones o relaciones pasajeras y acércate a Cristo.
 
 ## v. 8
-Todo cansa, y aun así el ojo quiere ver más y el oído quiere oír más. Es una descripción exacta de lo que pasa hoy con las pantallas: cuanto más consumimos, menos satisfechos quedamos. El problema no es lo que vemos, sino esperar que llene **un vacío que solo Dios puede llenar**.
+El Maestro explica a sus oyentes que la vista y el oído humanos nunca se sacian, reflejando un cansancio profundo que las palabras no alcanzan a describir. Esta insatisfacción constante prepara el corazón para recibir a **Jesús**, cuya gracia es suficiente y trae verdadero descanso a quienes están agotados de buscar. Pon un límite saludable a lo que consumes en pantallas hoy y descansa en la presencia de Cristo.
 
 ## v. 9
-«No hay nada nuevo bajo el sol»: la historia se repite, y el ser humano también, con los mismos deseos y los mismos errores. Pero fíjate en el detalle: *bajo el sol*. La resurrección de Jesús fue algo verdaderamente nuevo que vino de Dios, y por eso él puede decir: «Yo hago nuevas todas las cosas» (Apocalipsis 21:5).
+Reflexionando sobre la historia humana, el sabio concluye que los patrones de pecado, ambición y rutina se repiten generación tras generación «bajo el sol». La única ruptura real de este ciclo viene de **Jesús, el Salvador**, quien hace nuevas todas las cosas mediante su cruz y resurrección. Cuando sientas que nada cambia en tu vida, recuerda que en Cristo siempre hay un nuevo comienzo.
 
 ## v. 10
-Muchas cosas que nos parecen novedades en realidad ya existían de otra forma. Cambia la tecnología, pero no el corazón humano. Por eso la Biblia, aunque es antigua, sigue hablando con tanta claridad a nuestra vida.
+El Maestro desafía a quienes presumen de haber descubierto algo inédito en su época, recordándoles que todo ya existió en los siglos pasados. Lo verdaderamente nuevo no surge del ingenio humano sino de lo alto, en **Jesús**, quien inauguró el nuevo pacto con su propia sangre. No te dejes deslumbrar por modas pasajeras que prometen felicidad sin Dios.
 
 ## v. 11
-Nadie recuerda a los que vivieron antes, y a nosotros también nos olvidarán. Suena duro, pero libera: no tienes que vivir para que te recuerden. Lo que de verdad importa es **ser conocido por Dios**, que nunca olvida a los suyos.
+El sabio advierte a sus lectores que la fama humana es frágil, pues la memoria de las generaciones pasadas y futuras termina borrándose con el tiempo. Sin embargo, quienes confían en **Jesús, el Hijo de Dios**, tienen sus nombres escritos en el libro de la vida y jamás serán olvidados por el Padre. Busca la aprobación de Dios en lo secreto antes que los aplausos temporales de la gente.
 
 ## v. 12
-El Maestro vuelve a presentarse, ahora para contar su experimento. Como rey tenía recursos y tiempo para investigarlo todo. Lo que sigue es el informe de alguien que pudo probar lo que la mayoría solo imagina.
+El Maestro reafirma su autoridad histórica como rey sobre Israel en Jerusalén para dejar claro que habla desde la cima del poder y no desde la envidia. Su testimonio real señala por contraste a **Jesús, el Rey perfecto**, quien descendió de su gloria celestial para servirnos y salvarnos. Usa cualquier influencia o liderazgo que tengas hoy para servir a otros como lo hizo Cristo.
 
 ## v. 13
-Se propuso investigar con sabiduría todo lo que pasa en el mundo, y lo describe como una tarea pesada que Dios les dio a los seres humanos. Dios sigue presente en su relato: querer entender la vida no es malo, pero el Maestro descubrirá que entenderla no basta para que tenga sentido.
+Como gobernante investigador, el sabio confiesa que analizar la vida humana es una tarea pesada impuesta por Dios para mostrar nuestros límites. Esta carga intelectual nos recuerda que no podemos salvarnos por cuenta propia, sino que dependemos de **Jesús**, quien nos invita a llevar su yugo ligero. Cuando el estudio o las preguntas difíciles te abrumen, lleva tus dudas a Cristo en oración.
 
 ## v. 14
-Su conclusión es fuerte: todo lo que se hace bajo el sol es como humo, como querer atrapar el viento. Puedes perseguirlo, pero nunca lo tendrás en la mano. Es lo que se siente cuando persigues algo creyendo que por fin te va a llenar.
+Tras examinar toda actividad humana bajo el sol, el Maestro la resume como *reut rúaj*, una expresión hebrea que significa «intentar atrapar el viento». Todo esfuerzo que excluye a Dios se escapa de las manos, por eso **Jesús** nos llama a invertir nuestra vida en su Reino eterno, que nunca se pierde. Revisa tus prioridades de esta semana y asegúrate de no estar persiguiendo viento.
 
 ## v. 15
-Este versículo es un refrán: «lo torcido no se puede enderezar, y lo que falta no se puede contar». El Maestro habla de los límites humanos. Con estudio, esfuerzo o buenas intenciones podemos ver lo que está mal en el mundo y en nosotros mismos, pero **no lo podemos arreglar de raíz**. Es como querer contar algo que no está: por más que te esfuerces, el número no aparece.
-
-¿Significa que no hay solución? No. El Maestro habla «bajo el sol», es decir, de lo que el ser humano puede hacer por sí solo. Él mismo dirá más adelante que lo torcido está en manos de Dios (Eclesiastés 7:13). Y Dios prometió hacerlo: «lo torcido se enderezará» (Isaías 40:4), una promesa que se aplicó a la llegada de Jesús (Lucas 3:5).
-
-Jesús lo mostró de forma literal: sanó a una mujer que llevaba dieciocho años encorvada, y «al instante la mujer se enderezó» (Lucas 13:13). Lo que tú no puedes enderezar —tu pasado, tus heridas, tu pecado—, **él sí puede**. Y lo que te falta, él lo completa: en él estamos completamente llenos (Colosenses 2:10). Lo imposible para nosotros es posible para Dios (Lucas 18:27).
+Con un proverbio breve, el Maestro reconoce ante su audiencia que la sabiduría humana es incapaz de enderezar lo torcido del mundo caído ni de suplir lo que falta. Solo **Jesús, el Mesías**, puede enderezar el corazón humano torcido por el pecado y completar nuestra vida con su justicia. No intentes arreglar tus fallas solo con fuerza de voluntad; pídele a Cristo que te transforme.
 
 ## v. 16
-El Maestro se evalúa a sí mismo: nadie antes que él había reunido tanta sabiduría y conocimiento. No es solo orgullo; es su manera de decir que su conclusión no viene de alguien ignorante. Si él, con todo lo que sabía, no encontró sentido por ese camino, nadie lo encontrará así.
+El rey recuerda en su diario que superó en conocimiento a todos los gobernantes anteriores de Jerusalén, acumulando una sabiduría legendaria en el antiguo Oriente. Aun así, su mente brillante no bastó para redimir su alma, recordándonos que **Jesús es mayor que Salomón** y es la única fuente de salvación. Valora tu educación, pero recuerda que conocer a Cristo vale infinitamente más que cualquier título.
 
 ## v. 17
-Quiso conocer la sabiduría y también su contrario, la locura y la necedad, para comparar los dos caminos. Y llegó a la misma conclusión: también eso es como querer atrapar el viento. Ni el camino «correcto» ni el «loco» llenan el corazón si Dios no está en el centro.
+En su experimento filosófico, el Maestro comparó la sabiduría práctica con la necedad moral, descubriendo que investigarlas sin Dios también resulta frustrante como perseguir el viento. La verdadera comprensión no nace de probar el error, sino de seguir a **Jesús, el camino, la verdad y la vida**. No necesitas experimentar el pecado para aprender; confía en la guía fiel de Cristo desde joven.
 
 ## v. 18
-Más sabiduría trae más frustración, y más conocimiento, más dolor: cuanto más entiendes el mundo, más ves lo que está mal. Por eso el conocimiento solo no salva. Pablo dice que en Cristo están escondidos todos los tesoros de la sabiduría (Colosenses 2:3): la sabiduría que buscaba el Maestro tiene **nombre y rostro**.
+El Maestro cierra su introducción advirtiendo que acumular conocimiento sin Dios aumenta la frustración (*kaas*) y el dolor (*majov*) al ver un mundo roto sin solución. Esa lucidez dolorosa solo encuentra consuelo en **Jesús**, el Varón de dolores que cargó nuestro sufrimiento en la cruz para darnos esperanza. Si entender los problemas del mundo te entristece, ora con fe sabiendo que Cristo traerá restauración total.

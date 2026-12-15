@@ -38,7 +38,7 @@ CREATE TABLE IF NOT EXISTS accesos (
 CREATE TABLE IF NOT EXISTS preferencias (
   usuario_id INT UNSIGNED NOT NULL,
   tamano TINYINT UNSIGNED NOT NULL DEFAULT 18,
-  tema ENUM('claro','sepia','oscuro') NOT NULL DEFAULT 'claro',
+  tema ENUM('claro','sepia','oscuro') NOT NULL DEFAULT 'sepia',
   animaciones TINYINT(1) NOT NULL DEFAULT 1,
   actualizado DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (usuario_id),
@@ -189,4 +189,14 @@ CREATE TABLE IF NOT EXISTS dispositivos (
   UNIQUE KEY uq_dispositivos_selector (selector),
   KEY ix_dispositivos_usuario (usuario_id),
   CONSTRAINT fk_disp_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Árboles genealógicos personalizados (solo los ve su autor)
+CREATE TABLE IF NOT EXISTS arboles_usuario (
+  usuario_id INT UNSIGNED NOT NULL,
+  personaje_id VARCHAR(60) NOT NULL,
+  estado MEDIUMTEXT NOT NULL,
+  actualizado DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (usuario_id, personaje_id),
+  CONSTRAINT fk_arb_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

@@ -117,6 +117,50 @@ function personaje_apariciones(array $p): array {
     return $a ?: $p['historia'];
 }
 
+/** Versículos donde aparece cada personaje por capítulo (_apariciones_versos.json). */
+function personajes_apariciones_versos(): array {
+    static $av = null;
+    if ($av !== null) return $av;
+    $f = personajes_dir() . '/_apariciones_versos.json';
+    $j = is_file($f) ? json_decode((string)file_get_contents($f), true) : null;
+    return $av = is_array($j) ? $j : [];
+}
+
+function personaje_versos_capitulo(array $p, string $libro, int $cap): array {
+    $vs = personajes_apariciones_versos()[$p['id']][$libro . ':' . $cap] ?? [];
+    return is_array($vs) ? array_map('intval', $vs) : [];
+}
+
+/** Filtra las escenas de un capítulo para conservar solo los versículos indicados. */
+function filtrar_escenas_por_versos(array $escenas, array $versosPermitidos): array {
+    if (!$versosPermitidos) return $escenas;
+    $set = array_flip($versosPermitidos);
+    $out = [];
+    foreach ($escenas as $esc) {
+        $htmls = []; $versos = [];
+        foreach ($esc['html'] as $h) {
+            $partes = preg_split('/(<sup class="v" id="v\d+" data-v="(\d+)">\d+<\/sup>)/u', $h, -1, PREG_SPLIT_DELIM_CAPTURE);
+            if (count($partes) === 1) continue;
+            $buf = '';
+            for ($i = 1; $i < count($partes); $i += 3) {
+                $n = (int)$partes[$i + 1];
+                if (!isset($set[$n])) continue;
+                $buf .= ($buf !== '' ? ' ' : '') . $partes[$i] . trim($partes[$i + 2] ?? '');
+                $versos[] = $n;
+            }
+            if ($buf !== '') $htmls[] = $buf;
+        }
+        if ($htmls) {
+            $esc['html'] = $htmls;
+            $esc['versos'] = array_values(array_unique($versos));
+            $esc['primer_verso'] = $esc['versos'][0];
+            $esc['ultimo_verso'] = end($esc['versos']);
+            $out[] = $esc;
+        }
+    }
+    return $out ?: $escenas;
+}
+
 /** Personajes que aparecen en un capítulo, en orden de la línea de tiempo. */
 function personajes_en_capitulo(string $libro, int $cap): array {
     $k = $libro . ':' . $cap;
@@ -159,4 +203,106 @@ function personaje_clave(array $p): ?array {
     if (!$C) return null;
     $t = texto_verso($C, $v);
     return $t === '' ? null : ['ref' => (catalogo()[$l]['nombre'] ?? $l) . ' ' . $c . ':' . $v, 'texto' => $t, 'url' => base_url('leer.php?libro=' . $l . '&cap=' . $c . '&modo=corrido#v' . $v)];
+}
+
+/** Grafo genealógico completo (padres, hijos, parejas y nombres) cacheado en memoria. */
+function personaje_grafo_genealogico(): array {
+    static $cache = null;
+    if ($cache !== null) return $cache;
+    $todos = personajes();
+    $padresDe = [];
+    $hijosDe = [];
+    $parejasDe = [];
+    $nombres = [];
+
+    $agregar = function (&$mapa, string $origen, string $destRaw, string $rel) use ($todos, &$nombres): void {
+        $slug = mb_strtolower(trim($destRaw));
+        $existe = isset($todos[$slug]);
+        $key = $existe ? $slug : 'ext:' . $slug;
+        $nombre = $existe ? $todos[$slug]['nombre'] : trim($destRaw);
+        $nombres[$key] = $nombre;
+        if (!isset($mapa[$origen][$key])) {
+            $mapa[$origen][$key] = ['key' => $key, 'id' => $existe ? $slug : null, 'nombre' => $nombre, 'rel' => $rel];
+        }
+    };
+
+    $lineaBiblica = require __DIR__ . '/genealogia_biblica.php';
+    foreach ($lineaBiblica as [$pRaw, $hRaw, $rel]) {
+        $pSlug = mb_strtolower(trim($pRaw));
+        $hSlug = mb_strtolower(trim($hRaw));
+        $pKey = isset($todos[$pSlug]) ? $pSlug : 'ext:' . $pSlug;
+        $hKey = isset($todos[$hSlug]) ? $hSlug : 'ext:' . $hSlug;
+        $nombres[$pKey] = isset($todos[$pSlug]) ? $todos[$pSlug]['nombre'] : $pRaw;
+        $nombres[$hKey] = isset($todos[$hSlug]) ? $todos[$hSlug]['nombre'] : $hRaw;
+        $agregar($hijosDe, $pKey, $hRaw, $rel);
+        $agregar($padresDe, $hKey, $pRaw, 'Padre/Madre');
+    }
+
+    foreach ($todos as $id => $pj) {
+        $nombres[$id] = $pj['nombre'];
+        foreach ($pj['familia'] as $f) {
+            $rel = mb_strtolower($f['rel']);
+            $dest = trim($f['id']);
+            if ($dest === '') continue;
+            $destSlug = mb_strtolower($dest);
+            $destKey = isset($todos[$destSlug]) ? $destSlug : 'ext:' . $destSlug;
+            if (preg_match('/\b(padre|madre)\b/u', $rel) && !preg_match('/\b(suegr|adoptiv|espiritual|de su hijo|de su hija)\b/u', $rel)) {
+                $agregar($padresDe, $id, $dest, $f['rel']);
+                $agregar($hijosDe, $destKey, $id, 'Hijo/a');
+            } elseif (preg_match('/\b(hijo|hija)\b/u', $rel) && !preg_match('/\b(de su hijo|de su hija|en la fe)\b/u', $rel)) {
+                $agregar($hijosDe, $id, $dest, $f['rel']);
+                $agregar($padresDe, $destKey, $id, 'Padre/Madre');
+            } elseif (preg_match('/\b(esposo|esposa)\b/u', $rel)) {
+                $agregar($parejasDe, $id, $dest, $f['rel']);
+            }
+        }
+    }
+
+    return $cache = ['padres' => $padresDe, 'hijos' => $hijosDe, 'parejas' => $parejasDe, 'nombres' => $nombres];
+}
+
+function personaje_arbol_por_key(string $inicioKey, int $maxGen = 1): array {
+    $g = personaje_grafo_genealogico();
+    $recorrer = function (array $grafo, string $inicio) use ($maxGen, $g): array {
+        $niveles = [];
+        $vistos = [$inicio => true];
+        $cola = [[$inicio, 0, null]];
+        while ($cola) {
+            [$actual, $nivel, $desdeKey] = array_shift($cola);
+            if ($nivel >= $maxGen) continue;
+            foreach ($grafo[$actual] ?? [] as $nodo) {
+                $k = $nodo['key'];
+                if (isset($vistos[$k])) {
+                    foreach ($niveles[$nivel + 1] ?? [] as &$ex) {
+                        if ($ex['key'] === $k && $desdeKey && !in_array($desdeKey, $ex['enlaces'], true)) $ex['enlaces'][] = $desdeKey;
+                    }
+                    unset($ex);
+                    continue;
+                }
+                $vistos[$k] = true;
+                $sigNivel = $nivel + 1;
+                $niveles[$sigNivel][] = [
+                    'key' => $k, 'id' => $nodo['id'], 'nombre' => $nodo['nombre'],
+                    'rel' => $nodo['rel'], 'enlaces' => [$actual],
+                    'mas_asc' => !empty($g['padres'][$k]),
+                    'mas_desc' => !empty($g['hijos'][$k]),
+                ];
+                $cola[] = [$k, $sigNivel, $k];
+            }
+        }
+        return $niveles;
+    };
+    $parejas = array_map(fn($n) => $n + ['mas_asc' => !empty($g['padres'][$n['key']]), 'mas_desc' => !empty($g['hijos'][$n['key']])], array_values($g['parejas'][$inicioKey] ?? []));
+    return [
+        'key' => $inicioKey,
+        'nombre' => $g['nombres'][$inicioKey] ?? $inicioKey,
+        'asc' => $recorrer($g['padres'], $inicioKey),
+        'desc' => $recorrer($g['hijos'], $inicioKey),
+        'parejas' => $parejas,
+    ];
+}
+
+/** Construye el árbol de ascendencia y descendencia (hasta $maxGen generaciones por lado). */
+function personaje_arbol_genealogico(array $p, int $maxGen = 1): array {
+    return personaje_arbol_por_key($p['id'], $maxGen);
 }
