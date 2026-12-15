@@ -220,6 +220,19 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
         <button type="button" class="boton boton-pequeno boton-claro" data-abrir="dlg-arbol">Explorar árbol →</button>
       </div>
       <?= $renderArbol($arbol, 1) ?>
+      <?php if (in_array($p['id'], ['maria', 'jesus'], true)): ?>
+      <details class="pj-nota-arbol">
+        <summary>¿Por qué Elí aparece como padre de María en Lucas 3:23?</summary>
+        <div class="pj-nota-arbol-cuerpo">
+          <p>Aunque la Biblia no nombra directamente a los padres de María, el contraste entre los dos Evangelios aclara el vínculo:</p>
+          <ul>
+            <li><strong>En el griego original (Lucas 3:23):</strong> El texto dice literalmente <em>«de José, de Elí»</em> (<code>τοῦ Ἠλί</code>), sin escribir la palabra «hijo» (<em>huiós</em>). Indica pertenencia familiar directa.</li>
+            <li><strong>En los registros judíos:</strong> Solo se anotaban varones. Cuando un padre no tenía hijos varones, el esposo de su hija (el yerno) ocupaba ese lugar en la lista oficial para preservar la herencia familiar (como en Números 27). No se usaba «yerno» en genealogías formales.</li>
+            <li><strong>Mateo vs. Lucas:</strong> <strong>Mateo 1:16</strong> dice que Jacob <em>«engendró»</em> (<em>egénnesen</em>) a José (línea legal y real por Salomón). <strong>Lucas 3:23</strong> evita ese verbo y conecta por <strong>Elí</strong>, el suegro de José, trazando así la línea biológica de <strong>María</strong> hasta David por <strong>Natán</strong>.</li>
+          </ul>
+        </div>
+      </details>
+      <?php endif; ?>
     </section>
     <dialog id="dlg-arbol" class="hoja-lateral" aria-labelledby="dlg-arbol-tit" data-arbol-inicial="<?= e($p['id']) ?>" data-etapas="<?= e(json_encode($etapasArbol, JSON_UNESCAPED_UNICODE)) ?>">
       <div class="hoja-lat-cab">

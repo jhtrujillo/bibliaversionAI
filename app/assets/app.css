@@ -1121,3 +1121,23 @@ body[data-tema="oscuro"] #dlg-arbol .hoja-lat-cuerpo { background: rgba(255,255,
   #dlg-arbol .hoja-lat-cuerpo { border-radius: 16px; min-height: 0; }
   .arbol-titulo .sobretitulo { font-size: 10px; }
 }
+
+
+/* ===== Árbol: color por etapa, primera aparición y franjas de época (v86) ===== */
+.pj-arbol-nodo[style*="--et"] .pj-avatar { background: var(--et); color: var(--et-t); }
+.pj-arbol-aparece { display: block; font-size: 10px; font-weight: 600; color: var(--tinta-3); white-space: nowrap; }
+.pj-arbol-actual .pj-arbol-aparece { color: inherit; opacity: .8; }
+.arbol-banda { position: absolute; left: 0; right: 0; z-index: 0; pointer-events: none; background: color-mix(in srgb, var(--et) 10%, transparent); border-top: 1.5px dashed color-mix(in srgb, var(--et) 40%, transparent); }
+.arbol-banda:first-child { border-top: 0; }
+.arbol-banda span { position: sticky; left: 10px; display: inline-block; margin: 8px 12px; font: 700 11px var(--sans); letter-spacing: .1em; text-transform: uppercase; color: color-mix(in srgb, var(--et) 70%, #1C1A17); }
+#dlg-arbol .pj-arbol-svg { z-index: 1; }
+#dlg-arbol .pj-arbol-nodo { z-index: 2; }
+.pj-nota-arbol { margin-top: 12px; background: #fff; border: 1.5px solid var(--borde); border-radius: 18px; padding: 12px 16px; font-size: 14px; color: var(--tinta-2); }
+.pj-nota-arbol summary { cursor: pointer; font-weight: 700; color: var(--tinta); list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.pj-nota-arbol summary::-webkit-details-marker { display: none; }
+.pj-nota-arbol summary::after { content: '+'; font-size: 18px; line-height: 1; color: var(--verde); font-weight: 700; }
+.pj-nota-arbol[open] summary::after { content: '−'; }
+.pj-nota-arbol-cuerpo { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--borde); line-height: 1.55; }
+.pj-nota-arbol-cuerpo p { margin: 0 0 8px; }
+.pj-nota-arbol-cuerpo ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+.pj-nota-arbol-cuerpo code { font-family: inherit; background: var(--papel); padding: 1px 6px; border-radius: 6px; font-size: 13px; color: var(--tinta); }
