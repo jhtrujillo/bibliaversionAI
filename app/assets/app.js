@@ -313,14 +313,48 @@
         arb.dataset.zoom = String(zoomArbol);
         arb.style.transform = zoomArbol === 1 ? '' : 'scale(' + zoomArbol + ')';
         if (cuerpo) {
+          // Centrar el árbol cuando cabe y quitar el espacio sobrante que deja la escala
           const sw = parseFloat(arb.style.width) || arb.scrollWidth || 1;
-          const ml = Math.max(0, Math.floor((cuerpo.clientWidth - sw * zoomArbol) / 2));
-          arb.style.marginLeft = zoomArbol < 1 && ml > 0 ? ml + 'px' : '';
+          const sh = parseFloat(arb.style.height) || arb.scrollHeight || 1;
+          const z = zoomArbol;
+          const ml = Math.max(0, Math.floor((cuerpo.clientWidth - sw * z) / 2));
+          const mt = Math.max(0, Math.floor((cuerpo.clientHeight - sh * z) / 2));
+          arb.style.marginLeft = ml > 0 ? ml + 'px' : '';
+          arb.style.marginTop = mt > 0 ? mt + 'px' : '';
+          arb.style.marginRight = z < 1 ? -Math.floor(sw * (1 - z)) + 'px' : '';
+          arb.style.marginBottom = z < 1 ? -Math.floor(sh * (1 - z)) + 'px' : '';
         }
       }
       const pct = $('[data-arbol-zoom-pct]', dlgArbol);
       if (pct) pct.textContent = Math.round(zoomArbol * 100) + '%';
       requestAnimationFrame(dibujarArboles);
+    }
+    // Llevar al protagonista (o al personaje en foco) al centro de la vista
+    function centrarRaiz() {
+      const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
+      const arb = $('[data-pj-arbol]', dlgArbol);
+      if (!cuerpo || !arb) return;
+      const foco = (estadoArbol && estadoArbol.foco) || raizId;
+      const el = $$('.pj-arbol-nodo[data-key]', arb).find((n) => n.dataset.key === foco) || $('.pj-arbol-actual', arb);
+      if (!el) return;
+      const z = zoomArbol;
+      const ml = parseFloat(arb.style.marginLeft) || 0, mt = parseFloat(arb.style.marginTop) || 0;
+      const cx = ml + (el.offsetLeft + el.offsetWidth / 2) * z;
+      const cy = mt + (el.offsetTop + el.offsetHeight / 2) * z;
+      cuerpo.scrollTo({ left: Math.max(0, cx - cuerpo.clientWidth / 2), top: Math.max(0, cy - cuerpo.clientHeight / 2), behavior: 'auto' });
+    }
+    // Vista al abrir: todo el árbol si se lee bien; si no, un tamaño legible centrado en el protagonista
+    function vistaInicial() {
+      const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
+      const arb = $('[data-pj-arbol]', dlgArbol);
+      if (!cuerpo || !arb) return;
+      arb.style.transform = ''; arb.style.margin = '';
+      const sw = parseFloat(arb.style.width) || arb.scrollWidth || 1;
+      const sh = parseFloat(arb.style.height) || arb.scrollHeight || 1;
+      const fit = Math.min(1, (cuerpo.clientWidth - 8) / sw, (cuerpo.clientHeight - 8) / sh);
+      const minLegible = window.innerWidth < 700 ? 0.75 : 0.8;
+      aplicarZoom(fit >= minLegible ? fit : Math.min(1, minLegible));
+      centrarRaiz();
     }
     function ajustarArbol() {
       const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
@@ -814,19 +848,17 @@
             expandidosHijos = new Set(guardado.expandidosHijos || []);
             reconstruirArbol(raizId);
             if (r.arbol.nombre) $('#dlg-arbol-tit').textContent = r.arbol.nombre;
+            autoAjustado = true;
+            requestAnimationFrame(() => requestAnimationFrame(centrarRaiz));
             return;
           }
         }
       }
       if (!cacheArbol[raizId]) { await obtenerNodo(raizId); reconstruirArbol(raizId); }
       else requestAnimationFrame(dibujarArboles);
-      if (!autoAjustado && window.innerWidth <= 1024) {
+      if (!autoAjustado) {
         autoAjustado = true;
-        requestAnimationFrame(() => {
-          const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
-          const arb = $('[data-pj-arbol]', dlgArbol);
-          if (cuerpo && arb && ((parseFloat(arb.style.width) || arb.scrollWidth) > cuerpo.clientWidth)) ajustarArbol();
-        });
+        requestAnimationFrame(() => requestAnimationFrame(vistaInicial));
       }
     };
     if (new URLSearchParams(location.search).get('arbol')) abrir('dlg-arbol');

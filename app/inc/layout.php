@@ -41,7 +41,7 @@ function cabecera(string $titulo, array $op = []): void {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?= e(base_url('assets/app.css')) ?>?v=75">
+<link rel="stylesheet" href="<?= e(base_url('assets/app.css')) ?>?v=85">
 </head>
 <body class="<?= e($clase) ?>" data-base="<?= e(rtrim((string)cfg('base'), '/')) ?>" data-sesion="<?= $u ? '1' : '0' ?>"
   data-tamano="<?= (int)$pref['tamano'] ?>" data-tema="<?= e($pref['tema']) ?>" data-animaciones="<?= (int)$pref['animaciones'] ?>" data-fondo="neutro" data-ilustraciones="0">
@@ -88,7 +88,7 @@ function pie(array $op = []): void {
 <?php endif; ?>
 <script>window.BV_PLAN = <?= json_encode(array_map(fn($p) => $p['libro'] . ':' . $p['cap'], plan_lectura()), JSON_UNESCAPED_UNICODE) ?>;
 window.BV_LIBROS = <?= json_encode(array_map(fn($l) => $l['nombre'], catalogo()), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?>;</script>
-<script src="<?= e(base_url('assets/app.js')) ?>?v=83" defer></script>
+<script src="<?= e(base_url('assets/app.js')) ?>?v=85" defer></script>
 <script src="<?= e(base_url('assets/citas.js')) ?>?v=41" defer></script>
 </body>
 </html><?php

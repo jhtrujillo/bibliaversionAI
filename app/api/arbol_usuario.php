@@ -59,7 +59,17 @@ $limpio = [
     'expandidos' => array_values(array_slice(array_map('strval', (array)($estado['expandidos'] ?? [])), 0, 250)),
     'expandidosHijos' => array_values(array_slice(array_map('strval', (array)($estado['expandidosHijos'] ?? [])), 0, 250)),
     'ocultos' => array_values(array_slice(array_map('strval', (array)($estado['ocultos'] ?? [])), 0, 250)),
-    'posManual' => is_array($estado['posManual'] ?? null) ? $estado['posManual'] : new stdClass(),
+    'posManual' => (function ($pm) {
+        // Solo desplazamientos numéricos razonables, máximo 250 personas
+        if (!is_array($pm)) return new stdClass();
+        $out = [];
+        foreach (array_slice($pm, 0, 250, true) as $k => $v) {
+            $k = mb_substr((string)$k, 0, 80);
+            if (!is_array($v)) continue;
+            $out[$k] = ['dx' => max(-20000, min(20000, (float)($v['dx'] ?? 0))), 'dy' => max(-20000, min(20000, (float)($v['dy'] ?? 0)))];
+        }
+        return $out ?: new stdClass();
+    })($estado['posManual'] ?? null),
     'zoom' => max(0.35, min(1.5, (float)($estado['zoom'] ?? 1))),
 ];
 $json = json_encode($limpio, JSON_UNESCAPED_UNICODE);

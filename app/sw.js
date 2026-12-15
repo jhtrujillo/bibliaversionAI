@@ -1,7 +1,7 @@
 /* BibliaversionAI · funcionamiento sin conexión */
-const VERSION = 'bv-v41';
+const VERSION = 'bv-v83';
 const BASE = new URL('./', self.registration.scope).pathname;
-const BASICOS = ['', 'assets/app.css?v=18', 'assets/app.js?v=18', 'assets/icono.svg', 'biblioteca.php', 'libros.php'].map((p) => BASE + p);
+const BASICOS = ['', 'assets/icono.svg', 'biblioteca.php', 'libros.php'].map((p) => BASE + p);
 
 self.addEventListener('install', (ev) => {
   ev.waitUntil(caches.open(VERSION).then((c) => c.addAll(BASICOS)).catch(() => {}));

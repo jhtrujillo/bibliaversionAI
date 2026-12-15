@@ -215,14 +215,15 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
     </section>
     <dialog id="dlg-arbol" class="hoja-lateral" aria-labelledby="dlg-arbol-tit" data-arbol-inicial="<?= e($p['id']) ?>">
       <div class="hoja-lat-cab">
-        <div style="display:flex;align-items:center;gap:10px">
+        <div class="arbol-titulo">
           <button type="button" class="boton-redondo" data-arbol-atras hidden aria-label="Reiniciar árbol"><?= icono('atras', 18) ?></button>
           <div>
             <p class="sobretitulo">Árbol genealógico interactivo</p>
             <h2 id="dlg-arbol-tit"><?= e($p['nombre']) ?></h2>
           </div>
+          <form method="dialog" class="arbol-cerrar"><button class="hoja-cerrar" aria-label="Cerrar panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
         </div>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <div class="arbol-acciones">
           <button type="button" class="boton boton-pequeno" data-arbol-guardar>Guardar</button>
           <span class="pj-arbol-descarga">
             <select data-arbol-formato aria-label="Formato de descarga">
@@ -234,7 +235,6 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
           </span>
           <button type="button" class="boton boton-pequeno boton-claro" data-arbol-ampliar aria-pressed="false">Ampliar</button>
           <a class="boton boton-pequeno boton-claro" data-arbol-ficha href="<?= e(personaje_url($p['id'])) ?>">Ver ficha →</a>
-          <form method="dialog"><button class="boton-redondo" aria-label="Cerrar panel"><?= icono('cerrar', 18) ?></button></form>
         </div>
       </div>
       <div class="pj-arbol-herramientas">

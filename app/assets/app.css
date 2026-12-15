@@ -1101,3 +1101,23 @@ dialog.hoja .hoja-tirador { box-sizing: content-box; padding: 8px 40px; margin: 
   body.con-panel-verso .hist-pista { margin: 16px 24px; }
   body.con-panel-verso .t-contenido { left: 40px; right: 40px; }
 }
+
+
+/* ===== Árbol interactivo: lienzo, cabecera y vista inicial (v83) ===== */
+.arbol-titulo { display: flex; align-items: center; gap: 10px; flex: none; min-width: 0; }
+.arbol-titulo > div { flex: 1; min-width: 0; }
+.arbol-titulo h2 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.arbol-cerrar { margin: 0 0 0 auto; }
+#dlg-arbol .arbol-cerrar .hoja-cerrar { position: static; margin: 0; box-shadow: none; }
+.arbol-acciones { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+#dlg-arbol .hoja-lat-cab { flex-direction: column; align-items: stretch; gap: 10px; }
+#dlg-arbol .hoja-lat-cuerpo { flex: 1 1 auto; min-height: 260px; padding: 0; background: #fff; border: 1.5px solid var(--borde); border-radius: 22px; overflow: auto; overscroll-behavior: contain; }
+#dlg-arbol .pj-arbol { background: transparent; border: 0; border-radius: 0; padding: 0; overflow: visible; }
+body[data-tema="oscuro"] #dlg-arbol .hoja-lat-cuerpo { background: rgba(255,255,255,.04); }
+@media (max-width: 699px) {
+  .arbol-acciones { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -10px; padding: 0 10px 2px; }
+  .arbol-acciones::-webkit-scrollbar { display: none; }
+  .arbol-acciones > * { flex: 0 0 auto; }
+  #dlg-arbol .hoja-lat-cuerpo { border-radius: 16px; min-height: 0; }
+  .arbol-titulo .sobretitulo { font-size: 10px; }
+}
