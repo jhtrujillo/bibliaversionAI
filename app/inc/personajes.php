@@ -286,6 +286,7 @@ function personaje_arbol_por_key(string $inicioKey, int $maxGen = 1): array {
                     'rel' => $nodo['rel'], 'enlaces' => [$actual],
                     'mas_asc' => !empty($g['padres'][$k]),
                     'mas_desc' => !empty($g['hijos'][$k]),
+                    'num_desc' => count($g['hijos'][$k] ?? []),
                 ];
                 $cola[] = [$k, $sigNivel, $k];
             }

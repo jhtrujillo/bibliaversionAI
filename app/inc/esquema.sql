@@ -193,10 +193,13 @@ CREATE TABLE IF NOT EXISTS dispositivos (
 
 -- Árboles genealógicos personalizados (solo los ve su autor)
 CREATE TABLE IF NOT EXISTS arboles_usuario (
+  id INT UNSIGNED NOT NULL AUTO_INCREMENT,
   usuario_id INT UNSIGNED NOT NULL,
   personaje_id VARCHAR(60) NOT NULL,
+  nombre VARCHAR(100) NOT NULL DEFAULT '',
   estado MEDIUMTEXT NOT NULL,
   actualizado DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-  PRIMARY KEY (usuario_id, personaje_id),
+  PRIMARY KEY (id),
+  KEY ix_arb_usuario (usuario_id, actualizado),
   CONSTRAINT fk_arb_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

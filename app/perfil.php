@@ -109,6 +109,26 @@ cabecera('Mi perfil · BibliaversionAI', ['activo' => 'perfil']);
       </form>
     </section>
     <section class="panel">
+      <h2>Mis árboles genealógicos</h2>
+      <?php
+      $misArboles = [];
+      try {
+          $stA = db()->prepare('SELECT id, personaje_id, nombre, actualizado FROM arboles_usuario WHERE usuario_id = ? ORDER BY actualizado DESC');
+          $stA->execute([$u['id']]);
+          $misArboles = $stA->fetchAll();
+      } catch (Throwable $e) {}
+      if (!$misArboles): ?><p class="ayuda">Cuando armes un árbol genealógico y lo guardes con nombre, aparecerá aquí.</p><?php else: ?>
+      <ul class="lista-simple"><?php foreach ($misArboles as $a): $pjA = personaje($a['personaje_id']); ?>
+        <li style="display:flex;justify-content:space-between;align-items:center;gap:10px">
+          <span><strong><?= e($a['nombre']) ?></strong><br><small><?= e($pjA['nombre'] ?? $a['personaje_id']) ?></small></span>
+          <span style="display:flex;gap:6px">
+            <a class="boton boton-pequeno boton-claro" href="<?= e(personaje_url($a['personaje_id']) . '&arbol=' . (int)$a['id']) ?>">Abrir</a>
+            <button type="button" class="boton boton-pequeno boton-claro" data-borrar-arbol="<?= (int)$a['id'] ?>">Borrar</button>
+          </span>
+        </li>
+      <?php endforeach; ?></ul><?php endif; ?>
+    </section>
+    <section class="panel">
       <h2>Mis comentarios</h2>
       <?php if (!$comentarios): ?><p class="ayuda">Todavía no has comentado.</p><?php else: ?>
       <ul class="lista-simple"><?php foreach ($comentarios as $c): ?>
@@ -159,6 +179,12 @@ cabecera('Mi perfil · BibliaversionAI', ['activo' => 'perfil']);
     if (r.ok) { fk.reset(); try { localStorage.setItem('bv_tiene_clave', '1'); } catch (e) {} <?php if ($sugerirClave): ?>ek.innerHTML = ''; ek.append(r.mensaje + ' '); const a = document.createElement('a'); a.href = <?= json_encode($trasClave) ?>; a.textContent = 'Seguir leyendo →'; a.style.fontWeight = '700'; ek.append(a);<?php endif; ?> }
   });
   const fb = document.getElementById('form-borrar');
+  document.addEventListener('click', async (ev) => {
+    const ba = ev.target.closest('[data-borrar-arbol]');
+    if (!ba || !confirm('¿Borrar este árbol guardado?')) return;
+    const r = await post('arbol_usuario.php', { accion: 'borrar', id: +ba.dataset.borrarArbol });
+    if (r.ok) ba.closest('li').remove();
+  });
   fb.addEventListener('submit', async (ev) => { ev.preventDefault(); const r = await post('cuenta.php', { accion: 'borrar', confirmacion: fb.confirmacion.value.trim() }); if (r.ok) { try { Object.keys(localStorage).filter((k) => k.startsWith('bv_')).forEach((k) => localStorage.removeItem(k)); } catch (e) {} location.href = base + '/'; } else alert(r.error); });
 })();
 </script>

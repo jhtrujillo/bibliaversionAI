@@ -259,16 +259,16 @@
         if (!padres.length) return;
         const rN = n.getBoundingClientRect();
         const xN = (rN.left - rA.left + rN.width / 2) / z;
-        const esDesc = n.dataset.dir === 'desc';
-        const yN = ((esDesc ? rN.top : rN.bottom) - rA.top) / z;
         if (padres.length >= 2) {
           const r1 = padres[0].getBoundingClientRect(), r2 = padres[1].getBoundingClientRect();
           if (Math.abs(r1.top - r2.top) < 20) {
             const kPar = [padres[0].dataset.key, padres[1].dataset.key, n.dataset.key].sort().join('|');
             if (dibujados.has(kPar)) return;
             dibujados.add(kPar);
+            const pArriba = r1.top < rN.top;
             const xP = ((r1.left + r1.width / 2 + r2.left + r2.width / 2) / 2 - rA.left) / z;
-            const yP = ((esDesc ? r1.bottom : r1.top) - rA.top) / z;
+            const yP = ((pArriba ? r1.bottom : r1.top) - rA.top) / z;
+            const yN = ((pArriba ? rN.top : rN.bottom) - rA.top) / z;
             paths += '<path d="' + elbow(xP, yP, xN, yN) + '"/>';
             return;
           }
@@ -278,8 +278,10 @@
           if (dibujados.has(par)) return;
           dibujados.add(par);
           const rP = p.getBoundingClientRect();
+          const pArriba = rP.top < rN.top;
           const xP = (rP.left - rA.left + rP.width / 2) / z;
-          const yP = ((esDesc ? rP.bottom : rP.top) - rA.top) / z;
+          const yP = ((pArriba ? rP.bottom : rP.top) - rA.top) / z;
+          const yN = ((pArriba ? rN.top : rN.bottom) - rA.top) / z;
           paths += '<path d="' + elbow(xP, yP, xN, yN) + '"/>';
         });
       });
@@ -303,11 +305,17 @@
     let expandidos = new Set([raizId]);
     let expandidosHijos = new Set();
     function aplicarZoom(z) {
-      zoomArbol = Math.max(0.35, Math.min(1.5, Math.round(z * 100) / 100));
+      zoomArbol = Math.max(0.08, Math.min(1.5, Math.round(z * 100) / 100));
       const arb = $('[data-pj-arbol]', dlgArbol);
+      const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
       if (arb) {
         arb.dataset.zoom = String(zoomArbol);
         arb.style.transform = zoomArbol === 1 ? '' : 'scale(' + zoomArbol + ')';
+        if (cuerpo) {
+          const sw = parseFloat(arb.style.width) || arb.scrollWidth || 1;
+          const ml = Math.max(0, Math.floor((cuerpo.clientWidth - sw * zoomArbol) / 2));
+          arb.style.marginLeft = zoomArbol < 1 && ml > 0 ? ml + 'px' : '';
+        }
       }
       const pct = $('[data-arbol-zoom-pct]', dlgArbol);
       if (pct) pct.textContent = Math.round(zoomArbol * 100) + '%';
@@ -318,10 +326,15 @@
       const arb = $('[data-pj-arbol]', dlgArbol);
       if (!cuerpo || !arb) return;
       arb.style.transform = '';
+      arb.style.marginLeft = '';
       arb.dataset.zoom = '1';
-      const sw = arb.scrollWidth || 1, sh = arb.scrollHeight || 1;
-      const cw = Math.max(200, cuerpo.clientWidth - 8), ch = Math.max(200, cuerpo.clientHeight - 8);
-      aplicarZoom(Math.min(1, cw / sw, ch / sh));
+      const sw = parseFloat(arb.style.width) || arb.scrollWidth || 1;
+      const sh = parseFloat(arb.style.height) || arb.scrollHeight || 1;
+      const cw = Math.max(200, cuerpo.clientWidth - 8);
+      const ch = Math.max(200, cuerpo.clientHeight - 8);
+      const fit = Math.floor(Math.min(1, cw / sw, ch / sh) * 100) / 100;
+      aplicarZoom(fit);
+      cuerpo.scrollTo(0, 0);
     }
     const etqGen = (g) => {
       if (g < 0) return ({ '-1': 'Padres / Antepasados', '-2': 'Abuelos / Anteriores', '-3': 'Bisabuelos / Anteriores' })[String(g)] || ('Generación -' + Math.abs(g));
@@ -330,34 +343,46 @@
     };
     const renderNodoJs = (n, extra, dir, gen) => {
       const abierto = expandidos.has(n.key) && n.key !== raizId;
-      const tieneDir = gen < 0 ? n.mas_asc : (gen > 0 ? n.mas_desc : (n.mas_asc || n.mas_desc));
+      const esRamaAsc = gen < 0 && dir !== 'desc';
+      const tieneDir = esRamaAsc ? n.mas_asc : (gen > 0 || dir === 'desc' ? n.mas_desc : (n.mas_asc || n.mas_desc));
       const exp = !expandidos.has(n.key) && tieneDir;
       const pm = posManual[n.key];
       const st = pm ? ' style="transform:translate(' + pm.dx + 'px,' + pm.dy + 'px)"' : '';
       const attrs = 'class="pj-arbol-nodo' + (extra ? ' ' + extra : '') + (abierto ? ' pj-arbol-foco' : '') + '" data-key="' + esc(n.key) + '" data-gen="' + gen + '"' + (exp ? ' data-mas="1"' : '') + (n.enlaces && n.enlaces.length ? ' data-enlaces="' + esc(JSON.stringify(n.enlaces)) + '" data-dir="' + dir + '"' : '') + st;
+      const tieneOtrosHijos = esRamaAsc && (n.num_desc > 1 || expandidosHijos.has(n.key));
       const badge = abierto && tieneDir ? '<span class="pj-arbol-mas" aria-label="Ocultar">−</span>' : (exp ? '<span class="pj-arbol-mas" aria-label="Mostrar">+</span>' : '');
-      const btnHijos = gen < 0 && n.mas_desc ? '<span class="pj-arbol-hijos-btn" role="button" tabindex="0" data-ver-hijos="' + esc(n.key) + '" aria-pressed="' + String(expandidosHijos.has(n.key)) + '" title="Mostrar u ocultar otros hijos">⌄</span>' : '';
+      const btnHijos = tieneOtrosHijos ? '<span class="pj-arbol-hijos-btn" role="button" tabindex="0" data-ver-hijos="' + esc(n.key) + '" aria-pressed="' + String(expandidosHijos.has(n.key)) + '" title="Mostrar u ocultar otros hijos">⌄</span>' : '';
       const btnOcultar = n.key !== raizId ? '<span class="pj-arbol-ocultar" role="button" tabindex="0" data-ocultar-nodo="' + esc(n.key) + '" title="Ocultar del gráfico" aria-label="Ocultar ' + esc(n.nombre) + '">×</span>' : '';
       const inner = '<span class="pj-avatar pj-avatar-chico" aria-hidden="true">' + esc(n.inicial) + '</span><span class="pj-arbol-txt"><b>' + esc(n.nombre) + '</b>' + (n.rel ? '<small>' + esc(n.rel) + '</small>' : '') + '</span>' + badge + btnHijos + btnOcultar;
-      return n.url ? '<a href="' + esc(n.url) + '" ' + attrs + '>' + inner + '</a>' : ((tieneDir || (gen < 0 && n.mas_desc)) ? '<button type="button" ' + attrs + '>' + inner + '</button>' : '<span ' + attrs + '>' + inner + '</span>');
+      return n.url ? '<a href="' + esc(n.url) + '" ' + attrs + '>' + inner + '</a>' : ((tieneDir || tieneOtrosHijos) ? '<button type="button" ' + attrs + '>' + inner + '</button>' : '<span ' + attrs + '>' + inner + '</span>');
     };
     function agregarNodo(gen, n, dir, enlaceDesde) {
       if (ocultos.has(n.key)) return;
       if (!estadoArbol.niveles[gen]) estadoArbol.niveles[gen] = [];
       if (estadoArbol.vistos.has(n.key)) {
         const gEx = estadoArbol.pos[n.key];
-        const ex = (estadoArbol.niveles[gEx] || []).find((x) => x.key === n.key);
+        const arrEx = estadoArbol.niveles[gEx] || [];
+        const idxEx = arrEx.findIndex((x) => x.key === n.key);
+        const ex = idxEx >= 0 ? arrEx[idxEx] : null;
         if (ex && enlaceDesde && !ex.enlaces.includes(enlaceDesde)) ex.enlaces.push(enlaceDesde);
-        return;
+        // Si es un ancestro (gen < 0) descubierto más arriba que su posición previa, subirlo encima de su hijo
+        if (ex && gen < 0 && gen < gEx) {
+          arrEx.splice(idxEx, 1);
+          estadoArbol.pos[n.key] = gen;
+          estadoArbol.niveles[gen].push(ex);
+          return true;
+        }
+        return false;
       }
       estadoArbol.vistos.add(n.key);
       estadoArbol.pos[n.key] = gen;
       estadoArbol.niveles[gen].push({
         key: n.key, id: n.id, nombre: n.nombre, inicial: n.inicial,
         rel: n.rel || '', url: n.url || null, dir, de: n.de || null,
-        mas_asc: !!n.mas_asc, mas_desc: !!n.mas_desc, extra: n.extra || '',
+        mas_asc: !!n.mas_asc, mas_desc: !!n.mas_desc, num_desc: Number(n.num_desc || 0), extra: n.extra || '',
         enlaces: n.enlaces && n.enlaces.length ? [...n.enlaces] : (enlaceDesde ? [enlaceDesde] : []),
       });
+      return false;
     }
     async function obtenerNodo(id) {
       if (cacheArbol[id]) return cacheArbol[id];
@@ -371,36 +396,110 @@
       agregarNodo(0, { key: root.id, id: root.id, nombre: root.nombre, inicial: root.inicial, url: root.url, extra: 'pj-arbol-actual' }, 'desc', null);
       (root.parejas || []).forEach((par) => agregarNodo(0, { ...par, extra: 'pj-arbol-pareja' }, 'desc', null));
       // Expande en orden BFS desde raizId solo los nodos que siguen en `expandidos`
+      const aristas = []; // [padreKey, hijoKey]
+      const aristaVistos = new Set();
+      const addArista = (p, h) => {
+        if (!p || !h || p === h) return;
+        const k = p + '>' + h;
+        if (!aristaVistos.has(k)) { aristaVistos.add(k); aristas.push([p, h]); }
+      };
       const procesados = new Set();
       let progreso = true;
       while (progreso) {
         progreso = false;
-        for (const id of [...expandidos]) {
+        const activos = new Set([...expandidos, ...expandidosHijos]);
+        for (const id of activos) {
           if (procesados.has(id) || !estadoArbol.vistos.has(id) || !cacheArbol[id]) continue;
           procesados.add(id);
           progreso = true;
           const r = cacheArbol[id];
           const gBase = estadoArbol.pos[id] || 0;
-          if (gBase <= 0) {
+          const nodoObj = (estadoArbol.niveles[gBase] || []).find((x) => x.key === id);
+          const esRamaDesc = nodoObj && nodoObj.dir === 'desc' && gBase < 0;
+          if (expandidos.has(id) && (gBase === 0 || (gBase < 0 && !esRamaDesc))) {
             Object.keys(r.asc || {}).forEach((k) => r.asc[k].forEach((n) => {
+              if (Number(k) === 1) addArista(n.key, id);
               if (Number(k) === 1 && estadoArbol.vistos.has(n.key)) {
                 const exId = (estadoArbol.niveles[gBase] || []).find((x) => x.key === id);
                 if (exId && !exId.enlaces.includes(n.key)) exId.enlaces.push(n.key);
+                if (gBase - 1 < estadoArbol.pos[n.key]) {
+                  if (agregarNodo(gBase - 1, n, 'asc', null)) procesados.delete(n.key);
+                }
               } else {
-                agregarNodo(gBase - Number(k), n, 'asc', Number(k) === 1 ? id : null);
+                if (agregarNodo(gBase - Number(k), n, 'asc', Number(k) === 1 ? id : null)) procesados.delete(n.key);
               }
             }));
           }
-          if (gBase >= 0 || expandidosHijos.has(id)) {
-            Object.keys(r.desc || {}).forEach((k) => r.desc[k].forEach((n) => agregarNodo(gBase + Number(k), n, 'desc', Number(k) === 1 ? id : null)));
+          if ((expandidos.has(id) && (gBase >= 0 || esRamaDesc)) || expandidosHijos.has(id)) {
+            Object.keys(r.desc || {}).forEach((k) => r.desc[k].forEach((n) => {
+              if (Number(k) === 1) addArista(id, n.key);
+              agregarNodo(gBase + Number(k), n, 'desc', Number(k) === 1 ? id : null);
+            }));
           }
-          if (id !== raizId && (gBase >= 0 || expandidosHijos.has(id))) {
+          if (id !== raizId && ((expandidos.has(id) && (gBase >= 0 || esRamaDesc)) || expandidosHijos.has(id))) {
             (r.parejas || []).forEach((par) => agregarNodo(gBase, { ...par, extra: 'pj-arbol-pareja', de: id }, 'desc', null));
           }
         }
       }
       // Limpia nodos de `expandidos` que ya no estén visibles tras colapsar un padre
       expandidos = new Set([...expandidos].filter((id) => estadoArbol.vistos.has(id)));
+      // Completar aristas padre->hijo conocidas en cacheArbol entre cualquier par de nodos visibles
+      estadoArbol.vistos.forEach((id) => {
+        const c = cacheArbol[id];
+        if (!c) return;
+        ((c.asc && c.asc['1']) || []).forEach((p) => { if (estadoArbol.vistos.has(p.key)) addArista(p.key, id); });
+        ((c.desc && c.desc['1']) || []).forEach((h) => { if (estadoArbol.vistos.has(h.key)) addArista(id, h.key); });
+      });
+      // Garantizar invariante topológico universal: todo padre debe estar estrictamente arriba (gen <= hijoGen - 1)
+      const moverANivel = (key, ng) => {
+        const gAct = estadoArbol.pos[key];
+        if (gAct === undefined || gAct === ng) return false;
+        const arr = estadoArbol.niveles[gAct] || [];
+        const ix = arr.findIndex((x) => x.key === key);
+        if (ix < 0) return false;
+        const [obj] = arr.splice(ix, 1);
+        (estadoArbol.niveles[ng] = estadoArbol.niveles[ng] || []).push(obj);
+        estadoArbol.pos[key] = ng;
+        Object.keys(estadoArbol.niveles).map(Number).forEach((gp) => {
+          const arrP = estadoArbol.niveles[gp] || [];
+          for (let i = arrP.length - 1; i >= 0; i--) {
+            const par = arrP[i];
+            if (par.extra === 'pj-arbol-pareja' && par.de === key && gp !== ng) {
+              arrP.splice(i, 1);
+              (estadoArbol.niveles[ng] = estadoArbol.niveles[ng] || []).push(par);
+              estadoArbol.pos[par.key] = ng;
+            }
+          }
+        });
+        return true;
+      };
+      let movioTopo = true;
+      for (let it = 0; movioTopo && it < 120; it++) {
+        movioTopo = false;
+        aristas.forEach(([pk, hk]) => {
+          const gp = estadoArbol.pos[pk];
+          const gh = estadoArbol.pos[hk];
+          if (gp !== undefined && gh !== undefined && gp >= gh) {
+            if (moverANivel(pk, gh - 1)) movioTopo = true;
+          }
+        });
+      }
+      // Ajustar hojas descendientes (sin hijos visibles) para que queden justo debajo de su padre
+      const conHijosVis = new Set(aristas.filter(([pk, hk]) => estadoArbol.pos[pk] !== undefined && estadoArbol.pos[hk] !== undefined).map(([pk]) => pk));
+      const padresDeVis = {};
+      aristas.forEach(([pk, hk]) => {
+        if (estadoArbol.pos[pk] !== undefined && estadoArbol.pos[hk] !== undefined) {
+          (padresDeVis[hk] = padresDeVis[hk] || []).push(pk);
+        }
+      });
+      estadoArbol.vistos.forEach((k) => {
+        if (k === raizId || conHijosVis.has(k) || !padresDeVis[k]) return;
+        const gAct = estadoArbol.pos[k];
+        const obj = (estadoArbol.niveles[gAct] || []).find((x) => x.key === k);
+        if (!obj || obj.dir !== 'desc' || obj.extra === 'pj-arbol-pareja') return;
+        const maxGP = Math.max(...padresDeVis[k].map((pk) => estadoArbol.pos[pk]));
+        if (gAct > maxGP + 1) moverANivel(k, maxGP + 1);
+      });
       const focusR = cacheArbol[estadoArbol.foco] || root;
       $('#dlg-arbol-tit').textContent = focusR.nombre;
       const ficha = $('[data-arbol-ficha]', dlgArbol);
@@ -684,41 +783,44 @@
     }
     async function guardarArbolUsuario() {
       const btn = $('[data-arbol-guardar]', dlgArbol);
-      const est = { expandidos: [...expandidos], expandidosHijos: [...expandidosHijos], ocultos: [...ocultos], posManual, zoom: zoomArbol };
-      local.set('arbol_' + raizId, est);
-      if (LOGUEADO) {
-        if (btn) btn.textContent = 'Guardando…';
-        const r = await api('arbol_usuario.php', { method: 'POST', body: { personaje: raizId, estado: est } });
-        if (btn) btn.textContent = (r && r.ok) ? 'Guardado ✓' : 'Error al guardar';
-      } else if (btn) {
-        btn.textContent = 'Guardado ✓';
+      if (!LOGUEADO) {
+        alert('Inicia sesión para guardar árboles en tu perfil.');
+        return;
       }
-      setTimeout(() => { if (btn) btn.textContent = 'Guardar'; }, 2000);
+      const sugerido = ($('#dlg-arbol-tit') || {}).textContent || 'Mi árbol';
+      const nombre = prompt('¿Con qué nombre quieres guardar este árbol?', 'Árbol de ' + sugerido);
+      if (!nombre || !nombre.trim()) return;
+      const est = { expandidos: [...expandidos], expandidosHijos: [...expandidosHijos], ocultos: [...ocultos], posManual, zoom: zoomArbol };
+      if (btn) btn.textContent = 'Guardando…';
+      const r = await api('arbol_usuario.php', { method: 'POST', body: { personaje: raizId, nombre: nombre.trim(), estado: est } });
+      if (btn) btn.textContent = (r && r.ok) ? 'Guardado en tu perfil ✓' : 'Error al guardar';
+      setTimeout(() => { if (btn) btn.textContent = 'Guardar'; }, 2500);
     }
     window.bvInitArbol = async () => {
+      const paramArbol = +(new URLSearchParams(location.search).get('arbol') || 0);
       if (!arbolCargado) {
         arbolCargado = true;
-        let guardado = null;
-        if (LOGUEADO) {
-          const r = await api('arbol_usuario.php?personaje=' + encodeURIComponent(raizId));
-          if (r && r.ok && r.estado) guardado = r.estado;
-        }
-        if (!guardado) guardado = local.get('arbol_' + raizId, null);
-        if (guardado) {
-          (guardado.ocultos || []).forEach((k) => ocultos.add(k));
-          Object.assign(posManual, guardado.posManual || {});
-          if (guardado.zoom) zoomArbol = guardado.zoom;
-          const listaExp = [...new Set([raizId, ...(guardado.expandidos || []), ...(guardado.expandidosHijos || [])])];
-          await Promise.all(listaExp.map((k) => obtenerNodo(k)));
-          expandidos = new Set([...new Set([raizId, ...(guardado.expandidos || [])])]);
-          expandidosHijos = new Set(guardado.expandidosHijos || []);
-          reconstruirArbol(raizId);
-          return;
+        if (paramArbol > 0 && LOGUEADO) {
+          const r = await api('arbol_usuario.php?id=' + paramArbol);
+          const guardado = r && r.ok && r.arbol ? r.arbol.estado : null;
+          if (guardado) {
+            (guardado.ocultos || []).forEach((k) => ocultos.add(k));
+            Object.assign(posManual, guardado.posManual || {});
+            if (guardado.zoom) zoomArbol = guardado.zoom;
+            const listaExp = [...new Set([raizId, ...(guardado.expandidos || []), ...(guardado.expandidosHijos || [])])];
+            await Promise.all(listaExp.map((k) => obtenerNodo(k)));
+            expandidos = new Set([...new Set([raizId, ...(guardado.expandidos || [])])]);
+            expandidosHijos = new Set(guardado.expandidosHijos || []);
+            reconstruirArbol(raizId);
+            if (r.arbol.nombre) $('#dlg-arbol-tit').textContent = r.arbol.nombre;
+            return;
+          }
         }
       }
       if (!cacheArbol[raizId]) { await obtenerNodo(raizId); reconstruirArbol(raizId); }
       else requestAnimationFrame(dibujarArboles);
     };
+    if (new URLSearchParams(location.search).get('arbol')) abrir('dlg-arbol');
     async function alternarNodo(id) {
       if (!cacheArbol[raizId]) await obtenerNodo(raizId);
       if (!id || id === raizId) return;
@@ -773,7 +875,7 @@
         ev.stopPropagation();
         const k = vh.dataset.verHijos;
         if (expandidosHijos.has(k)) expandidosHijos.delete(k);
-        else { await obtenerNodo(k); expandidosHijos.add(k); expandidos.add(k); }
+        else { await obtenerNodo(k); expandidosHijos.add(k); }
         reconstruirArbol(k);
         return;
       }
@@ -800,7 +902,11 @@
       const zb = ev.target.closest('[data-arbol-zoom]');
       if (zb) { aplicarZoom(zoomArbol + parseFloat(zb.dataset.arbolZoom)); return; }
       if (ev.target.closest('[data-arbol-ajustar]')) { ajustarArbol(); return; }
-      if (ev.target.closest('[data-arbol-reorganizar]')) { organizarArbol(true); return; }
+      if (ev.target.closest('[data-arbol-reorganizar]')) {
+        Object.keys(posManual).forEach((k) => delete posManual[k]);
+        reconstruirArbol(estadoArbol ? estadoArbol.foco : raizId);
+        return;
+      }
       const amp = ev.target.closest('[data-arbol-ampliar]');
       if (amp) {
         const am = dlgArbol.classList.toggle('ampliada');

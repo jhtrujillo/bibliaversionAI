@@ -27,6 +27,7 @@ $prep = function (array $niveles): array {
             'enlaces' => $n['enlaces'],
             'mas_asc' => !empty($n['mas_asc']),
             'mas_desc' => !empty($n['mas_desc']),
+            'num_desc' => (int)($n['num_desc'] ?? 0),
             'url' => $n['id'] ? personaje_url($n['id']) : null,
         ], $lista);
     }

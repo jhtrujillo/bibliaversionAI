@@ -88,7 +88,7 @@ function pie(array $op = []): void {
 <?php endif; ?>
 <script>window.BV_PLAN = <?= json_encode(array_map(fn($p) => $p['libro'] . ':' . $p['cap'], plan_lectura()), JSON_UNESCAPED_UNICODE) ?>;
 window.BV_LIBROS = <?= json_encode(array_map(fn($l) => $l['nombre'], catalogo()), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) ?>;</script>
-<script src="<?= e(base_url('assets/app.js')) ?>?v=74" defer></script>
+<script src="<?= e(base_url('assets/app.js')) ?>?v=82" defer></script>
 <script src="<?= e(base_url('assets/citas.js')) ?>?v=41" defer></script>
 </body>
 </html><?php
