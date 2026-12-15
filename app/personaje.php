@@ -162,16 +162,24 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
           if ($g > 0) return [1 => 'Hijos / Descendientes', 2 => 'Nietos / Posteriores', 3 => 'Bisnietos / Posteriores'][$g] ?? 'Generación +' . $g;
           return 'Protagonista';
       };
-      $renderNodo = function (array $n, string $extra = '', bool $esHijo = true, int $gen = 0): string {
+      $etapasArbol = [];
+      foreach (etapas() as $et) $etapasArbol[$et['id']] = ['nombre' => $et['nombre'], 'color' => $et['color'], 'texto' => $et['texto']];
+      $estiloEtapa = function (?int $et) use ($etapasArbol): string {
+          return $et && isset($etapasArbol[$et]) ? ' style="--et:' . e($etapasArbol[$et]['color']) . ';--et-t:' . e($etapasArbol[$et]['texto']) . '"' : '';
+      };
+      $lineaAparece = fn(array $n): string => !empty($n['aparece']) ? '<small class="pj-arbol-aparece" data-sin-citas>Aparece: ' . e($n['aparece']['ref']) . '</small>' : '';
+      $renderNodo = function (array $n, string $extra = '', bool $esHijo = true, int $gen = 0) use ($estiloEtapa, $lineaAparece): string {
           $exp = !empty($n['mas_asc']) || !empty($n['mas_desc']);
           $tag = $n['id'] ? 'a href="' . e(personaje_url($n['id'])) . '"' : ($exp ? 'button type="button"' : 'span');
           $cierre = $n['id'] ? 'a' : ($exp ? 'button' : 'span');
           $attrs = 'class="pj-arbol-nodo' . ($extra ? ' ' . $extra : '') . '" data-key="' . e($n['key']) . '" data-gen="' . $gen . '"' . ($exp ? ' data-mas="1"' : '');
           if (!empty($n['enlaces'])) $attrs .= ' data-enlaces="' . e(json_encode($n['enlaces'])) . '" data-dir="' . ($esHijo ? 'desc' : 'asc') . '"';
+          $attrs .= $estiloEtapa($n['etapa'] ?? null);
           $badge = $exp ? '<span class="pj-arbol-mas" aria-label="Tiene más familiares">+</span>' : '';
-          return '<' . $tag . ' ' . $attrs . '><span class="pj-avatar pj-avatar-chico" aria-hidden="true">' . e(iniciales($n['nombre'])) . '</span><span class="pj-arbol-txt"><b>' . e($n['nombre']) . '</b>' . (!empty($n['rel']) ? '<small>' . e($n['rel']) . '</small>' : '') . '</span>' . $badge . '</' . $cierre . '>';
+          $relTxt = trim(($n['rel'] ?? '') . (!empty($n['cita']) ? ' · ' . $n['cita'] : ''));
+          return '<' . $tag . ' ' . $attrs . '><span class="pj-avatar pj-avatar-chico" aria-hidden="true">' . e(iniciales($n['nombre'])) . '</span><span class="pj-arbol-txt"><b>' . e($n['nombre']) . '</b>' . ($relTxt !== '' ? '<small data-sin-citas>' . e($relTxt) . '</small>' : '') . $lineaAparece($n) . '</span>' . $badge . '</' . $cierre . '>';
       };
-      $renderArbol = function (array $arb, int $limite) use ($p, $etiquetaGen, $renderNodo): string {
+      $renderArbol = function (array $arb, int $limite) use ($p, $etiquetaGen, $renderNodo, $estiloEtapa, $lineaAparece): string {
           $ascKeys = array_slice(array_keys($arb['asc']), 0, $limite);
           $ascOrden = array_reverse($ascKeys, true);
           $descKeys = array_slice(array_keys($arb['desc']), 0, $limite);
@@ -186,9 +194,9 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
             <?php endforeach; ?>
             <div class="pj-arbol-nivel pj-arbol-centro">
               <div class="pj-arbol-fila">
-                <span class="pj-arbol-nodo pj-arbol-actual" data-key="<?= e($p['id']) ?>" data-gen="0">
+                <span class="pj-arbol-nodo pj-arbol-actual" data-key="<?= e($p['id']) ?>" data-gen="0"<?= $estiloEtapa($arb['etapa'] ?? null) ?>>
                   <span class="pj-avatar pj-avatar-chico" aria-hidden="true"><?= e(iniciales($p['nombre'])) ?></span>
-                  <span class="pj-arbol-txt"><b><?= e($p['nombre']) ?></b></span>
+                  <span class="pj-arbol-txt"><b><?= e($p['nombre']) ?></b><?= $lineaAparece($arb) ?></span>
                 </span>
                 <?php foreach ($arb['parejas'] as $par) echo $renderNodo($par, 'pj-arbol-pareja', true, 0); ?>
               </div>
@@ -213,7 +221,7 @@ cabecera($p['nombre'] . ' · Personajes · BibliaversionAI', ['activo' => 'perso
       </div>
       <?= $renderArbol($arbol, 1) ?>
     </section>
-    <dialog id="dlg-arbol" class="hoja-lateral" aria-labelledby="dlg-arbol-tit" data-arbol-inicial="<?= e($p['id']) ?>">
+    <dialog id="dlg-arbol" class="hoja-lateral" aria-labelledby="dlg-arbol-tit" data-arbol-inicial="<?= e($p['id']) ?>" data-etapas="<?= e(json_encode($etapasArbol, JSON_UNESCAPED_UNICODE)) ?>">
       <div class="hoja-lat-cab">
         <div class="arbol-titulo">
           <button type="button" class="boton-redondo" data-arbol-atras hidden aria-label="Reiniciar árbol"><?= icono('atras', 18) ?></button>

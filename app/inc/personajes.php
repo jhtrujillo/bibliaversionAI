@@ -215,19 +215,25 @@ function personaje_grafo_genealogico(): array {
     $parejasDe = [];
     $nombres = [];
 
-    $agregar = function (&$mapa, string $origen, string $destRaw, string $rel) use ($todos, &$nombres): void {
+    $agregar = function (&$mapa, string $origen, string $destRaw, string $rel, ?string $cita = null) use ($todos, &$nombres): void {
         $slug = mb_strtolower(trim($destRaw));
         $existe = isset($todos[$slug]);
         $key = $existe ? $slug : 'ext:' . $slug;
         $nombre = $existe ? $todos[$slug]['nombre'] : trim($destRaw);
         $nombres[$key] = $nombre;
         if (!isset($mapa[$origen][$key])) {
-            $mapa[$origen][$key] = ['key' => $key, 'id' => $existe ? $slug : null, 'nombre' => $nombre, 'rel' => $rel];
+            $mapa[$origen][$key] = ['key' => $key, 'id' => $existe ? $slug : null, 'nombre' => $nombre, 'rel' => $rel, 'cita' => $cita];
+        } elseif ($cita && empty($mapa[$origen][$key]['cita'])) {
+            $mapa[$origen][$key]['cita'] = $cita;
         }
     };
 
     $lineaBiblica = require __DIR__ . '/genealogia_biblica.php';
-    foreach ($lineaBiblica as [$pRaw, $hRaw, $rel]) {
+    foreach ($lineaBiblica as $fila) {
+        $pRaw = $fila[0];
+        $hRaw = $fila[1];
+        $rel = $fila[2];
+        $cita = $fila[3] ?? null;
         $pSlug = mb_strtolower(trim($pRaw));
         $hSlug = mb_strtolower(trim($hRaw));
         $pKey = isset($todos[$pSlug]) ? $pSlug : 'ext:' . $pSlug;
@@ -235,11 +241,15 @@ function personaje_grafo_genealogico(): array {
         $nombres[$pKey] = isset($todos[$pSlug]) ? $todos[$pSlug]['nombre'] : $pRaw;
         $nombres[$hKey] = isset($todos[$hSlug]) ? $todos[$hSlug]['nombre'] : $hRaw;
         if (preg_match('/\b(esposo|esposa)\b/ui', $rel)) {
-            $agregar($parejasDe, $pKey, $hRaw, $rel);
-            $agregar($parejasDe, $hKey, $pRaw, mb_strtolower(trim($rel)) === 'esposa' ? 'Esposo' : 'Esposa');
+            $agregar($parejasDe, $pKey, $hRaw, $rel, $cita);
+            $agregar($parejasDe, $hKey, $pRaw, mb_strtolower(trim($rel)) === 'esposa' ? 'Esposo' : 'Esposa', $cita);
+        } elseif (preg_match('/^(padre|madre)\b/ui', trim($rel))) {
+            // La relación describe al progenitor (ej. «Padre legal»)
+            $agregar($hijosDe, $pKey, $hRaw, 'Hijo/a', $cita);
+            $agregar($padresDe, $hKey, $pRaw, $rel, $cita);
         } else {
-            $agregar($hijosDe, $pKey, $hRaw, $rel);
-            $agregar($padresDe, $hKey, $pRaw, 'Padre/Madre');
+            $agregar($hijosDe, $pKey, $hRaw, $rel, $cita);
+            $agregar($padresDe, $hKey, $pRaw, 'Padre/Madre', $cita);
         }
     }
 
@@ -251,7 +261,7 @@ function personaje_grafo_genealogico(): array {
             if ($dest === '') continue;
             $destSlug = mb_strtolower($dest);
             $destKey = isset($todos[$destSlug]) ? $destSlug : 'ext:' . $destSlug;
-            if (preg_match('/\b(padre|madre)\b/u', $rel) && !preg_match('/\b(suegr|adoptiv|espiritual|de su hijo|de su hija)\b/u', $rel)) {
+            if (preg_match('/\b(padre|madre)\b/u', $rel) && !preg_match('/\b(suegr|adoptiv|espiritual|en la fe|de su hijo|de su hija)\b/u', $rel)) {
                 $agregar($padresDe, $id, $dest, $f['rel']);
                 $agregar($hijosDe, $destKey, $id, 'Hijo/a');
             } elseif (preg_match('/\b(hijo|hija)\b/u', $rel) && !preg_match('/\b(de su hijo|de su hija|en la fe)\b/u', $rel)) {
@@ -263,12 +273,120 @@ function personaje_grafo_genealogico(): array {
         }
     }
 
-    return $cache = ['padres' => $padresDe, 'hijos' => $hijosDe, 'parejas' => $parejasDe, 'nombres' => $nombres];
+    // ---- Sexo de cada persona (para decir Papá/Mamá, Hijo/Hija, Esposo/Esposa) ----
+    $sexo = [];
+    $poner = function (string $key, string $sx) use (&$sexo): void { if (!isset($sexo[$key])) $sexo[$key] = $sx; };
+    $mujeres = ['eva', 'sara', 'agar', 'cetura', 'rebeca', 'lea', 'raquel', 'bilha', 'zilpa', 'dina', 'tamar', 'asenat', 'jocabed', 'miriam', 'séfora', 'rahab', 'débora', 'debora', 'rut', 'noemí', 'noemi', 'orfa', 'ana', 'penina', 'mical', 'abigail', 'betsabé', 'betsabe', 'jezabel', 'atalía', 'ester', 'naama', 'ada', 'zila', 'maaca', 'abital', 'haguit', 'egla', 'elisabet', 'maría', 'maria', 'maria-magdalena', 'maria-de-betania', 'marta', 'lidia', 'priscila', 'loida', 'eunice', 'tamar (hija de david)', 'zerúa', 'salomé', 'loida', 'ahinoam', 'merab', 'rizpa', 'hulda', 'vasti', 'safira', 'dorcas', 'febe'];
+    foreach ($nombres as $key => $nom) {
+        $slug = preg_replace('/^ext:/', '', $key);
+        if (in_array($slug, $mujeres, true) || in_array(mb_strtolower($nom), $mujeres, true)) $sexo[$key] = 'f';
+    }
+    $deRel = function (string $rel): ?string {
+        $r = mb_strtolower(trim($rel));
+        if (preg_match('/^(hija|madre|esposa|hermana|abuela|tía|sobrina|nieta|mamá)\b/u', $r)) return 'f';
+        if (preg_match('/^(hijo|padre|esposo|hermano|abuelo|tío|sobrino|nieto|papá)\b/u', $r) && !preg_match('/^hijo\/a|^padre\/madre/u', $r)) return 'm';
+        return null;
+    };
+    foreach ($lineaBiblica as [$pRaw, $hRaw, $rel]) {
+        $pSlug = mb_strtolower(trim($pRaw)); $hSlug = mb_strtolower(trim($hRaw));
+        $pKey = isset($todos[$pSlug]) ? $pSlug : 'ext:' . $pSlug;
+        $hKey = isset($todos[$hSlug]) ? $hSlug : 'ext:' . $hSlug;
+        $sx = $deRel($rel);
+        if ($sx && preg_match('/^(padre|madre)\b/ui', trim($rel))) $poner($pKey, $sx);
+        elseif ($sx) $poner($hKey, $sx);
+        if (preg_match('/\besposa\b/ui', $rel)) $poner($pKey, 'm');
+        elseif (preg_match('/\besposo\b/ui', $rel)) $poner($pKey, 'f');
+    }
+    // En las genealogías bíblicas el que figura como progenitor es casi siempre el padre;
+    // las madres ya quedaron marcadas arriba con la lista de mujeres.
+    foreach ($lineaBiblica as [$pRaw, , $rel]) {
+        if (preg_match('/\bespos[oa]\b/ui', $rel)) continue;
+        $pSlug = mb_strtolower(trim($pRaw));
+        $poner(isset($todos[$pSlug]) ? $pSlug : 'ext:' . $pSlug, 'm');
+    }
+    foreach ($todos as $id => $pj) {
+        foreach ($pj['familia'] as $f) {
+            $destSlug = mb_strtolower(trim($f['id']));
+            if ($destSlug === '') continue;
+            $destKey = isset($todos[$destSlug]) ? $destSlug : 'ext:' . $destSlug;
+            $sx = $deRel($f['rel']);
+            if ($sx) $poner($destKey, $sx);
+        }
+    }
+
+    // ---- Etapa de cada persona: la de su ficha o la del pariente más cercano que tenga ficha ----
+    $etapa = [];
+    $cola = [];
+    foreach ($todos as $id => $pj) { $etapa[$id] = (int)$pj['etapa']; $cola[] = [$id, 0]; }
+    $vecinos = function (string $k) use ($padresDe, $hijosDe, $parejasDe): array {
+        return array_merge(array_keys($padresDe[$k] ?? []), array_keys($hijosDe[$k] ?? []), array_keys($parejasDe[$k] ?? []));
+    };
+    for ($i = 0; $i < count($cola); $i++) {
+        [$k, $d] = $cola[$i];
+        if ($d >= 8) continue;
+        foreach ($vecinos($k) as $v) {
+            if (isset($etapa[$v])) continue;
+            $etapa[$v] = $etapa[$k];
+            $cola[] = [$v, $d + 1];
+        }
+    }
+
+    return $cache = ['padres' => $padresDe, 'hijos' => $hijosDe, 'parejas' => $parejasDe, 'nombres' => $nombres, 'sexo' => $sexo, 'etapa' => $etapa];
+}
+
+/** Parentesco en lenguaje cercano: Papá, Mamá, Abuelo, Hija, Esposa… */
+function parentesco(string $rel, ?string $sx, string $lado, int $nivel): string {
+    $r = mb_strtolower(trim($rel));
+    if (preg_match('/adoptiv|suegr|espiritual|en la fe/u', $r)) return $rel;
+    $par = fn(string $m, string $f, string $ambos) => $sx === 'm' ? $m : ($sx === 'f' ? $f : $ambos);
+    if ($lado === 'asc') {
+        // «Padre legal», «Madre adoptiva»… conservan el matiz
+        if ($nivel <= 1 && preg_match('/^(padre|madre)\s+(?!\/)(.+)$/u', $r, $mm) && !str_starts_with($mm[2], '/')) {
+            return ($mm[1] === 'madre' ? 'Mamá' : 'Papá') . ' ' . $mm[2];
+        }
+        return match (true) {
+            $nivel <= 1 => $par('Papá', 'Mamá', 'Papá/Mamá'),
+            $nivel === 2 => $par('Abuelo', 'Abuela', 'Abuelo/a'),
+            $nivel === 3 => $par('Bisabuelo', 'Bisabuela', 'Bisabuelo/a'),
+            default => $par('Antepasado', 'Antepasada', 'Antepasado/a'),
+        };
+    }
+    if ($lado === 'desc') {
+        $extra = '';
+        if (preg_match('/^hij[oa](?:\/a)?\s*(\(.*\))$/ui', trim($rel), $m)) $extra = ' ' . $m[1];
+        return match (true) {
+            $nivel <= 1 => $par('Hijo', 'Hija', 'Hijo/a') . $extra,
+            $nivel === 2 => $par('Nieto', 'Nieta', 'Nieto/a'),
+            $nivel === 3 => $par('Bisnieto', 'Bisnieta', 'Bisnieto/a'),
+            default => $par('Descendiente', 'Descendiente', 'Descendiente'),
+        };
+    }
+    // Pareja
+    if (in_array($r, ['esposo', 'esposa'], true)) return $par('Esposo', 'Esposa', $rel);
+    return $rel;
+}
+
+/** Primera aparición de un personaje con ficha: ['ref' => 'Génesis 11', 'url' => …] */
+function personaje_primera_aparicion(?string $id): ?array {
+    if (!$id) return null;
+    $p = personaje($id);
+    if (!$p) return null;
+    $lista = personaje_apariciones($p);
+    if (!$lista) return null;
+    $k = $lista[0];
+    [$l, $c] = explode(':', $k) + [1 => '1'];
+    return ['ref' => ref_capitulo($k), 'url' => base_url('leer.php?libro=' . $l . '&cap=' . (int)$c)];
+}
+
+/** Datos extra de cada nodo del árbol: sexo, etapa y primera aparición. */
+function arbol_extra_nodo(string $key, ?string $id): array {
+    $g = personaje_grafo_genealogico();
+    return ['sexo' => $g['sexo'][$key] ?? null, 'etapa' => $g['etapa'][$key] ?? null, 'aparece' => personaje_primera_aparicion($id)];
 }
 
 function personaje_arbol_por_key(string $inicioKey, int $maxGen = 1): array {
     $g = personaje_grafo_genealogico();
-    $recorrer = function (array $grafo, string $inicio) use ($maxGen, $g): array {
+    $recorrer = function (array $grafo, string $inicio, string $lado) use ($maxGen, $g): array {
         $niveles = [];
         $vistos = [$inicio => true];
         $cola = [[$inicio, 0, null]];
@@ -288,7 +406,9 @@ function personaje_arbol_por_key(string $inicioKey, int $maxGen = 1): array {
                 $sigNivel = $nivel + 1;
                 $niveles[$sigNivel][] = [
                     'key' => $k, 'id' => $nodo['id'], 'nombre' => $nodo['nombre'],
-                    'rel' => $nodo['rel'], 'enlaces' => [$actual],
+                    'rel' => parentesco($nodo['rel'], $g['sexo'][$k] ?? null, $lado, $sigNivel),
+                    'cita' => $nodo['cita'] ?? null,
+                    'enlaces' => [$actual],
                     'mas_asc' => !empty($g['padres'][$k]),
                     'mas_desc' => !empty($g['hijos'][$k]),
                     'num_desc' => count($g['hijos'][$k] ?? []),
@@ -298,14 +418,19 @@ function personaje_arbol_por_key(string $inicioKey, int $maxGen = 1): array {
         }
         return $niveles;
     };
-    $parejas = array_map(fn($n) => $n + ['mas_asc' => !empty($g['padres'][$n['key']]), 'mas_desc' => !empty($g['hijos'][$n['key']])], array_values($g['parejas'][$inicioKey] ?? []));
+    $parejas = array_map(fn($n) => ['rel' => parentesco($n['rel'], $g['sexo'][$n['key']] ?? null, 'pareja', 0)] + $n + ['mas_asc' => !empty($g['padres'][$n['key']]), 'mas_desc' => !empty($g['hijos'][$n['key']])] + arbol_extra_nodo($n['key'], $n['id']), array_values($g['parejas'][$inicioKey] ?? []));
+    $conExtra = function (array $niveles): array {
+        foreach ($niveles as &$lista) foreach ($lista as &$n) $n += arbol_extra_nodo($n['key'], $n['id']);
+        return $niveles;
+    };
+    $idInicio = isset(personajes()[$inicioKey]) ? $inicioKey : null;
     return [
         'key' => $inicioKey,
         'nombre' => $g['nombres'][$inicioKey] ?? $inicioKey,
-        'asc' => $recorrer($g['padres'], $inicioKey),
-        'desc' => $recorrer($g['hijos'], $inicioKey),
+        'asc' => $conExtra($recorrer($g['padres'], $inicioKey, 'asc')),
+        'desc' => $conExtra($recorrer($g['hijos'], $inicioKey, 'desc')),
         'parejas' => $parejas,
-    ];
+    ] + arbol_extra_nodo($inicioKey, $idInicio);
 }
 
 /** Construye el árbol de ascendencia y descendencia (hasta $maxGen generaciones por lado). */

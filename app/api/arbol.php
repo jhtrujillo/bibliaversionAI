@@ -24,11 +24,13 @@ $prep = function (array $niveles): array {
             'nombre' => $n['nombre'],
             'inicial' => iniciales($n['nombre']),
             'rel' => $n['rel'],
+            'cita' => $n['cita'] ?? null,
             'enlaces' => $n['enlaces'],
             'mas_asc' => !empty($n['mas_asc']),
             'mas_desc' => !empty($n['mas_desc']),
             'num_desc' => (int)($n['num_desc'] ?? 0),
             'url' => $n['id'] ? personaje_url($n['id']) : null,
+            'sexo' => $n['sexo'] ?? null, 'etapa' => $n['etapa'] ?? null, 'aparece' => $n['aparece'] ?? null,
         ], $lista);
     }
     return $out;
@@ -48,8 +50,11 @@ echo json_encode([
         'nombre' => $n['nombre'],
         'inicial' => iniciales($n['nombre']),
         'rel' => $n['rel'],
+        'cita' => $n['cita'] ?? null,
         'mas_asc' => !empty($n['mas_asc']),
         'mas_desc' => !empty($n['mas_desc']),
         'url' => $n['id'] ? personaje_url($n['id']) : null,
+        'sexo' => $n['sexo'] ?? null, 'etapa' => $n['etapa'] ?? null, 'aparece' => $n['aparece'] ?? null,
     ], $arb['parejas']),
+    'sexo' => $arb['sexo'] ?? null, 'etapa' => $arb['etapa'] ?? null, 'aparece' => $arb['aparece'] ?? null,
 ], JSON_UNESCAPED_UNICODE);

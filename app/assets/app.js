@@ -376,19 +376,23 @@
       if (g > 0) return ({ '1': 'Hijos / Descendientes', '2': 'Nietos / Posteriores', '3': 'Bisnietos / Posteriores' })[String(g)] || ('Generación +' + g);
       return 'Protagonista';
     };
+    const ETAPAS_ARBOL = (() => { try { return JSON.parse(dlgArbol.dataset.etapas || '{}') || {}; } catch (e) { return {}; } })();
+    const estiloEtapa = (n) => { const e = ETAPAS_ARBOL[n.etapa]; return e ? '--et:' + e.color + ';--et-t:' + e.texto + ';' : ''; };
     const renderNodoJs = (n, extra, dir, gen) => {
       const abierto = expandidos.has(n.key) && n.key !== raizId;
       const esRamaAsc = gen < 0 && dir !== 'desc';
       const tieneDir = esRamaAsc ? n.mas_asc : (gen > 0 || dir === 'desc' ? n.mas_desc : (n.mas_asc || n.mas_desc));
       const exp = !expandidos.has(n.key) && tieneDir;
       const pm = posManual[n.key];
-      const st = pm ? ' style="transform:translate(' + pm.dx + 'px,' + pm.dy + 'px)"' : '';
+      const estilo = (pm ? 'transform:translate(' + pm.dx + 'px,' + pm.dy + 'px);' : '') + estiloEtapa(n);
+      const st = estilo ? ' style="' + esc(estilo) + '"' : '';
       const attrs = 'class="pj-arbol-nodo' + (extra ? ' ' + extra : '') + (abierto ? ' pj-arbol-foco' : '') + '" data-key="' + esc(n.key) + '" data-gen="' + gen + '"' + (exp ? ' data-mas="1"' : '') + (n.enlaces && n.enlaces.length ? ' data-enlaces="' + esc(JSON.stringify(n.enlaces)) + '" data-dir="' + dir + '"' : '') + st;
       const tieneOtrosHijos = esRamaAsc && (n.num_desc > 1 || expandidosHijos.has(n.key));
       const badge = abierto && tieneDir ? '<span class="pj-arbol-mas" aria-label="Ocultar">−</span>' : (exp ? '<span class="pj-arbol-mas" aria-label="Mostrar">+</span>' : '');
       const btnHijos = tieneOtrosHijos ? '<span class="pj-arbol-hijos-btn" role="button" tabindex="0" data-ver-hijos="' + esc(n.key) + '" aria-pressed="' + String(expandidosHijos.has(n.key)) + '" title="Mostrar u ocultar otros hijos">⌄</span>' : '';
       const btnOcultar = n.key !== raizId ? '<span class="pj-arbol-ocultar" role="button" tabindex="0" data-ocultar-nodo="' + esc(n.key) + '" title="Ocultar del gráfico" aria-label="Ocultar ' + esc(n.nombre) + '">×</span>' : '';
-      const inner = '<span class="pj-avatar pj-avatar-chico" aria-hidden="true">' + esc(n.inicial) + '</span><span class="pj-arbol-txt"><b>' + esc(n.nombre) + '</b>' + (n.rel ? '<small>' + esc(n.rel) + '</small>' : '') + '</span>' + badge + btnHijos + btnOcultar;
+      const relTxt = [n.rel, n.cita].filter(Boolean).join(' · ');
+      const inner = '<span class="pj-avatar pj-avatar-chico" aria-hidden="true">' + esc(n.inicial) + '</span><span class="pj-arbol-txt"><b>' + esc(n.nombre) + '</b>' + (relTxt ? '<small data-sin-citas>' + esc(relTxt) + '</small>' : '') + (n.aparece ? '<small class="pj-arbol-aparece" data-sin-citas>Aparece: ' + esc(n.aparece.ref) + '</small>' : '') + '</span>' + badge + btnHijos + btnOcultar;
       return n.url ? '<a href="' + esc(n.url) + '" ' + attrs + '>' + inner + '</a>' : ((tieneDir || tieneOtrosHijos) ? '<button type="button" ' + attrs + '>' + inner + '</button>' : '<span ' + attrs + '>' + inner + '</span>');
     };
     function agregarNodo(gen, n, dir, enlaceDesde) {
@@ -413,22 +417,23 @@
       estadoArbol.pos[n.key] = gen;
       estadoArbol.niveles[gen].push({
         key: n.key, id: n.id, nombre: n.nombre, inicial: n.inicial,
-        rel: n.rel || '', url: n.url || null, dir, de: n.de || null,
+        rel: n.rel || '', cita: n.cita || null, url: n.url || null, dir, de: n.de || null,
         mas_asc: !!n.mas_asc, mas_desc: !!n.mas_desc, num_desc: Number(n.num_desc || 0), extra: n.extra || '',
+        etapa: n.etapa || null, sexo: n.sexo || null, aparece: n.aparece || null,
         enlaces: n.enlaces && n.enlaces.length ? [...n.enlaces] : (enlaceDesde ? [enlaceDesde] : []),
       });
       return false;
     }
     async function obtenerNodo(id) {
       if (cacheArbol[id]) return cacheArbol[id];
-      const r = await api('arbol.php?depth=1&id=' + encodeURIComponent(id));
+      const r = await api('arbol.php?depth=1&v=4&id=' + encodeURIComponent(id)); // v: cambia cuando cambian los datos del árbol
       if (r && r.ok) cacheArbol[id] = r;
       return r && r.ok ? r : null;
     }
     function reconstruirArbol(focoId) {
       const root = cacheArbol[raizId]; if (!root) return;
       estadoArbol = { niveles: {}, pos: {}, vistos: new Set(), foco: focoId || raizId };
-      agregarNodo(0, { key: root.id, id: root.id, nombre: root.nombre, inicial: root.inicial, url: root.url, extra: 'pj-arbol-actual' }, 'desc', null);
+      agregarNodo(0, { key: root.id, id: root.id, nombre: root.nombre, inicial: root.inicial, url: root.url, extra: 'pj-arbol-actual', etapa: root.etapa, sexo: root.sexo, aparece: root.aparece }, 'desc', null);
       (root.parejas || []).forEach((par) => agregarNodo(0, { ...par, extra: 'pj-arbol-pareja' }, 'desc', null));
       // Expande en orden BFS desde raizId solo los nodos que siguen en `expandidos`
       const aristas = []; // [padreKey, hijoKey]
@@ -562,6 +567,32 @@
       const minG = Math.min(...gens, 0), maxG = Math.max(...gens, 0);
       if (resumen) resumen.textContent = 'Toca +/− para expandir u ocultar, o arrastra los nombres (' + Math.abs(minG) + ' gen. atrás, ' + maxG + ' adelante).';
       organizarArbol(false);
+    }
+    // Franjas de color con la etapa de la historia de cada generación
+    function pintarBandas(arbEl, gens, PAD, GAP_Y, totalH, dim) {
+      $$('.arbol-banda', arbEl).forEach((b) => b.remove());
+      const altoFila = gens.map((g) => Math.max(44, ...(estadoArbol.niveles[g] || []).map((n) => (dim[n.key] || {}).h || 0)));
+      const etapaFila = gens.map((g) => {
+        const cuenta = {};
+        (estadoArbol.niveles[g] || []).forEach((n) => { if (n.etapa) cuenta[n.etapa] = (cuenta[n.etapa] || 0) + 1; });
+        let mejor = null, max = 0;
+        Object.keys(cuenta).forEach((k) => { if (cuenta[k] > max) { max = cuenta[k]; mejor = +k; } });
+        return mejor;
+      });
+      const borde = (i) => PAD + i * GAP_Y + (GAP_Y + altoFila[i]) / 2; // límite entre la fila i y la i+1
+      let html = '';
+      for (let i = 0; i < gens.length;) {
+        let j = i;
+        while (j + 1 < gens.length && etapaFila[j + 1] === etapaFila[i]) j++;
+        const e = ETAPAS_ARBOL[etapaFila[i]];
+        if (e) {
+          const top = i === 0 ? 0 : Math.round(borde(i - 1));
+          const bottom = j === gens.length - 1 ? Math.ceil(totalH) : Math.round(borde(j));
+          html += '<div class="arbol-banda" aria-hidden="true" style="top:' + top + 'px;height:' + (bottom - top) + 'px;--et:' + esc(e.color) + '"><span>' + esc(e.nombre) + '</span></div>';
+        }
+        i = j + 1;
+      }
+      arbEl.insertAdjacentHTML('afterbegin', html);
     }
     function organizarArbol(limpiarManual = true) {
       const arbEl = $('[data-pj-arbol]', dlgArbol);
@@ -710,6 +741,7 @@
       // Aplicar posiciones absolutas (+ arrastres manuales si limpiarManual=false)
       arbEl.style.width = Math.ceil(Math.max(totalW, maxUsedW || totalW)) + 'px';
       arbEl.style.height = Math.ceil(totalH) + 'px';
+      pintarBandas(arbEl, gens, PAD, GAP_Y, totalH, dim);
       Object.keys(nodosEl).forEach((k) => {
         const el = nodosEl[k];
         const p = posAbs[k] || { x: PAD, y: PAD };
