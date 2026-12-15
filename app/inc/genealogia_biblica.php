@@ -123,7 +123,7 @@ return [
     ['Amós (linaje de Natán)', 'Matatías (hijo de Amós)', 'Hijo', 'Lc 3:25'], ['Matatías (hijo de Amós)', 'José (hijo de Matatías)', 'Hijo', 'Lc 3:24'],
     ['José (hijo de Matatías)', 'Jana', 'Hijo', 'Lc 3:24'], ['Jana', 'Melqui (padre de Leví)', 'Hijo', 'Lc 3:24'],
     ['Melqui (padre de Leví)', 'Leví (padre de Matat)', 'Hijo', 'Lc 3:24'], ['Leví (padre de Matat)', 'Matat (padre de Elí)', 'Hijo', 'Lc 3:24'],
-    ['Matat (padre de Elí)', 'Elí (padre de María)', 'Hijo', 'Lc 3:23'], ['Elí (padre de María)', 'maria', 'Hija', 'Lc 3:23'],
+    ['Matat (padre de Elí)', 'Elí (padre de María)', 'Hijo', 'Lc 3:23'], ['Elí (padre de María)', 'maria', 'Padre (linaje materno / suegro de José)', 'Lc 3:23'],
 
     // Reino del Norte, Profetas y Exilio
     ['Nabat', 'jeroboam', 'Hijo', '1 R 11:26'], ['Zerúa', 'jeroboam', 'Hijo', '1 R 11:26'],
