@@ -301,6 +301,7 @@
     const posManual = {}; // { [key]: { dx, dy } }
     const ocultos = new Set();
     let zoomArbol = 1;
+    let autoAjustado = false;
     let recienArrastrado = false;
     let expandidos = new Set([raizId]);
     let expandidosHijos = new Set();
@@ -819,6 +820,14 @@
       }
       if (!cacheArbol[raizId]) { await obtenerNodo(raizId); reconstruirArbol(raizId); }
       else requestAnimationFrame(dibujarArboles);
+      if (!autoAjustado && window.innerWidth <= 1024) {
+        autoAjustado = true;
+        requestAnimationFrame(() => {
+          const cuerpo = $('[data-arbol-cuerpo]', dlgArbol);
+          const arb = $('[data-pj-arbol]', dlgArbol);
+          if (cuerpo && arb && ((parseFloat(arb.style.width) || arb.scrollWidth) > cuerpo.clientWidth)) ajustarArbol();
+        });
+      }
     };
     if (new URLSearchParams(location.search).get('arbol')) abrir('dlg-arbol');
     async function alternarNodo(id) {

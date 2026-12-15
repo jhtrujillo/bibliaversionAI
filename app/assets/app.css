@@ -815,9 +815,9 @@ dialog.hoja-lateral::backdrop { background: rgba(28,26,23,.4); }
 dialog.hoja-lateral[open] { display: flex; flex-direction: column; gap: 12px; animation: panel-entra var(--dur) var(--suave); }
 .hoja-lat-cab { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .hoja-lat-cab h2 { font-size: 28px; margin-top: 2px; }
-.hoja-lat-cuerpo { flex: 1; overflow: auto; padding-bottom: 12px; }
+.hoja-lat-cuerpo { flex: 1; overflow: auto; padding-bottom: 12px; -webkit-overflow-scrolling: touch; touch-action: pan-x pan-y; }
 .pj-arbol-herramientas { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; }
-.pj-arbol-zoom { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--tinta-2); }
+.pj-arbol-zoom { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--tinta-2); }
 .pj-arbol-zoom .boton-redondo { width: 32px; height: 32px; font-size: 16px; border: 1.5px solid var(--borde); background: #fff; }
 .pj-arbol-zoom span { min-width: 42px; text-align: center; }
 .pj-arbol-descarga { display: inline-flex; align-items: center; gap: 4px; background: #fff; border: 1.5px solid var(--borde); border-radius: 999px; padding: 2px 3px 2px 10px; }
@@ -829,7 +829,29 @@ dialog.hoja-lateral[open] { display: flex; flex-direction: column; gap: 12px; an
 #dlg-arbol .pj-arbol-fila { position: static; }
 #dlg-arbol .pj-arbol-nodo { cursor: grab; touch-action: none; user-select: none; position: absolute; margin: 0; transition: border-color .15s; }
 #dlg-arbol .pj-arbol-nodo.arrastrando { cursor: grabbing; z-index: 6; box-shadow: 0 10px 24px rgba(0,0,0,.16); }
-@media (max-width: 699px) { dialog.hoja-lateral { width: 100vw; border-radius: 0; } }
+@media (max-width: 1024px) {
+  dialog.hoja-lateral { width: min(680px, 100vw); padding: 16px 16px 20px; }
+  .hoja-lat-cab { flex-wrap: wrap; gap: 8px; }
+  .hoja-lat-cab h2 { font-size: 22px; }
+  .pj-arbol-herramientas { gap: 6px; }
+}
+@media (max-width: 699px) {
+  dialog.hoja-lateral { width: 100vw; border-radius: 0; padding: 12px 10px 14px; gap: 8px; }
+  .hoja-lat-cab { align-items: center; }
+  .hoja-lat-cab h2 { font-size: 19px; }
+  .hoja-lat-cab .boton-pequeno { min-height: 32px; padding: 0 10px; font-size: 12px; }
+  [data-arbol-ampliar] { display: none !important; }
+  .pj-arbol-herramientas .ayuda { font-size: 12px; line-height: 1.25; }
+  .pj-arbol-zoom { width: 100%; gap: 5px; }
+  .pj-arbol-zoom .boton-pequeno { min-height: 30px; padding: 0 9px; font-size: 12px; }
+  .pj-arbol-zoom .boton-redondo { width: 28px; height: 28px; font-size: 15px; }
+  .pj-arbol-descarga { padding: 1px 2px 1px 8px; }
+  .pj-arbol-descarga select { font-size: 12px; }
+  .pj-arbol-descarga .boton-pequeno { min-height: 28px; }
+  .pj-arbol { padding: 14px 10px; gap: 14px; border-radius: 18px; }
+  .pj-arbol-nodo { font-size: 13px; padding: 6px 10px 6px 7px; gap: 6px; }
+  .pj-arbol-txt small { font-size: 10px; }
+}
 .pj-familia > a, .pj-familia > span { display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center; background: #fff; border: 1.5px solid var(--borde); border-radius: 18px; padding: 12px 6px; color: var(--tinta); text-decoration: none; }
 .pj-familia > a:hover { border-color: var(--verde); }
 .pj-familia b { font-size: 14px; }
