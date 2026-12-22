@@ -1169,3 +1169,16 @@ body[data-tema="oscuro"] #dlg-arbol .hoja-lat-cuerpo { background: rgba(255,255,
   .dev-cab-txt strong { font-size: 18px; }
   .dev-cuerpo { padding: 4px 15px 18px; }
 }
+
+/* ===== Detalles poco conocidos por capítulo ===== */
+.det-bloque { margin: 18px 0 26px; }
+.det-lista { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+.det-item { padding: 14px 16px; border-radius: 16px; background: var(--papel); border: 1px solid var(--borde); }
+.det-item.det-jesus { background: color-mix(in srgb, var(--verde) 9%, var(--papel)); border-color: color-mix(in srgb, var(--verde) 25%, transparent); }
+.det-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+.det-chip { display: inline-block; padding: 3px 9px; border-radius: 999px; background: #fff; border: 1px solid var(--borde); font: 700 11px var(--sans); color: var(--tinta-2); }
+.det-jesus .det-chip { background: var(--verde-claro); border-color: transparent; color: var(--verde-osc); }
+.det-verso { font: 700 12px var(--sans); color: var(--verde); }
+.det-item h3 { margin: 0 0 6px; font-size: 16px; font-weight: 700; color: var(--tinta); }
+.det-item p { margin: 0 0 8px; line-height: 1.6; color: var(--tinta-2); font-size: 15px; }
+.det-item p:last-child { margin-bottom: 0; }

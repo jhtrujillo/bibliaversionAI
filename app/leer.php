@@ -42,6 +42,7 @@ $u = db_ok() ? usuario_actual() : null;
 $pjCap = personajes_en_capitulo($libro, $cap);
 $ens = ensenanza_capitulo($libro, $cap);
 $dev = devocional_capitulo($libro, $cap);
+$det = detalles_capitulo($libro, $cap);
 $expl = explicaciones_capitulo($libro, $cap);
 $tieneOriginal = original_existe($libro, $cap);
 $tieneAudio = audio_existe($libro, $cap);
@@ -75,10 +76,11 @@ foreach ($C['vida'] as $v) {
 }
 if ($ens) $tarjetas[] = ['tipo' => 'ensenanza', 'nav' => 'Enseñanza bíblica'];
 if ($dev) $tarjetas[] = ['tipo' => 'devocional', 'nav' => 'Devocional'];
+if ($det) $tarjetas[] = ['tipo' => 'detalles', 'nav' => 'Detalles poco conocidos'];
 if ($pjCap) $tarjetas[] = ['tipo' => 'personajes', 'nav' => 'Quiénes aparecen'];
 if ($clave) $tarjetas[] = ['tipo' => 'clave', 'nav' => 'Versículo clave'];
 if ($quiz) $tarjetas[] = ['tipo' => 'quiz', 'nav' => 'Mini quiz'];
-if ($C['reto'] || $C['oracion']) $tarjetas[] = ['tipo' => 'reto', 'nav' => $C['reto'] ? 'Reto del día' : 'Oración'];
+if ($C['oracion']) $tarjetas[] = ['tipo' => 'reto', 'nav' => 'Oración'];
 if ($C['notas']) $tarjetas[] = ['tipo' => 'notas', 'nav' => 'Notas del original'];
 $tarjetas[] = ['tipo' => 'comunidad', 'nav' => 'Comunidad'];
 $tarjetas[] = ['tipo' => 'final', 'nav' => 'Final del capítulo'];
@@ -166,13 +168,13 @@ if ($modo === 'corrido') {
     <?php if ($C['notas']): ?><p class="ayuda">Toca las palabras subrayadas para ver el idioma original.</p><?php endif; ?>
     <?php if ($ens) ensenanza_bloque($ens); ?>
     <?php if ($dev) devocional_bloque($dev); ?>
+    <?php if ($det) detalles_bloque($det); ?>
     <?php if ($pjCap) pj_franja($pjCap); ?>
     <section class="vida-corrido">
       <h2>Para tu vida <em>hoy</em></h2>
       <?php foreach ($C['vida'] as $v): ?>
         <div class="vida-item"><h3><?= md_inline($v['titulo']) ?></h3><p><?= md_inline($v['texto']) ?></p></div>
       <?php endforeach; ?>
-      <?php if ($C['reto']): ?><div class="vida-item reto"><h3>Reto del día</h3><p><?= md_inline($C['reto']) ?></p></div><?php endif; ?>
       <?php if ($C['oracion']): ?><div class="vida-item oracion"><h3>Oración breve</h3><p><?= md_inline($C['oracion']) ?></p></div><?php endif; ?>
     </section>
     <?php if ($C['notas']): ?>
@@ -282,6 +284,14 @@ cabecera($titulo, ['activo' => 'leer', 'clase' => 'pagina-historias', 'sin_barra
           <?php devocional_cuerpo_html($dev); ?>
         </div>
       </section>
+    <?php elseif ($t['tipo'] === 'detalles' && $det): ?>
+      <section class="tarjeta t-panel" aria-label="Detalles poco conocidos">
+        <div class="t-contenido t-scroll dev-tarjeta">
+          <span class="sobretitulo">Curiosidades bíblicas · <?= count($det['items']) ?> datos</span>
+          <h2><?= e($det['titulo']) ?></h2>
+          <?php detalles_cuerpo_html($det); ?>
+        </div>
+      </section>
     <?php elseif ($t['tipo'] === 'clave'): ?>
       <section class="tarjeta t-texto t-amarilla t-clave" aria-label="Versículo clave">
         <div class="t-contenido entra">
@@ -301,12 +311,8 @@ cabecera($titulo, ['activo' => 'leer', 'clase' => 'pagina-historias', 'sin_barra
         </div>
       </section>
     <?php elseif ($t['tipo'] === 'reto'): ?>
-      <section class="tarjeta t-panel t-oscura" aria-label="Reto del día">
+      <section class="tarjeta t-panel t-oscura" aria-label="Oración">
         <div class="t-contenido t-scroll">
-          <?php if ($C['reto']): ?>
-            <span class="sobretitulo">Reto del día</span>
-            <p class="t-frase"><?= md_inline($C['reto']) ?></p>
-          <?php endif; ?>
           <?php if ($C['oracion']): ?>
             <div class="oracion-caja"><span class="sobretitulo">Oración breve</span><p><?= md_inline($C['oracion']) ?></p></div>
           <?php endif; ?>
