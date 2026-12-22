@@ -53,14 +53,29 @@ function enlazar_referencias(string $html): string {
         }
         $nombres = array_keys($mapa);
         usort($nombres, fn($a, $b) => mb_strlen($b) <=> mb_strlen($a));
-        $re = '/(?<![\p{L}])(' . implode('|', array_map(fn($n) => preg_quote($n, '/'), $nombres)) . ')\s+(\d{1,3})(?::(\d{1,3})(?:[–-]\d{1,3})?)?(?![\p{L}\d])/iu';
+        $re = '/(?<![\p{L}])(' . implode('|', array_map(fn($n) => preg_quote($n, '/'), $nombres)) . ')\s+(\d{1,3})(?::(\d{1,3})(?:[–—-](\d{1,3}))?((?:\s*,\s*\d{1,3}(?:\s*[–—-]\s*\d{1,3})?)*))?(?![\p{L}\d]|:\d)/iu';
     }
     return preg_replace_callback($re, function ($m) use ($mapa) {
         $slug = $mapa[mb_strtolower($m[1])] ?? null;
         $cap = (int)$m[2];
         if (!$slug || !isset(catalogo()[$slug]['capitulos'][$cap])) return $m[0];
-        $url = base_url('leer.php?libro=' . $slug . '&cap=' . $cap . '&modo=corrido' . (!empty($m[3]) ? '#v' . (int)$m[3] : ''));
-        return '<a class="ref-biblica" href="' . e($url) . '">' . $m[0] . '</a>';
+        $v1 = !empty($m[3]) ? (int)$m[3] : 0;
+        $vf1 = !empty($m[4]) ? (int)$m[4] : 0;
+        $extra = $m[5] ?? '';
+        $baseTxt = $extra !== '' ? mb_substr($m[0], 0, mb_strlen($m[0]) - mb_strlen($extra)) : $m[0];
+        $mk = function (string $txt, int $v, int $vf) use ($slug, $cap): string {
+            $url = base_url('leer.php?libro=' . $slug . '&cap=' . $cap . '&modo=corrido' . ($v ? '#v' . $v : ''));
+            return '<a class="ref-biblica" href="' . e($url) . '" data-ref="' . e($slug . '|' . $cap . '|' . $v . '|' . $vf) . '">' . $txt . '</a>';
+        };
+        $out = $mk($baseTxt, $v1, $vf1);
+        if ($extra !== '') {
+            $out .= preg_replace_callback('/(\s*,\s*)(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?/u', function ($e) use ($mk) {
+                $v = (int)$e[2];
+                $vf = !empty($e[3]) ? (int)$e[3] : 0;
+                return $e[1] . $mk($e[2] . (!empty($e[3]) ? '–' . $e[3] : ''), $v, $vf);
+            }, $extra);
+        }
+        return $out;
     }, $html);
 }
 

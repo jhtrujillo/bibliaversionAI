@@ -21,8 +21,8 @@
   ['Salmo', 'Cantar de los Cantares', 'Cantar de los cantares'].forEach((n) => nombres.add(n));
   const lista = [...nombres].sort((a, b) => b.length - a.length).map((n) => escRe(n).replace(/\s+/g, '\\s+'));
   if (!lista.length) return;
-  const RE_LIBRO = new RegExp('(?<![\\p{L}\\d])(' + lista.join('|') + ')\\s+(\\d{1,3})(?:\\s*:\\s*(\\d{1,3})(?:\\s*[–—-]\\s*(\\d{1,3}))?)?(?![\\p{L}\\d]|:\\d)', 'giu');
-  const RE_VERSO = /(?<![\p{L}\d])(vv?)\.\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?(?![\p{L}\d])/gu;
+  const RE_LIBRO = new RegExp('(?<![\\p{L}\\d])(' + lista.join('|') + ')\\s+(\\d{1,3})(?:\\s*:\\s*(\\d{1,3})(?:\\s*[–—-]\\s*(\\d{1,3}))?((?:\\s*,\\s*\\d{1,3}(?:\\s*[–—-]\\s*\\d{1,3})?)*))?(?![\\p{L}\\d]|:\\d)', 'giu');
+  const RE_VERSO = /(?<![\p{L}\d])(vv?)\.\s*(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?((?:\s*,\s*\d{1,3}(?:\s*[–—-]\s*\d{1,3})?)*)(?![\p{L}\d])/gu;
 
   const urlCita = (r) => BASE + '/leer.php?libro=' + r.libro + '&cap=' + r.cap + '&modo=corrido' + (r.v ? '#v' + r.v : '');
 
@@ -36,6 +36,19 @@
     });
     while (w.nextNode()) nodos.push(w.currentNode);
     const enLector = !!(CAP && raiz.closest && !raiz.closest('.pj-ficha'));
+    const agregarConExtras = (trozos, ini, txt, libro, cap, v, vf, extra) => {
+      const lenBase = txt.length - (extra ? extra.length : 0);
+      trozos.push({ i: ini, f: ini + lenBase, r: { libro, cap, v, vf } });
+      if (extra) {
+        const reEx = /(\s*,\s*)(\d{1,3})(?:\s*[–—-]\s*(\d{1,3}))?/g;
+        let em;
+        while ((em = reEx.exec(extra))) {
+          const iEx = ini + lenBase + em.index + em[1].length;
+          const fEx = ini + lenBase + em.index + em[0].length;
+          trozos.push({ i: iEx, f: fEx, r: { libro, cap, v: +em[2], vf: em[3] ? +em[3] : 0 } });
+        }
+      }
+    };
     nodos.forEach((n) => {
       const texto = n.nodeValue;
       const trozos = [];
@@ -44,13 +57,13 @@
       while ((m = RE_LIBRO.exec(texto))) {
         const slug = mapa[sinTildes(m[1]).replace(/\s+/g, ' ')];
         if (!slug) continue;
-        trozos.push({ i: m.index, f: m.index + m[0].length, r: { libro: slug, cap: +m[2], v: m[3] ? +m[3] : 0, vf: m[4] ? +m[4] : 0 } });
+        agregarConExtras(trozos, m.index, m[0], slug, +m[2], m[3] ? +m[3] : 0, m[4] ? +m[4] : 0, m[5] || '');
       }
       if (enLector) {
         RE_VERSO.lastIndex = 0;
         while ((m = RE_VERSO.exec(texto))) {
           if (trozos.some((t) => m.index < t.f && m.index + m[0].length > t.i)) continue;
-          trozos.push({ i: m.index, f: m.index + m[0].length, r: { libro: CAP.libro, cap: +CAP.cap, v: +m[2], vf: m[3] ? +m[3] : 0 } });
+          agregarConExtras(trozos, m.index, m[0], CAP.libro, +CAP.cap, +m[2], m[3] ? +m[3] : 0, m[4] || '');
         }
       }
       if (!trozos.length) return;
