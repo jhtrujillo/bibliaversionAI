@@ -41,6 +41,7 @@ $sigNombre = $sig ? $cat[$sig['libro']]['nombre'] . ' ' . $sig['cap'] : '';
 $u = db_ok() ? usuario_actual() : null;
 $pjCap = personajes_en_capitulo($libro, $cap);
 $ens = ensenanza_capitulo($libro, $cap);
+$dev = devocional_capitulo($libro, $cap);
 $expl = explicaciones_capitulo($libro, $cap);
 $tieneOriginal = original_existe($libro, $cap);
 $tieneAudio = audio_existe($libro, $cap);
@@ -73,6 +74,7 @@ foreach ($C['vida'] as $v) {
     $tarjetas[] = ['tipo' => 'vida', 'nav' => $v['titulo'], 'vida' => $v, 'color' => $jesus ? '#1F7A4D' : $coloresVida[$cv++ % count($coloresVida)], 'jesus' => $jesus];
 }
 if ($ens) $tarjetas[] = ['tipo' => 'ensenanza', 'nav' => 'Enseñanza bíblica'];
+if ($dev) $tarjetas[] = ['tipo' => 'devocional', 'nav' => 'Devocional'];
 if ($pjCap) $tarjetas[] = ['tipo' => 'personajes', 'nav' => 'Quiénes aparecen'];
 if ($clave) $tarjetas[] = ['tipo' => 'clave', 'nav' => 'Versículo clave'];
 if ($quiz) $tarjetas[] = ['tipo' => 'quiz', 'nav' => 'Mini quiz'];
@@ -163,6 +165,7 @@ if ($modo === 'corrido') {
     </div>
     <?php if ($C['notas']): ?><p class="ayuda">Toca las palabras subrayadas para ver el idioma original.</p><?php endif; ?>
     <?php if ($ens) ensenanza_bloque($ens); ?>
+    <?php if ($dev) devocional_bloque($dev); ?>
     <?php if ($pjCap) pj_franja($pjCap); ?>
     <section class="vida-corrido">
       <h2>Para tu vida <em>hoy</em></h2>
@@ -269,6 +272,14 @@ cabecera($titulo, ['activo' => 'leer', 'clase' => 'pagina-historias', 'sin_barra
           <span class="sobretitulo"><?= $t['jesus'] ? '¿Dónde vemos a Jesús aquí?' : 'Para tu vida hoy' ?></span>
           <?php if (!$t['jesus']): ?><h2><?= md_inline($v['titulo']) ?></h2><?php endif; ?>
           <p class="t-frase<?= mb_strlen($v['texto']) > 260 ? ' t-frase-larga' : '' ?>"><?= md_inline($v['texto']) ?></p>
+        </div>
+      </section>
+    <?php elseif ($t['tipo'] === 'devocional' && $dev): ?>
+      <section class="tarjeta t-panel" aria-label="Devocional del capítulo">
+        <div class="t-contenido t-scroll dev-tarjeta">
+          <span class="sobretitulo">Devocional · <?= e($dev['tiempo']) ?></span>
+          <h2><?= e($dev['titulo']) ?></h2>
+          <?php devocional_cuerpo_html($dev); ?>
         </div>
       </section>
     <?php elseif ($t['tipo'] === 'clave'): ?>

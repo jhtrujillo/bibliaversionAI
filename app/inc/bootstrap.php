@@ -139,3 +139,4 @@ require_once __DIR__ . '/recordar.php';
 require_once __DIR__ . '/personajes.php';
 require_once __DIR__ . '/ensenanzas.php';
 require_once __DIR__ . '/explicaciones.php';
+require_once __DIR__ . '/devocionales.php';

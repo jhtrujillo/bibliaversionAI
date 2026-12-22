@@ -15,6 +15,7 @@ function icono(string $n, int $s = 20): string {
         'compartir' => '<path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>',
         'check' => '<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
         'personas' => '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.6-.3 4.6 1.4 5.5 4.4"/>',
+        'descubre' => '<circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/>',
         'escudo' => '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
     ][$n] ?? '';
     return '<svg width="' . $s . '" height="' . $s . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $p . '</svg>';
@@ -41,7 +42,7 @@ function cabecera(string $titulo, array $op = []): void {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,800;1,9..144,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,700;1,7..72,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="<?= e(base_url('assets/app.css')) ?>?v=91">
+<link rel="stylesheet" href="<?= e(base_url('assets/app.css')) ?>?v=92">
 </head>
 <body class="<?= e($clase) ?>" data-base="<?= e(rtrim((string)cfg('base'), '/')) ?>" data-sesion="<?= $u ? '1' : '0' ?>"
   data-tamano="<?= (int)$pref['tamano'] ?>" data-tema="<?= e($pref['tema']) ?>" data-animaciones="<?= (int)$pref['animaciones'] ?>" data-fondo="neutro" data-ilustraciones="0">
@@ -56,6 +57,7 @@ function cabecera(string $titulo, array $op = []): void {
     <a href="<?= e(base_url('')) ?>" <?= $activo === 'inicio' ? 'aria-current="page"' : '' ?>>Inicio</a>
     <a href="<?= e(base_url('biblioteca.php')) ?>" <?= $activo === 'biblioteca' ? 'aria-current="page"' : '' ?>>La gran historia</a>
     <a href="<?= e(base_url('personajes.php')) ?>" <?= $activo === 'personajes' ? 'aria-current="page"' : '' ?>>Personajes</a>
+    <a href="<?= e(base_url('descubre.php')) ?>" <?= $activo === 'descubre' ? 'aria-current="page"' : '' ?>>Descubre</a>
     <a href="<?= e(base_url('libros.php')) ?>" <?= $activo === 'libros' ? 'aria-current="page"' : '' ?>>Libros</a>
     <?php if ($u && es_moderador($u)): ?><a href="<?= e(base_url('moderacion.php')) ?>" <?= $activo === 'moderacion' ? 'aria-current="page"' : '' ?>>Moderación</a><?php endif; ?>
     <?php if ($u): ?>
@@ -82,7 +84,7 @@ function pie(array $op = []): void {
   <a href="<?= e(base_url('')) ?>" <?= $activo === 'inicio' ? 'aria-current="page"' : '' ?>><?= icono('inicio') ?><span>Inicio</span></a>
   <a href="<?= e(base_url('leer.php')) ?>" data-continuar <?= $activo === 'leer' ? 'aria-current="page"' : '' ?>><?= icono('libro') ?><span>Leer</span></a>
   <a href="<?= e(base_url('biblioteca.php')) ?>" <?= $activo === 'biblioteca' ? 'aria-current="page"' : '' ?>><?= icono('plan') ?><span>Historia</span></a>
-  <a href="<?= e(base_url('personajes.php')) ?>" <?= $activo === 'personajes' ? 'aria-current="page"' : '' ?>><?= icono('personas') ?><span>Personajes</span></a>
+  <a href="<?= e(base_url('descubre.php')) ?>" <?= in_array($activo, ['descubre', 'personajes'], true) ? 'aria-current="page"' : '' ?>><?= icono('descubre') ?><span>Descubre</span></a>
   <a href="<?= e(base_url($u ? 'perfil.php' : 'entrar.php')) ?>" <?= $activo === 'perfil' ? 'aria-current="page"' : '' ?>><?= icono('perfil') ?><span><?= $u ? 'Perfil' : 'Entrar' ?></span></a>
 </nav>
 <?php endif; ?>
